@@ -13,20 +13,20 @@
 <table align="center">
   <tr>
     <td width="50%">
-      <a href="https://github.com/itsmaazdev/IamMak">
+      <a href="https://www.maazkhan.pp.ua/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./dist/cards/portfolio-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./dist/cards/portfolio-light.svg" />
-          <img width="100%" alt="Maaz Khan Portfolio — AI-native interactive developer portfolio" src="./dist/cards/portfolio-dark.svg" />
+          <img width="100%" alt="Maaz Khan Portfolio — maazkhan.pp.ua" src="./dist/cards/portfolio-dark.svg" />
         </picture>
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/itsmaazdev/TabTrail">
+      <a href="https://tabtrail.maazkhan.pp.ua/">
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./dist/cards/tabtrail-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./dist/cards/tabtrail-light.svg" />
-          <img width="100%" alt="TabTrail — Browser history and tab branching DSA engine" src="./dist/cards/tabtrail-dark.svg" />
+          <img width="100%" alt="TabTrail — tabtrail.maazkhan.pp.ua" src="./dist/cards/tabtrail-dark.svg" />
         </picture>
       </a>
     </td>
@@ -86,7 +86,7 @@
   <tr>
     <td align="center">
       <a href="https://github.com/itsmaazdev"><img src="https://img.shields.io/badge/GitHub-@itsmaazdev-0a0f17?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub @itsmaazdev" /></a><br />
-      <a href="https://github.com/itsmaazdev/IamMak"><img src="https://img.shields.io/badge/Portfolio-Maaz%20Khan-00d9ff?style=for-the-badge&labelColor=0a0f17" alt="Maaz Khan Portfolio" /></a>
+      <a href="https://www.maazkhan.pp.ua/"><img src="https://img.shields.io/badge/Portfolio-maazkhan.pp.ua-00d9ff?style=for-the-badge&labelColor=0a0f17" alt="Maaz Khan Portfolio" /></a>
     </td>
     <td align="center">
       <a href="https://www.linkedin.com/in/maaz-khan-9124232bb/"><img src="https://img.shields.io/badge/LinkedIn-maaz--khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><br />
