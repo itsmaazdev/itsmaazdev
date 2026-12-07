@@ -13,7 +13,7 @@
   <a href="https://github.com/itsmaazdev/tabtrail"><img src="[https://img.shields.io/badge/KubeAgent-FastAPI%20%2B%20K8s-10b981?style=for-the-badge&labelColor=0a0f17](https://tabtrail.maazkhan.pp.ua/)" alt="TabTrail" /></a>
   <a href="https://github.com/itsmaazdev/gst-recon-agent"><img src="https://img.shields.io/badge/Recon--Agent-AWS%20Bedrock-f59e0b?style=for-the-badge&labelColor=0a0f17" alt="GST Recon Agent" /></a>
   <a href="https://github.com/itsmaazdev/b2b-vendor-onboarding-compliance-ojt-sem1-pst"><img src="https://img.shields.io/badge/Vendor%20OJT-Compliance%20Portal-38bdf8?style=for-the-badge&labelColor=0a0f17" alt="B2B Vendor Compliance" /></a>
-  <a href="https://github.com/itsmaazdev/itsmaaz"><img src="https://img.shields.io/badge/maazkhan.pp.ua-Portfolio%20Next.js%2016-818cf8?style=for-the-badge&labelColor=0a0f17" alt="Maaz Khan Portfolio" /></a>
+  <a href="https://github.com/itsmaazdev/itsmaaz"><img src="[https://img.shields.io/badge/maazkhan.pp.ua-Portfolio%20Next.js%2016-818cf8?style=for-the-badge&labelColor=0a0f17](https://www.maazkhan.pp.ua/)" alt="Maaz Khan Portfolio" /></a>
 </div>
 
 <div align="center">
