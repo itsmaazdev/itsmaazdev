@@ -47,6 +47,22 @@ export const profileConfig: ProfileConfig = {
 
   featuredProjects: [
     {
+      id: "IamMak",
+      name: "Maaz Khan Portfolio",
+      tagline: "AI-native interactive developer portfolio",
+      stack: "Next.js 16 · TS · Framer Motion",
+      category: "Portfolio",
+      url: "https://github.com/itsmaazdev/IamMak",
+    },
+    {
+      id: "TabTrail",
+      name: "TabTrail",
+      tagline: "Browser history & tab branching DSA engine",
+      stack: "HTML · JS · Data Structures",
+      category: "Engine",
+      url: "https://github.com/itsmaazdev/TabTrail",
+    },
+    {
       id: "scamshield",
       name: "scamshield",
       tagline: "AI scam risk analyzer for SMS, email & QR",
@@ -77,22 +93,6 @@ export const profileConfig: ProfileConfig = {
       stack: "JavaScript · Enterprise UX",
       category: "OJT Ship",
       url: "https://github.com/itsmaazdev/b2b-vendor-onboarding-compliance-ojt-sem1-pst",
-    },
-    {
-      id: "IamMak",
-      name: "IamMak",
-      tagline: "AI-native developer portfolio & command UX",
-      stack: "Next.js 16 · Framer Motion",
-      category: "Web App",
-      url: "https://github.com/itsmaazdev/IamMak",
-    },
-    {
-      id: "switch",
-      name: "switch",
-      tagline: "Open-source AI teammates for Slack, Discord & Teams",
-      stack: "Python · Multi-Agent",
-      category: "OSS Fork",
-      url: "https://github.com/itsmaazdev/switch",
     },
   ],
 
@@ -125,39 +125,52 @@ export const profileConfig: ProfileConfig = {
   socials: [
     {
       id: "github",
+      group: "Code & Work",
       label: "GitHub",
       handle: "@itsmaazdev",
       url: "https://github.com/itsmaazdev",
     },
     {
+      id: "portfolio",
+      group: "Code & Work",
+      label: "Portfolio",
+      handle: "IamMak",
+      url: "https://github.com/itsmaazdev/IamMak",
+    },
+    {
       id: "linkedin",
+      group: "Professional",
       label: "LinkedIn",
       handle: "maaz-khan-9124232bb",
       url: "https://www.linkedin.com/in/maaz-khan-9124232bb/",
     },
     {
+      id: "email",
+      group: "Professional",
+      label: "Email",
+      handle: "maazkhan96271@gmail.com",
+      url: "mailto:maazkhan96271@gmail.com",
+    },
+    {
       id: "x",
+      group: "Social & Community",
       label: "X",
       handle: "@maazasifkhan5",
       url: "https://x.com/maazasifkhan5",
     },
     {
       id: "instagram",
+      group: "Social & Community",
       label: "Instagram",
       handle: "@khan.maazasif5",
       url: "https://www.instagram.com/khan.maazasif5/",
     },
     {
       id: "discord",
+      group: "Social & Community",
       label: "Discord",
       handle: "maazkhan-26796",
       url: "https://discord.com/users/maazkhan-26796",
-    },
-    {
-      id: "email",
-      label: "Email",
-      handle: "maazkhan96271@gmail.com",
-      url: "mailto:maazkhan96271@gmail.com",
     },
   ],
 };

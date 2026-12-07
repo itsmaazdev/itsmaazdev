@@ -85,7 +85,8 @@ export interface FeaturedProjectConfig {
 }
 
 export interface SocialLinkConfig {
-  id: "github" | "linkedin" | "x" | "instagram" | "discord" | "email";
+  id: "github" | "portfolio" | "linkedin" | "x" | "instagram" | "discord" | "email";
+  group: "Code & Work" | "Professional" | "Social & Community";
   label: string;
   handle: string;
   url: string;

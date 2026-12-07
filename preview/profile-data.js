@@ -1,5 +1,5 @@
 window.__PROFILE_PREVIEW_DATA__ = {
-  "generatedAt": "2026-12-07T19:43:49.218Z",
+  "generatedAt": "2026-12-07T20:02:04.678Z",
   "config": {
     "username": "itsmaazdev",
     "displayName": "MAAZ KHAN (MAK)",
@@ -57,6 +57,22 @@ window.__PROFILE_PREVIEW_DATA__ = {
     },
     "featuredProjects": [
       {
+        "id": "IamMak",
+        "name": "Maaz Khan Portfolio",
+        "tagline": "AI-native interactive developer portfolio",
+        "stack": "Next.js 16 · TS · Framer Motion",
+        "category": "Portfolio",
+        "url": "https://github.com/itsmaazdev/IamMak"
+      },
+      {
+        "id": "TabTrail",
+        "name": "TabTrail",
+        "tagline": "Browser history & tab branching DSA engine",
+        "stack": "HTML · JS · Data Structures",
+        "category": "Engine",
+        "url": "https://github.com/itsmaazdev/TabTrail"
+      },
+      {
         "id": "scamshield",
         "name": "scamshield",
         "tagline": "AI scam risk analyzer for SMS, email & QR",
@@ -87,22 +103,6 @@ window.__PROFILE_PREVIEW_DATA__ = {
         "stack": "JavaScript · Enterprise UX",
         "category": "OJT Ship",
         "url": "https://github.com/itsmaazdev/b2b-vendor-onboarding-compliance-ojt-sem1-pst"
-      },
-      {
-        "id": "IamMak",
-        "name": "IamMak",
-        "tagline": "AI-native developer portfolio & command UX",
-        "stack": "Next.js 16 · Framer Motion",
-        "category": "Web App",
-        "url": "https://github.com/itsmaazdev/IamMak"
-      },
-      {
-        "id": "switch",
-        "name": "switch",
-        "tagline": "Open-source AI teammates for Slack, Discord & Teams",
-        "stack": "Python · Multi-Agent",
-        "category": "OSS Fork",
-        "url": "https://github.com/itsmaazdev/switch"
       }
     ],
     "techStack": [
@@ -172,44 +172,57 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "socials": [
       {
         "id": "github",
+        "group": "Code & Work",
         "label": "GitHub",
         "handle": "@itsmaazdev",
         "url": "https://github.com/itsmaazdev"
       },
       {
+        "id": "portfolio",
+        "group": "Code & Work",
+        "label": "Portfolio",
+        "handle": "IamMak",
+        "url": "https://github.com/itsmaazdev/IamMak"
+      },
+      {
         "id": "linkedin",
+        "group": "Professional",
         "label": "LinkedIn",
         "handle": "maaz-khan-9124232bb",
         "url": "https://www.linkedin.com/in/maaz-khan-9124232bb/"
       },
       {
+        "id": "email",
+        "group": "Professional",
+        "label": "Email",
+        "handle": "maazkhan96271@gmail.com",
+        "url": "mailto:maazkhan96271@gmail.com"
+      },
+      {
         "id": "x",
+        "group": "Social & Community",
         "label": "X",
         "handle": "@maazasifkhan5",
         "url": "https://x.com/maazasifkhan5"
       },
       {
         "id": "instagram",
+        "group": "Social & Community",
         "label": "Instagram",
         "handle": "@khan.maazasif5",
         "url": "https://www.instagram.com/khan.maazasif5/"
       },
       {
         "id": "discord",
+        "group": "Social & Community",
         "label": "Discord",
         "handle": "maazkhan-26796",
         "url": "https://discord.com/users/maazkhan-26796"
-      },
-      {
-        "id": "email",
-        "label": "Email",
-        "handle": "maazkhan96271@gmail.com",
-        "url": "mailto:maazkhan96271@gmail.com"
       }
     ]
   },
   "snapshot": {
-    "fetchedAt": "2026-12-07T19:43:48.912Z",
+    "fetchedAt": "2026-12-07T20:02:04.549Z",
     "source": "github-graphql",
     "user": {
       "login": "itsmaazdev",
@@ -218,65 +231,65 @@ window.__PROFILE_PREVIEW_DATA__ = {
       "company": "Polaris school of technology",
       "location": "bangalore, karnataka, india.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
-      "publicRepos": 31,
-      "originalRepos": 7,
+      "publicRepos": 30,
+      "originalRepos": 6,
       "followers": 4,
       "following": 12,
       "totalStars": 1,
       "totalForks": 0,
       "createdAt": "2026-08-21T12:58:57Z"
     },
-    "reposCount": 31
+    "reposCount": 30
   },
   "analytics": {
-    "totalContributions": 293,
-    "currentStreak": 1,
-    "currentStreakRange": "Dec 7, 2026",
-    "longestStreak": 10,
-    "longestStreakRange": "Nov 12 - Nov 21",
+    "totalContributions": 348,
+    "currentStreak": 6,
+    "currentStreakRange": "Dec 3 - Dec 8",
+    "longestStreak": 13,
+    "longestStreakRange": "Nov 9 - Nov 21",
     "bestDayCount": 103,
     "bestDayDate": "Dec 3, 2026",
     "topMonthLabel": "Dec 2026",
-    "topMonthCount": 164,
+    "topMonthCount": 177,
     "topWeekday": "Thursday",
-    "activeDaysCount": 34,
+    "activeDaysCount": 42,
     "uptimeLabel": "3m 18d",
     "languageBreakdown": [
       {
-        "name": "TypeScript",
-        "percent": 44,
-        "color": "#3178c6"
-      },
-      {
         "name": "HTML",
-        "percent": 38,
+        "percent": 45,
         "color": "#e34c26"
       },
       {
+        "name": "TypeScript",
+        "percent": 40,
+        "color": "#3178c6"
+      },
+      {
         "name": "Python",
-        "percent": 10,
+        "percent": 12,
         "color": "#3776ab"
       },
       {
         "name": "JavaScript",
-        "percent": 4,
+        "percent": 2,
         "color": "#f1e05a"
       },
       {
         "name": "CSS",
-        "percent": 4,
+        "percent": 1,
         "color": "#563d7c"
       }
     ],
     "scorecard": {
-      "activity": 74,
+      "activity": 81,
       "velocity": 90,
       "polyglot": 96,
-      "consistency": 67,
+      "consistency": 75,
       "shipping": 97,
-      "total": 85,
+      "total": 88,
       "rank": "A+"
     },
-    "ovrRating": 93
+    "ovrRating": 96
   }
 };

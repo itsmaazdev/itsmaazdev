@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="104" viewBox="0 0 392 104" role="img">
+  <title>scamshield — AI scam risk analyzer for SMS, email &amp; QR</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { user-select: none; }
+    @keyframes trace {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .sweep { animation: trace 5s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep { animation: none !important; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="391" height="103" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+  <line x1="12" y1="103" x2="380" y2="103" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="60 180" class="sweep" opacity="0.8" />
+
+  <rect x="16" y="16" width="88" height="18" rx="4" fill="#0284c7" opacity="0.16" />
+  <text x="60" y="28.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle" fill="#0284c7">APPLIED AI</text>
+
+  <text x="16" y="55" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#0f172a">scamshield</text>
+  <text x="16" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#475569">AI scam risk analyzer for SMS, email &amp; QR</text>
+
+  <text x="16" y="88" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#059669">Next.js 16 · TS · AES-256</text>
+  <text x="376" y="88" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" text-anchor="end" fill="#0284c7">Open Repo ↗</text>
+
+  
+</svg>

@@ -177,13 +177,13 @@ export function renderNeofetch(
     },
     {
       y: 146,
-      content: `<tspan fill="${pal.border}">─</tspan> <tspan fill="${pal.accentSecondary}" font-weight="700">Social &amp; Contact</tspan> <tspan fill="${pal.border}">${"─".repeat(33)}</tspan>`,
+      content: `<tspan fill="${pal.border}">─</tspan> <tspan fill="${pal.accentSecondary}" font-weight="700">Social Groups</tspan> <tspan fill="${pal.border}">${"─".repeat(36)}</tspan>`,
     },
     {
       y: 170,
       content: dotRow(
-        ". LinkedIn:",
-        "in/maaz-khan-9124232bb",
+        ". Work:",
+        "GitHub @itsmaazdev · Portfolio (IamMak)",
         cols,
         pal.accentPrimary,
         pal.textMuted,
@@ -193,8 +193,8 @@ export function renderNeofetch(
     {
       y: 190,
       content: dotRow(
-        ". Handles:",
-        "X @maazasifkhan5 · IG khan.maazasif5",
+        ". Pro/Social:",
+        "in/maaz-khan · X @maazasifkhan5 · IG",
         cols,
         pal.accentPrimary,
         pal.textMuted,

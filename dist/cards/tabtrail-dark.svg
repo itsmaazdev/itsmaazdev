@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="132" viewBox="0 0 392 132" role="img">
+  <title>TabTrail — Browser history &amp; tab branching DSA engine</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { user-select: none; }
+    @keyframes trace {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .sweep { animation: trace 5s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep { animation: none !important; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="391" height="131" rx="8" fill="#0a0f17" stroke="#1e293b" />
+  <line x1="12" y1="131" x2="380" y2="131" stroke="#00d9ff" stroke-width="1.5" stroke-dasharray="60 180" class="sweep" opacity="0.8" />
+
+  <rect x="16" y="16" width="66" height="18" rx="4" fill="#00d9ff" opacity="0.16" />
+  <text x="49" y="28.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle" fill="#00d9ff">ENGINE</text>
+
+  <text x="16" y="55" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f1f5f9">TabTrail</text>
+  <text x="16" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Browser history &amp; tab branching DSA engin</text>
+
+  <text x="16" y="116" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#10b981">HTML · JS · Data Structures</text>
+  <text x="376" y="116" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" text-anchor="end" fill="#00d9ff">Open Repo ↗</text>
+
+  
+      <g transform="translate(274, 18)">
+        <rect x="0" y="0" width="102" height="72" rx="5" fill="#0f1724" stroke="#1e293b" />
+        <line x1="16" y1="26" x2="84" y2="26" stroke="#00d9ff" stroke-width="1.6" />
+        <path d="M 42 26 C 52 26, 54 50, 66 50 L 84 50" fill="none" stroke="#10b981" stroke-width="1.6" stroke-dasharray="3 2" />
+        <circle cx="16" cy="26" r="5" fill="#00d9ff" />
+        <circle cx="42" cy="26" r="5" fill="#00d9ff" />
+        <circle cx="68" cy="26" r="4.5" fill="#0f1724" stroke="#00d9ff" stroke-width="1.5" />
+        <circle cx="84" cy="26" r="4" fill="#64748b" />
+        <circle cx="66" cy="50" r="5" fill="#10b981" />
+        <circle cx="84" cy="50" r="4.5" fill="#0f1724" stroke="#10b981" stroke-width="1.5" />
+        <text x="12" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="8" fill="#64748b">HEAD ⇄ BRANCH</text>
+      </g>
+</svg>

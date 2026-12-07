@@ -6,6 +6,7 @@ import { computeAnalytics } from "./analytics.js";
 import { generateAsciiPortrait } from "./ascii.js";
 import { loadGitHubSnapshot } from "./github.js";
 import { renderProfileSvg } from "./renderer.js";
+import { renderProjectCardSvg } from "./cards.js";
 import { renderStandaloneSnakeSvg } from "./snake.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -13,8 +14,10 @@ const rootDir = path.resolve(__dirname, "..");
 
 async function main(): Promise<void> {
   const distDir = path.join(rootDir, "dist");
+  const cardsDir = path.join(distDir, "cards");
   const previewDir = path.join(rootDir, "preview");
   fs.mkdirSync(distDir, { recursive: true });
+  fs.mkdirSync(cardsDir, { recursive: true });
   fs.mkdirSync(previewDir, { recursive: true });
 
   console.log(`[generate] Building profile assets for @${profileConfig.username}...`);
@@ -63,6 +66,32 @@ async function main(): Promise<void> {
   fs.writeFileSync(path.join(distDir, "profile-light.svg"), lightSvg, "utf8");
   fs.writeFileSync(path.join(distDir, "snake-dark.svg"), snakeDark, "utf8");
   fs.writeFileSync(path.join(distDir, "snake-light.svg"), snakeLight, "utf8");
+
+  const cardSlugMap: Record<string, { slug: string; hero: boolean }> = {
+    IamMak: { slug: "portfolio", hero: true },
+    TabTrail: { slug: "tabtrail", hero: true },
+    scamshield: { slug: "scamshield", hero: false },
+    KubeAgent: { slug: "kubeagent", hero: false },
+    "gst-recon-agent": { slug: "recon-agent", hero: false },
+    "b2b-vendor-onboarding-compliance-ojt-sem1-pst": { slug: "vendor-ojt", hero: false },
+  };
+
+  for (const project of profileConfig.featuredProjects) {
+    const meta = cardSlugMap[project.id] || {
+      slug: project.id.toLowerCase(),
+      hero: false,
+    };
+    fs.writeFileSync(
+      path.join(cardsDir, `${meta.slug}-dark.svg`),
+      renderProjectCardSvg(project, profileConfig, "dark", meta.hero),
+      "utf8"
+    );
+    fs.writeFileSync(
+      path.join(cardsDir, `${meta.slug}-light.svg`),
+      renderProjectCardSvg(project, profileConfig, "light", meta.hero),
+      "utf8"
+    );
+  }
 
   // Emit preview metadata bundle so preview/index.html works directly over file:// or HTTP
   const previewPayload = {

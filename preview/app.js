@@ -24,6 +24,30 @@
     toastTimer = setTimeout(() => toastEl.classList.remove("visible"), 2400);
   }
 
+  const CARD_SLUGS = {
+    IamMak: "portfolio",
+    TabTrail: "tabtrail",
+    scamshield: "scamshield",
+    KubeAgent: "kubeagent",
+    "gst-recon-agent": "recon-agent",
+    "b2b-vendor-onboarding-compliance-ojt-sem1-pst": "vendor-ojt",
+  };
+
+  function renderProjectCards(theme) {
+    const projectsGrid = document.getElementById("projectsLinksGrid");
+    const cfg = window.__PROFILE_PREVIEW_DATA__?.config;
+    if (!projectsGrid || !cfg || !Array.isArray(cfg.featuredProjects)) return;
+    projectsGrid.innerHTML = cfg.featuredProjects
+      .map((p) => {
+        const slug = CARD_SLUGS[p.id];
+        if (slug) {
+          return `<a class="project-card-link" href="${p.url}" target="_blank" rel="noreferrer"><img src="../dist/cards/${slug}-${theme}.svg" alt="${p.name}" /></a>`;
+        }
+        return `<a class="project-pill" href="${p.url}" target="_blank" rel="noreferrer"><strong>${p.name}</strong><span>${p.tagline}</span></a>`;
+      })
+      .join("");
+  }
+
   function applyTheme(nextTheme) {
     activeTheme = nextTheme;
     htmlEl.setAttribute("data-theme", nextTheme);
@@ -36,6 +60,7 @@
     if (snakeImg) {
       snakeImg.src = `../dist/snake-${nextTheme}.svg?t=${Date.now()}`;
     }
+    renderProjectCards(nextTheme);
   }
 
   function switchView(target) {
@@ -117,22 +142,30 @@
         .join("");
     }
 
-    const projectsGrid = document.getElementById("projectsLinksGrid");
-    if (projectsGrid && Array.isArray(config.featuredProjects)) {
-      projectsGrid.innerHTML = config.featuredProjects
-        .map(
-          (p) =>
-            `<a class="project-pill" href="${p.url}" target="_blank" rel="noreferrer"><strong>${p.name}</strong><span>${p.tagline}</span></a>`
-        )
-        .join("");
-    }
+    renderProjectCards(activeTheme);
 
     const socialsRow = document.getElementById("socialLinksRow");
     if (socialsRow && Array.isArray(config.socials)) {
-      socialsRow.innerHTML = config.socials
+      const groups = new Map();
+      for (const s of config.socials) {
+        const g = s.group || "Other";
+        if (!groups.has(g)) groups.set(g, []);
+        groups.get(g).push(s);
+      }
+      socialsRow.innerHTML = Array.from(groups.entries())
         .map(
-          (s) =>
-            `<a class="social-chip" href="${s.url}" target="_blank" rel="noreferrer">${s.label} · ${s.handle}</a>`
+          ([groupName, items]) => `
+          <div class="social-group">
+            <div class="social-group-title">${groupName}</div>
+            <div class="social-group-items">
+              ${items
+                .map(
+                  (s) =>
+                    `<a class="social-chip" href="${s.url}" target="_blank" rel="noreferrer">${s.label} · ${s.handle}</a>`
+                )
+                .join("")}
+            </div>
+          </div>`
         )
         .join("");
     }

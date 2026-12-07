@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="104" viewBox="0 0 392 104" role="img">
+  <title>b2b-vendor-ojt — Vendor compliance &amp; state-machine portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { user-select: none; }
+    @keyframes trace {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .sweep { animation: trace 5s linear infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep { animation: none !important; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="391" height="103" rx="8" fill="#0a0f17" stroke="#1e293b" />
+  <line x1="12" y1="103" x2="380" y2="103" stroke="#00d9ff" stroke-width="1.5" stroke-dasharray="60 180" class="sweep" opacity="0.8" />
+
+  <rect x="16" y="16" width="74" height="18" rx="4" fill="#00d9ff" opacity="0.16" />
+  <text x="53" y="28.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" text-anchor="middle" fill="#00d9ff">OJT SHIP</text>
+
+  <text x="16" y="55" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="16" font-weight="700" fill="#f1f5f9">b2b-vendor-ojt</text>
+  <text x="16" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" fill="#94a3b8">Vendor compliance &amp; state-machine portal</text>
+
+  <text x="16" y="88" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" fill="#10b981">JavaScript · Enterprise UX</text>
+  <text x="376" y="88" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" font-weight="600" text-anchor="end" fill="#00d9ff">Open Repo ↗</text>
+
+  
+</svg>
