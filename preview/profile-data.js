@@ -1,5 +1,5 @@
 window.__PROFILE_PREVIEW_DATA__ = {
-  "generatedAt": "2026-12-07T20:03:17.615Z",
+  "generatedAt": "2026-12-07T20:03:52.177Z",
   "config": {
     "username": "itsmaazdev",
     "displayName": "MAAZ KHAN (MAK)",
@@ -222,7 +222,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     ]
   },
   "snapshot": {
-    "fetchedAt": "2026-12-07T20:03:17.482Z",
+    "fetchedAt": "2026-12-07T20:03:52.084Z",
     "source": "github-graphql",
     "user": {
       "login": "itsmaazdev",
@@ -242,15 +242,15 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "reposCount": 30
   },
   "analytics": {
-    "totalContributions": 350,
-    "currentStreak": 6,
-    "currentStreakRange": "Dec 3 - Dec 8",
-    "longestStreak": 13,
-    "longestStreakRange": "Nov 9 - Nov 21",
+    "totalContributions": 272,
+    "currentStreak": 1,
+    "currentStreakRange": "Dec 7, 2026",
+    "longestStreak": 10,
+    "longestStreakRange": "Nov 12 - Nov 21",
     "bestDayCount": 103,
     "bestDayDate": "Dec 3, 2026",
     "topMonthLabel": "Dec 2026",
-    "topMonthCount": 179,
+    "topMonthCount": 164,
     "topWeekday": "Thursday",
     "activeDaysCount": 30,
     "uptimeLabel": "3m 18d",
@@ -282,7 +282,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
       }
     ],
     "scorecard": {
-      "activity": 82,
+      "activity": 71,
       "velocity": 90,
       "polyglot": 96,
       "consistency": 66,
