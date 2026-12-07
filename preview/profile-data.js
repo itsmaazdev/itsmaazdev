@@ -1,0 +1,282 @@
+window.__PROFILE_PREVIEW_DATA__ = {
+  "generatedAt": "2026-12-07T19:42:06.136Z",
+  "config": {
+    "username": "itsmaazdev",
+    "displayName": "MAAZ KHAN (MAK)",
+    "monogram": "MAK",
+    "asciiBannerText": "MAAZ KHAN",
+    "headline": "Full-Stack & Applied AI Engineer",
+    "subheadline": "Building AI-native tools, cloud systems & web apps.",
+    "school": "Polaris School of Technology",
+    "degree": "B.Tech Applied AI",
+    "batch": "Class of 2026-2030",
+    "location": "Bengaluru, India",
+    "careerTarget": "SWE 2030 · Open for 2026 Internships",
+    "statusPill": "BUILDING AI SYSTEMS · BLR",
+    "avatarPath": "assets/avatar.jpg",
+    "fallbackSnapshotPath": "assets/snapshot-fallback.json",
+    "theme": {
+      "dark": {
+        "canvasBg": "#05070b",
+        "cardBg": "#0a0f17",
+        "panelBg": "#0f1724",
+        "border": "#1e293b",
+        "textPrimary": "#f1f5f9",
+        "textSecondary": "#94a3b8",
+        "textMuted": "#64748b",
+        "accentPrimary": "#00d9ff",
+        "accentSecondary": "#10b981",
+        "accentWarm": "#f59e0b",
+        "heatLevels": [
+          "#111827",
+          "#0c4a6e",
+          "#0284c7",
+          "#00b4d8",
+          "#22d3ee"
+        ]
+      },
+      "light": {
+        "canvasBg": "#f8fafc",
+        "cardBg": "#ffffff",
+        "panelBg": "#f1f5f9",
+        "border": "#cbd5e1",
+        "textPrimary": "#0f172a",
+        "textSecondary": "#475569",
+        "textMuted": "#64748b",
+        "accentPrimary": "#0284c7",
+        "accentSecondary": "#059669",
+        "accentWarm": "#d97706",
+        "heatLevels": [
+          "#e2e8f0",
+          "#bae6fd",
+          "#38bdf8",
+          "#0284c7",
+          "#0369a1"
+        ]
+      }
+    },
+    "featuredProjects": [
+      {
+        "id": "scamshield",
+        "name": "scamshield",
+        "tagline": "AI scam risk analyzer for SMS, email & QR",
+        "stack": "Next.js 16 · TS · AES-256",
+        "category": "Applied AI",
+        "url": "https://github.com/itsmaazdev/scamshield"
+      },
+      {
+        "id": "KubeAgent",
+        "name": "KubeAgent",
+        "tagline": "Containerized FastAPI AI agent for K8s",
+        "stack": "Python · FastAPI · K8s",
+        "category": "Cloud AI",
+        "url": "https://github.com/itsmaazdev/KubeAgent"
+      },
+      {
+        "id": "gst-recon-agent",
+        "name": "gst-recon-agent",
+        "tagline": "Multi-agent GST Rule 88D ITC recovery",
+        "stack": "AWS Bedrock · TS · FastAPI",
+        "category": "Agents",
+        "url": "https://github.com/itsmaazdev/gst-recon-agent"
+      },
+      {
+        "id": "b2b-vendor-onboarding-compliance-ojt-sem1-pst",
+        "name": "b2b-vendor-ojt",
+        "tagline": "Vendor compliance & state-machine portal",
+        "stack": "JavaScript · Enterprise UX",
+        "category": "OJT Ship",
+        "url": "https://github.com/itsmaazdev/b2b-vendor-onboarding-compliance-ojt-sem1-pst"
+      },
+      {
+        "id": "IamMak",
+        "name": "IamMak",
+        "tagline": "AI-native developer portfolio & command UX",
+        "stack": "Next.js 16 · Framer Motion",
+        "category": "Web App",
+        "url": "https://github.com/itsmaazdev/IamMak"
+      },
+      {
+        "id": "switch",
+        "name": "switch",
+        "tagline": "Open-source AI teammates for Slack, Discord & Teams",
+        "stack": "Python · Multi-Agent",
+        "category": "OSS Fork",
+        "url": "https://github.com/itsmaazdev/switch"
+      }
+    ],
+    "techStack": [
+      {
+        "id": "ts",
+        "label": "TypeScript",
+        "short": "TS",
+        "color": "#3178c6"
+      },
+      {
+        "id": "next",
+        "label": "Next.js 16",
+        "short": "NX",
+        "color": "#00d9ff"
+      },
+      {
+        "id": "py",
+        "label": "Python 3",
+        "short": "PY",
+        "color": "#3776ab"
+      },
+      {
+        "id": "react",
+        "label": "React 19",
+        "short": "RC",
+        "color": "#61dafb"
+      },
+      {
+        "id": "fastapi",
+        "label": "FastAPI",
+        "short": "FA",
+        "color": "#059669"
+      },
+      {
+        "id": "cpp",
+        "label": "C++20",
+        "short": "C++",
+        "color": "#00599c"
+      },
+      {
+        "id": "k8s",
+        "label": "K8s/Docker",
+        "short": "K8",
+        "color": "#326ce5"
+      },
+      {
+        "id": "aws",
+        "label": "Bedrock AI",
+        "short": "AI",
+        "color": "#f59e0b"
+      }
+    ],
+    "marqueeItems": [
+      "Next.js 16",
+      "TypeScript 5",
+      "Python 3",
+      "FastAPI",
+      "React 19",
+      "AWS Bedrock",
+      "Kubernetes",
+      "Docker",
+      "C++20 DSA",
+      "Tailwind CSS",
+      "SQLite",
+      "Web Crypto AES-256"
+    ],
+    "socials": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "handle": "@itsmaazdev",
+        "url": "https://github.com/itsmaazdev"
+      },
+      {
+        "id": "linkedin",
+        "label": "LinkedIn",
+        "handle": "maaz-khan-9124232bb",
+        "url": "https://www.linkedin.com/in/maaz-khan-9124232bb/"
+      },
+      {
+        "id": "x",
+        "label": "X",
+        "handle": "@maazasifkhan5",
+        "url": "https://x.com/maazasifkhan5"
+      },
+      {
+        "id": "instagram",
+        "label": "Instagram",
+        "handle": "@khan.maazasif5",
+        "url": "https://www.instagram.com/khan.maazasif5/"
+      },
+      {
+        "id": "discord",
+        "label": "Discord",
+        "handle": "maazkhan-26796",
+        "url": "https://discord.com/users/maazkhan-26796"
+      },
+      {
+        "id": "email",
+        "label": "Email",
+        "handle": "maazkhan96271@gmail.com",
+        "url": "mailto:maazkhan96271@gmail.com"
+      }
+    ]
+  },
+  "snapshot": {
+    "fetchedAt": "2026-12-07T19:42:06.013Z",
+    "source": "github-graphql",
+    "user": {
+      "login": "itsmaazdev",
+      "name": "Maaz Khan (MAK)",
+      "bio": "CS undergrad at Polaris School of Technology, Bengaluru. Building AI-native tools, cloud systems, and scalable web apps. Passionate about open-source contribute",
+      "company": "Polaris school of technology",
+      "location": "bangalore, karnataka, india.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
+      "publicRepos": 31,
+      "originalRepos": 7,
+      "followers": 4,
+      "following": 12,
+      "totalStars": 1,
+      "totalForks": 0,
+      "createdAt": "2026-08-21T12:58:57Z"
+    },
+    "reposCount": 31
+  },
+  "analytics": {
+    "totalContributions": 364,
+    "currentStreak": 6,
+    "currentStreakRange": "Dec 3 - Dec 8",
+    "longestStreak": 16,
+    "longestStreakRange": "Nov 6 - Nov 21",
+    "bestDayCount": 103,
+    "bestDayDate": "Dec 3, 2026",
+    "topMonthLabel": "Dec 2026",
+    "topMonthCount": 172,
+    "topWeekday": "Thursday",
+    "activeDaysCount": 44,
+    "uptimeLabel": "3m 18d",
+    "languageBreakdown": [
+      {
+        "name": "TypeScript",
+        "percent": 43,
+        "color": "#3178c6"
+      },
+      {
+        "name": "HTML",
+        "percent": 40,
+        "color": "#e34c26"
+      },
+      {
+        "name": "Python",
+        "percent": 10,
+        "color": "#3776ab"
+      },
+      {
+        "name": "JavaScript",
+        "percent": 4,
+        "color": "#f1e05a"
+      },
+      {
+        "name": "CSS",
+        "percent": 3,
+        "color": "#563d7c"
+      }
+    ],
+    "scorecard": {
+      "activity": 84,
+      "velocity": 90,
+      "polyglot": 96,
+      "consistency": 81,
+      "shipping": 97,
+      "total": 90,
+      "rank": "S"
+    },
+    "ovrRating": 96
+  }
+};

@@ -1,0 +1,54 @@
+name: Refresh GitHub Profile SVGs
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 0 * * *"
+  push:
+    branches:
+      - main
+    paths:
+      - "config/**"
+      - "src/**"
+      - "assets/avatar.jpg"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile-svgs
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck & Generate Animated SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: npm run build
+
+      - name: Commit updated profile SVGs
+        run: |
+          if [ -n "$(git status --porcelain dist/ assets/snapshot-fallback.json assets/avatar.jpg preview/profile-data.js)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add dist/ assets/snapshot-fallback.json assets/avatar.jpg preview/profile-data.js
+            git commit -m "chore: refresh live github profile svgs [skip ci]"
+            git push
+          else
+            echo "No SVG or telemetry changes to commit."
+          fi

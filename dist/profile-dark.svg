@@ -1,0 +1,1026 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="2084" viewBox="0 0 800 2084" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+  <title>MAAZ KHAN (MAK) (@itsmaazdev) — GitHub Terminal Profile</title>
+  <style>
+    * { box-sizing: border-box; }
+    text { user-select: none; }
+
+    @keyframes sweepTrace {
+      0% { stroke-dashoffset: 310; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .sweep-line {
+      animation: sweepTrace 5.5s linear infinite;
+    }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+    .pulse-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pulseDot 2s ease-in-out infinite;
+    }
+
+    @keyframes asciiReveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .ascii-row {
+      opacity: 0;
+      animation: asciiReveal 80ms ease-out forwards;
+    }
+
+    @keyframes barGrow {
+      from { transform: scaleX(0); opacity: 0.3; }
+      to { transform: scaleX(1); opacity: 1; }
+    }
+    .bar-grow {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: barGrow 450ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @keyframes fadeItem {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    .fade-item {
+      animation: fadeItem 380ms ease-out both;
+    }
+
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .blink-cursor {
+      animation: blinkCursor 1.1s step-end infinite;
+    }
+
+    @keyframes holoSheen {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.8; }
+    }
+    .holo-sheen {
+      animation: holoSheen 4.5s ease-in-out infinite;
+    }
+
+    @keyframes hm_dark-s0{0.00%{transform:translate(44.0px,66.0px)}0.97%{transform:translate(57.5px,66.0px)}1.94%{transform:translate(71.0px,66.0px)}2.91%{transform:translate(84.5px,66.0px)}3.88%{transform:translate(98.0px,66.0px)}4.85%{transform:translate(111.5px,66.0px)}5.83%{transform:translate(125.0px,66.0px)}6.80%{transform:translate(138.5px,66.0px)}7.77%{transform:translate(152.0px,66.0px)}8.74%{transform:translate(165.5px,66.0px)}9.71%{transform:translate(179.0px,66.0px)}10.68%{transform:translate(192.5px,66.0px)}11.65%{transform:translate(206.0px,66.0px)}12.62%{transform:translate(219.5px,66.0px)}13.59%{transform:translate(233.0px,66.0px)}14.56%{transform:translate(246.5px,66.0px)}15.53%{transform:translate(260.0px,66.0px)}16.50%{transform:translate(273.5px,66.0px)}17.48%{transform:translate(287.0px,66.0px)}18.45%{transform:translate(300.5px,66.0px)}19.42%{transform:translate(314.0px,66.0px)}20.39%{transform:translate(327.5px,66.0px)}21.36%{transform:translate(341.0px,66.0px)}22.33%{transform:translate(354.5px,66.0px)}23.30%{transform:translate(368.0px,66.0px)}24.27%{transform:translate(381.5px,66.0px)}25.24%{transform:translate(395.0px,66.0px)}26.21%{transform:translate(408.5px,66.0px)}27.18%{transform:translate(422.0px,66.0px)}28.16%{transform:translate(435.5px,66.0px)}29.13%{transform:translate(449.0px,66.0px)}30.10%{transform:translate(462.5px,66.0px)}31.07%{transform:translate(476.0px,66.0px)}32.04%{transform:translate(489.5px,66.0px)}33.01%{transform:translate(503.0px,66.0px)}33.98%{transform:translate(516.5px,66.0px)}34.95%{transform:translate(530.0px,66.0px)}35.92%{transform:translate(530.0px,79.5px)}36.89%{transform:translate(530.0px,93.0px)}37.86%{transform:translate(530.0px,106.5px)}38.83%{transform:translate(530.0px,120.0px)}39.81%{transform:translate(530.0px,133.5px)}40.78%{transform:translate(543.5px,133.5px)}41.75%{transform:translate(557.0px,133.5px)}42.72%{transform:translate(570.5px,133.5px)}43.69%{transform:translate(584.0px,133.5px)}44.66%{transform:translate(597.5px,133.5px)}45.63%{transform:translate(611.0px,133.5px)}46.60%{transform:translate(624.5px,133.5px)}47.57%{transform:translate(624.5px,120.0px)}48.54%{transform:translate(624.5px,106.5px)}49.51%{transform:translate(624.5px,93.0px)}50.49%{transform:translate(624.5px,79.5px)}51.46%{transform:translate(624.5px,66.0px)}52.43%{transform:translate(611.0px,66.0px)}53.40%{transform:translate(597.5px,66.0px)}54.37%{transform:translate(611.0px,66.0px)}55.34%{transform:translate(624.5px,66.0px)}56.31%{transform:translate(638.0px,66.0px)}57.28%{transform:translate(651.5px,66.0px)}58.25%{transform:translate(651.5px,79.5px)}59.22%{transform:translate(651.5px,93.0px)}60.19%{transform:translate(665.0px,93.0px)}61.17%{transform:translate(665.0px,106.5px)}62.14%{transform:translate(665.0px,120.0px)}63.11%{transform:translate(665.0px,133.5px)}64.08%{transform:translate(651.5px,133.5px)}65.05%{transform:translate(638.0px,133.5px)}66.02%{transform:translate(651.5px,133.5px)}66.99%{transform:translate(665.0px,133.5px)}67.96%{transform:translate(678.5px,133.5px)}68.93%{transform:translate(678.5px,147.0px)}69.90%{transform:translate(692.0px,147.0px)}70.87%{transform:translate(692.0px,133.5px)}71.84%{transform:translate(692.0px,120.0px)}72.82%{transform:translate(692.0px,106.5px)}73.79%{transform:translate(692.0px,93.0px)}74.76%{transform:translate(692.0px,79.5px)}75.73%{transform:translate(692.0px,66.0px)}76.70%{transform:translate(705.5px,66.0px)}77.67%{transform:translate(705.5px,79.5px)}78.64%{transform:translate(705.5px,93.0px)}79.61%{transform:translate(705.5px,106.5px)}80.58%{transform:translate(705.5px,120.0px)}81.55%{transform:translate(705.5px,133.5px)}82.52%{transform:translate(705.5px,147.0px)}83.50%{transform:translate(719.0px,147.0px)}84.47%{transform:translate(719.0px,133.5px)}85.44%{transform:translate(719.0px,120.0px)}86.41%{transform:translate(719.0px,106.5px)}87.38%{transform:translate(719.0px,93.0px)}88.35%{transform:translate(719.0px,79.5px)}89.32%{transform:translate(732.5px,79.5px)}90.29%{transform:translate(732.5px,66.0px)}91.26%{transform:translate(746.0px,66.0px)}92.23%{transform:translate(746.0px,79.5px)}93.20%{transform:translate(746.0px,93.0px)}94.17%{transform:translate(732.5px,93.0px)}95.15%{transform:translate(732.5px,106.5px)}96.12%{transform:translate(732.5px,120.0px)}97.09%{transform:translate(732.5px,133.5px)}98.06%{transform:translate(732.5px,147.0px)}99.03%{transform:translate(746.0px,147.0px)}100.00%{transform:translate(759.5px,147.0px)}}.hm_dark-s0{animation:hm_dark-s0 16500ms linear infinite;}
+@keyframes hm_dark-s1{0.00%{transform:translate(44.9px,66.9px)}0.97%{transform:translate(44.9px,66.9px)}1.94%{transform:translate(44.9px,66.9px)}2.91%{transform:translate(58.4px,66.9px)}3.88%{transform:translate(71.9px,66.9px)}4.85%{transform:translate(85.4px,66.9px)}5.83%{transform:translate(98.9px,66.9px)}6.80%{transform:translate(112.4px,66.9px)}7.77%{transform:translate(125.9px,66.9px)}8.74%{transform:translate(139.4px,66.9px)}9.71%{transform:translate(152.9px,66.9px)}10.68%{transform:translate(166.4px,66.9px)}11.65%{transform:translate(179.9px,66.9px)}12.62%{transform:translate(193.4px,66.9px)}13.59%{transform:translate(206.9px,66.9px)}14.56%{transform:translate(220.4px,66.9px)}15.53%{transform:translate(233.9px,66.9px)}16.50%{transform:translate(247.4px,66.9px)}17.48%{transform:translate(260.9px,66.9px)}18.45%{transform:translate(274.4px,66.9px)}19.42%{transform:translate(287.9px,66.9px)}20.39%{transform:translate(301.4px,66.9px)}21.36%{transform:translate(314.9px,66.9px)}22.33%{transform:translate(328.4px,66.9px)}23.30%{transform:translate(341.9px,66.9px)}24.27%{transform:translate(355.4px,66.9px)}25.24%{transform:translate(368.9px,66.9px)}26.21%{transform:translate(382.4px,66.9px)}27.18%{transform:translate(395.9px,66.9px)}28.16%{transform:translate(409.4px,66.9px)}29.13%{transform:translate(422.9px,66.9px)}30.10%{transform:translate(436.4px,66.9px)}31.07%{transform:translate(449.9px,66.9px)}32.04%{transform:translate(463.4px,66.9px)}33.01%{transform:translate(476.9px,66.9px)}33.98%{transform:translate(490.4px,66.9px)}34.95%{transform:translate(503.9px,66.9px)}35.92%{transform:translate(517.4px,66.9px)}36.89%{transform:translate(530.9px,66.9px)}37.86%{transform:translate(530.9px,80.4px)}38.83%{transform:translate(530.9px,93.9px)}39.81%{transform:translate(530.9px,107.4px)}40.78%{transform:translate(530.9px,120.9px)}41.75%{transform:translate(530.9px,134.4px)}42.72%{transform:translate(544.4px,134.4px)}43.69%{transform:translate(557.9px,134.4px)}44.66%{transform:translate(571.4px,134.4px)}45.63%{transform:translate(584.9px,134.4px)}46.60%{transform:translate(598.4px,134.4px)}47.57%{transform:translate(611.9px,134.4px)}48.54%{transform:translate(625.4px,134.4px)}49.51%{transform:translate(625.4px,120.9px)}50.49%{transform:translate(625.4px,107.4px)}51.46%{transform:translate(625.4px,93.9px)}52.43%{transform:translate(625.4px,80.4px)}53.40%{transform:translate(625.4px,66.9px)}54.37%{transform:translate(611.9px,66.9px)}55.34%{transform:translate(598.4px,66.9px)}56.31%{transform:translate(611.9px,66.9px)}57.28%{transform:translate(625.4px,66.9px)}58.25%{transform:translate(638.9px,66.9px)}59.22%{transform:translate(652.4px,66.9px)}60.19%{transform:translate(652.4px,80.4px)}61.17%{transform:translate(652.4px,93.9px)}62.14%{transform:translate(665.9px,93.9px)}63.11%{transform:translate(665.9px,107.4px)}64.08%{transform:translate(665.9px,120.9px)}65.05%{transform:translate(665.9px,134.4px)}66.02%{transform:translate(652.4px,134.4px)}66.99%{transform:translate(638.9px,134.4px)}67.96%{transform:translate(652.4px,134.4px)}68.93%{transform:translate(665.9px,134.4px)}69.90%{transform:translate(679.4px,134.4px)}70.87%{transform:translate(679.4px,147.9px)}71.84%{transform:translate(692.9px,147.9px)}72.82%{transform:translate(692.9px,134.4px)}73.79%{transform:translate(692.9px,120.9px)}74.76%{transform:translate(692.9px,107.4px)}75.73%{transform:translate(692.9px,93.9px)}76.70%{transform:translate(692.9px,80.4px)}77.67%{transform:translate(692.9px,66.9px)}78.64%{transform:translate(706.4px,66.9px)}79.61%{transform:translate(706.4px,80.4px)}80.58%{transform:translate(706.4px,93.9px)}81.55%{transform:translate(706.4px,107.4px)}82.52%{transform:translate(706.4px,120.9px)}83.50%{transform:translate(706.4px,134.4px)}84.47%{transform:translate(706.4px,147.9px)}85.44%{transform:translate(719.9px,147.9px)}86.41%{transform:translate(719.9px,134.4px)}87.38%{transform:translate(719.9px,120.9px)}88.35%{transform:translate(719.9px,107.4px)}89.32%{transform:translate(719.9px,93.9px)}90.29%{transform:translate(719.9px,80.4px)}91.26%{transform:translate(733.4px,80.4px)}92.23%{transform:translate(733.4px,66.9px)}93.20%{transform:translate(746.9px,66.9px)}94.17%{transform:translate(746.9px,80.4px)}95.15%{transform:translate(746.9px,93.9px)}96.12%{transform:translate(733.4px,93.9px)}97.09%{transform:translate(733.4px,107.4px)}98.06%{transform:translate(733.4px,120.9px)}99.03%{transform:translate(733.4px,134.4px)}100.00%{transform:translate(733.4px,147.9px)}}.hm_dark-s1{animation:hm_dark-s1 16500ms linear infinite;}
+@keyframes hm_dark-s2{0.00%{transform:translate(45.6px,67.7px)}0.97%{transform:translate(45.6px,67.7px)}1.94%{transform:translate(45.6px,67.7px)}2.91%{transform:translate(45.6px,67.7px)}3.88%{transform:translate(45.6px,67.7px)}4.85%{transform:translate(59.1px,67.7px)}5.83%{transform:translate(72.7px,67.7px)}6.80%{transform:translate(86.2px,67.7px)}7.77%{transform:translate(99.7px,67.7px)}8.74%{transform:translate(113.2px,67.7px)}9.71%{transform:translate(126.7px,67.7px)}10.68%{transform:translate(140.2px,67.7px)}11.65%{transform:translate(153.7px,67.7px)}12.62%{transform:translate(167.2px,67.7px)}13.59%{transform:translate(180.7px,67.7px)}14.56%{transform:translate(194.2px,67.7px)}15.53%{transform:translate(207.7px,67.7px)}16.50%{transform:translate(221.2px,67.7px)}17.48%{transform:translate(234.7px,67.7px)}18.45%{transform:translate(248.2px,67.7px)}19.42%{transform:translate(261.6px,67.7px)}20.39%{transform:translate(275.1px,67.7px)}21.36%{transform:translate(288.6px,67.7px)}22.33%{transform:translate(302.1px,67.7px)}23.30%{transform:translate(315.6px,67.7px)}24.27%{transform:translate(329.1px,67.7px)}25.24%{transform:translate(342.6px,67.7px)}26.21%{transform:translate(356.1px,67.7px)}27.18%{transform:translate(369.6px,67.7px)}28.16%{transform:translate(383.1px,67.7px)}29.13%{transform:translate(396.6px,67.7px)}30.10%{transform:translate(410.1px,67.7px)}31.07%{transform:translate(423.6px,67.7px)}32.04%{transform:translate(437.1px,67.7px)}33.01%{transform:translate(450.6px,67.7px)}33.98%{transform:translate(464.1px,67.7px)}34.95%{transform:translate(477.6px,67.7px)}35.92%{transform:translate(491.1px,67.7px)}36.89%{transform:translate(504.6px,67.7px)}37.86%{transform:translate(518.1px,67.7px)}38.83%{transform:translate(531.6px,67.7px)}39.81%{transform:translate(531.6px,81.2px)}40.78%{transform:translate(531.6px,94.7px)}41.75%{transform:translate(531.6px,108.2px)}42.72%{transform:translate(531.6px,121.7px)}43.69%{transform:translate(531.6px,135.2px)}44.66%{transform:translate(545.1px,135.2px)}45.63%{transform:translate(558.6px,135.2px)}46.60%{transform:translate(572.1px,135.2px)}47.57%{transform:translate(585.6px,135.2px)}48.54%{transform:translate(599.1px,135.2px)}49.51%{transform:translate(612.6px,135.2px)}50.49%{transform:translate(626.1px,135.2px)}51.46%{transform:translate(626.1px,121.7px)}52.43%{transform:translate(626.1px,108.2px)}53.40%{transform:translate(626.1px,94.7px)}54.37%{transform:translate(626.1px,81.2px)}55.34%{transform:translate(626.1px,67.7px)}56.31%{transform:translate(612.6px,67.7px)}57.28%{transform:translate(599.1px,67.7px)}58.25%{transform:translate(612.6px,67.7px)}59.22%{transform:translate(626.1px,67.7px)}60.19%{transform:translate(639.6px,67.7px)}61.17%{transform:translate(653.1px,67.7px)}62.14%{transform:translate(653.1px,81.2px)}63.11%{transform:translate(653.1px,94.7px)}64.08%{transform:translate(666.6px,94.7px)}65.05%{transform:translate(666.6px,108.2px)}66.02%{transform:translate(666.6px,121.7px)}66.99%{transform:translate(666.6px,135.2px)}67.96%{transform:translate(653.1px,135.2px)}68.93%{transform:translate(639.6px,135.2px)}69.90%{transform:translate(653.1px,135.2px)}70.87%{transform:translate(666.6px,135.2px)}71.84%{transform:translate(680.1px,135.2px)}72.82%{transform:translate(680.1px,148.7px)}73.79%{transform:translate(693.6px,148.7px)}74.76%{transform:translate(693.6px,135.2px)}75.73%{transform:translate(693.6px,121.7px)}76.70%{transform:translate(693.6px,108.2px)}77.67%{transform:translate(693.6px,94.7px)}78.64%{transform:translate(693.6px,81.2px)}79.61%{transform:translate(693.6px,67.7px)}80.58%{transform:translate(707.1px,67.7px)}81.55%{transform:translate(707.1px,81.2px)}82.52%{transform:translate(707.1px,94.7px)}83.50%{transform:translate(707.1px,108.2px)}84.47%{transform:translate(707.1px,121.7px)}85.44%{transform:translate(707.1px,135.2px)}86.41%{transform:translate(707.1px,148.7px)}87.38%{transform:translate(720.6px,148.7px)}88.35%{transform:translate(720.6px,135.2px)}89.32%{transform:translate(720.6px,121.7px)}90.29%{transform:translate(720.6px,108.2px)}91.26%{transform:translate(720.6px,94.7px)}92.23%{transform:translate(720.6px,81.2px)}93.20%{transform:translate(734.1px,81.2px)}94.17%{transform:translate(734.1px,67.7px)}95.15%{transform:translate(747.6px,67.7px)}96.12%{transform:translate(747.6px,81.2px)}97.09%{transform:translate(747.6px,94.7px)}98.06%{transform:translate(734.1px,94.7px)}99.03%{transform:translate(734.1px,108.2px)}100.00%{transform:translate(734.1px,121.7px)}}.hm_dark-s2{animation:hm_dark-s2 16500ms linear infinite;}
+@keyframes hm_dark-s3{0.00%{transform:translate(46.4px,68.4px)}0.97%{transform:translate(46.4px,68.4px)}1.94%{transform:translate(46.4px,68.4px)}2.91%{transform:translate(46.4px,68.4px)}3.88%{transform:translate(46.4px,68.4px)}4.85%{transform:translate(46.4px,68.4px)}5.83%{transform:translate(46.4px,68.4px)}6.80%{transform:translate(59.9px,68.4px)}7.77%{transform:translate(73.4px,68.4px)}8.74%{transform:translate(86.9px,68.4px)}9.71%{transform:translate(100.4px,68.4px)}10.68%{transform:translate(113.9px,68.4px)}11.65%{transform:translate(127.4px,68.4px)}12.62%{transform:translate(140.9px,68.4px)}13.59%{transform:translate(154.4px,68.4px)}14.56%{transform:translate(167.9px,68.4px)}15.53%{transform:translate(181.4px,68.4px)}16.50%{transform:translate(194.9px,68.4px)}17.48%{transform:translate(208.4px,68.4px)}18.45%{transform:translate(221.9px,68.4px)}19.42%{transform:translate(235.4px,68.4px)}20.39%{transform:translate(248.9px,68.4px)}21.36%{transform:translate(262.4px,68.4px)}22.33%{transform:translate(275.9px,68.4px)}23.30%{transform:translate(289.4px,68.4px)}24.27%{transform:translate(302.9px,68.4px)}25.24%{transform:translate(316.4px,68.4px)}26.21%{transform:translate(329.9px,68.4px)}27.18%{transform:translate(343.4px,68.4px)}28.16%{transform:translate(356.9px,68.4px)}29.13%{transform:translate(370.4px,68.4px)}30.10%{transform:translate(383.9px,68.4px)}31.07%{transform:translate(397.4px,68.4px)}32.04%{transform:translate(410.9px,68.4px)}33.01%{transform:translate(424.4px,68.4px)}33.98%{transform:translate(437.9px,68.4px)}34.95%{transform:translate(451.4px,68.4px)}35.92%{transform:translate(464.9px,68.4px)}36.89%{transform:translate(478.4px,68.4px)}37.86%{transform:translate(491.9px,68.4px)}38.83%{transform:translate(505.4px,68.4px)}39.81%{transform:translate(518.9px,68.4px)}40.78%{transform:translate(532.4px,68.4px)}41.75%{transform:translate(532.4px,81.9px)}42.72%{transform:translate(532.4px,95.4px)}43.69%{transform:translate(532.4px,108.9px)}44.66%{transform:translate(532.4px,122.4px)}45.63%{transform:translate(532.4px,135.9px)}46.60%{transform:translate(545.9px,135.9px)}47.57%{transform:translate(559.4px,135.9px)}48.54%{transform:translate(572.9px,135.9px)}49.51%{transform:translate(586.4px,135.9px)}50.49%{transform:translate(599.9px,135.9px)}51.46%{transform:translate(613.4px,135.9px)}52.43%{transform:translate(626.9px,135.9px)}53.40%{transform:translate(626.9px,122.4px)}54.37%{transform:translate(626.9px,108.9px)}55.34%{transform:translate(626.9px,95.4px)}56.31%{transform:translate(626.9px,81.9px)}57.28%{transform:translate(626.9px,68.4px)}58.25%{transform:translate(613.4px,68.4px)}59.22%{transform:translate(599.9px,68.4px)}60.19%{transform:translate(613.4px,68.4px)}61.17%{transform:translate(626.9px,68.4px)}62.14%{transform:translate(640.4px,68.4px)}63.11%{transform:translate(653.9px,68.4px)}64.08%{transform:translate(653.9px,81.9px)}65.05%{transform:translate(653.9px,95.4px)}66.02%{transform:translate(667.4px,95.4px)}66.99%{transform:translate(667.4px,108.9px)}67.96%{transform:translate(667.4px,122.4px)}68.93%{transform:translate(667.4px,135.9px)}69.90%{transform:translate(653.9px,135.9px)}70.87%{transform:translate(640.4px,135.9px)}71.84%{transform:translate(653.9px,135.9px)}72.82%{transform:translate(667.4px,135.9px)}73.79%{transform:translate(680.9px,135.9px)}74.76%{transform:translate(680.9px,149.4px)}75.73%{transform:translate(694.4px,149.4px)}76.70%{transform:translate(694.4px,135.9px)}77.67%{transform:translate(694.4px,122.4px)}78.64%{transform:translate(694.4px,108.9px)}79.61%{transform:translate(694.4px,95.4px)}80.58%{transform:translate(694.4px,81.9px)}81.55%{transform:translate(694.4px,68.4px)}82.52%{transform:translate(707.9px,68.4px)}83.50%{transform:translate(707.9px,81.9px)}84.47%{transform:translate(707.9px,95.4px)}85.44%{transform:translate(707.9px,108.9px)}86.41%{transform:translate(707.9px,122.4px)}87.38%{transform:translate(707.9px,135.9px)}88.35%{transform:translate(707.9px,149.4px)}89.32%{transform:translate(721.4px,149.4px)}90.29%{transform:translate(721.4px,135.9px)}91.26%{transform:translate(721.4px,122.4px)}92.23%{transform:translate(721.4px,108.9px)}93.20%{transform:translate(721.4px,95.4px)}94.17%{transform:translate(721.4px,81.9px)}95.15%{transform:translate(734.9px,81.9px)}96.12%{transform:translate(734.9px,68.4px)}97.09%{transform:translate(748.4px,68.4px)}98.06%{transform:translate(748.4px,81.9px)}99.03%{transform:translate(748.4px,95.4px)}100.00%{transform:translate(734.9px,95.4px)}}.hm_dark-s3{animation:hm_dark-s3 16500ms linear infinite;}
+@keyframes hm_dark-c0{0%,39%{fill:#0c4a6e}40%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c0{animation:hm_dark-c0 16500ms linear infinite;}
+@keyframes hm_dark-c1{0%,43%{fill:#0c4a6e}44%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c1{animation:hm_dark-c1 16500ms linear infinite;}
+@keyframes hm_dark-c2{0%,52%{fill:#0c4a6e}53%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c2{animation:hm_dark-c2 16500ms linear infinite;}
+@keyframes hm_dark-c3{0%,50%{fill:#0c4a6e}51%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c3{animation:hm_dark-c3 16500ms linear infinite;}
+@keyframes hm_dark-c4{0%,48%{fill:#0284c7}49%,98%{fill:#111827}100%{fill:#0284c7}}.hm_dark-c4{animation:hm_dark-c4 16500ms linear infinite;}
+@keyframes hm_dark-c5{0%,47%{fill:#0c4a6e}48%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c5{animation:hm_dark-c5 16500ms linear infinite;}
+@keyframes hm_dark-c6{0%,64%{fill:#0c4a6e}65%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c6{animation:hm_dark-c6 16500ms linear infinite;}
+@keyframes hm_dark-c7{0%,58%{fill:#0c4a6e}59%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c7{animation:hm_dark-c7 16500ms linear infinite;}
+@keyframes hm_dark-c8{0%,63%{fill:#0c4a6e}64%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c8{animation:hm_dark-c8 16500ms linear infinite;}
+@keyframes hm_dark-c9{0%,59%{fill:#22d3ee}60%,98%{fill:#111827}100%{fill:#22d3ee}}.hm_dark-c9{animation:hm_dark-c9 16500ms linear infinite;}
+@keyframes hm_dark-c10{0%,60%{fill:#22d3ee}61%,98%{fill:#111827}100%{fill:#22d3ee}}.hm_dark-c10{animation:hm_dark-c10 16500ms linear infinite;}
+@keyframes hm_dark-c11{0%,61%{fill:#0c4a6e}62%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c11{animation:hm_dark-c11 16500ms linear infinite;}
+@keyframes hm_dark-c12{0%,62%{fill:#0c4a6e}63%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c12{animation:hm_dark-c12 16500ms linear infinite;}
+@keyframes hm_dark-c13{0%,67%{fill:#0c4a6e}68%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c13{animation:hm_dark-c13 16500ms linear infinite;}
+@keyframes hm_dark-c14{0%,68%{fill:#00b4d8}69%,98%{fill:#111827}100%{fill:#00b4d8}}.hm_dark-c14{animation:hm_dark-c14 16500ms linear infinite;}
+@keyframes hm_dark-c15{0%,75%{fill:#0284c7}76%,98%{fill:#111827}100%{fill:#0284c7}}.hm_dark-c15{animation:hm_dark-c15 16500ms linear infinite;}
+@keyframes hm_dark-c16{0%,74%{fill:#0c4a6e}75%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c16{animation:hm_dark-c16 16500ms linear infinite;}
+@keyframes hm_dark-c17{0%,73%{fill:#00b4d8}74%,98%{fill:#111827}100%{fill:#00b4d8}}.hm_dark-c17{animation:hm_dark-c17 16500ms linear infinite;}
+@keyframes hm_dark-c18{0%,72%{fill:#0c4a6e}73%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c18{animation:hm_dark-c18 16500ms linear infinite;}
+@keyframes hm_dark-c19{0%,71%{fill:#0c4a6e}72%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c19{animation:hm_dark-c19 16500ms linear infinite;}
+@keyframes hm_dark-c20{0%,70%{fill:#0c4a6e}71%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c20{animation:hm_dark-c20 16500ms linear infinite;}
+@keyframes hm_dark-c21{0%,69%{fill:#22d3ee}70%,98%{fill:#111827}100%{fill:#22d3ee}}.hm_dark-c21{animation:hm_dark-c21 16500ms linear infinite;}
+@keyframes hm_dark-c22{0%,76%{fill:#0c4a6e}77%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c22{animation:hm_dark-c22 16500ms linear infinite;}
+@keyframes hm_dark-c23{0%,77%{fill:#0c4a6e}78%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c23{animation:hm_dark-c23 16500ms linear infinite;}
+@keyframes hm_dark-c24{0%,78%{fill:#0c4a6e}79%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c24{animation:hm_dark-c24 16500ms linear infinite;}
+@keyframes hm_dark-c25{0%,79%{fill:#0c4a6e}80%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c25{animation:hm_dark-c25 16500ms linear infinite;}
+@keyframes hm_dark-c26{0%,80%{fill:#0c4a6e}81%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c26{animation:hm_dark-c26 16500ms linear infinite;}
+@keyframes hm_dark-c27{0%,81%{fill:#0c4a6e}82%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c27{animation:hm_dark-c27 16500ms linear infinite;}
+@keyframes hm_dark-c28{0%,82%{fill:#0c4a6e}83%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c28{animation:hm_dark-c28 16500ms linear infinite;}
+@keyframes hm_dark-c29{0%,87%{fill:#0c4a6e}88%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c29{animation:hm_dark-c29 16500ms linear infinite;}
+@keyframes hm_dark-c30{0%,86%{fill:#0284c7}87%,98%{fill:#111827}100%{fill:#0284c7}}.hm_dark-c30{animation:hm_dark-c30 16500ms linear infinite;}
+@keyframes hm_dark-c31{0%,85%{fill:#0c4a6e}86%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c31{animation:hm_dark-c31 16500ms linear infinite;}
+@keyframes hm_dark-c32{0%,84%{fill:#0284c7}85%,98%{fill:#111827}100%{fill:#0284c7}}.hm_dark-c32{animation:hm_dark-c32 16500ms linear infinite;}
+@keyframes hm_dark-c33{0%,83%{fill:#0284c7}84%,98%{fill:#111827}100%{fill:#0284c7}}.hm_dark-c33{animation:hm_dark-c33 16500ms linear infinite;}
+@keyframes hm_dark-c34{0%,89%{fill:#0c4a6e}90%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c34{animation:hm_dark-c34 16500ms linear infinite;}
+@keyframes hm_dark-c35{0%,88%{fill:#0284c7}89%,98%{fill:#111827}100%{fill:#0284c7}}.hm_dark-c35{animation:hm_dark-c35 16500ms linear infinite;}
+@keyframes hm_dark-c36{0%,93%{fill:#0c4a6e}94%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c36{animation:hm_dark-c36 16500ms linear infinite;}
+@keyframes hm_dark-c37{0%,95%{fill:#22d3ee}96%,98%{fill:#111827}100%{fill:#22d3ee}}.hm_dark-c37{animation:hm_dark-c37 16500ms linear infinite;}
+@keyframes hm_dark-c38{0%,96%{fill:#22d3ee}97%,98%{fill:#111827}100%{fill:#22d3ee}}.hm_dark-c38{animation:hm_dark-c38 16500ms linear infinite;}
+@keyframes hm_dark-c39{0%,96%{fill:#0c4a6e}97%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c39{animation:hm_dark-c39 16500ms linear infinite;}
+@keyframes hm_dark-c40{0%,90%{fill:#0c4a6e}91%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c40{animation:hm_dark-c40 16500ms linear infinite;}
+@keyframes hm_dark-c41{0%,91%{fill:#0c4a6e}92%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c41{animation:hm_dark-c41 16500ms linear infinite;}
+@keyframes hm_dark-c42{0%,92%{fill:#0c4a6e}93%,98%{fill:#111827}100%{fill:#0c4a6e}}.hm_dark-c42{animation:hm_dark-c42 16500ms linear infinite;}
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+      .ascii-row { opacity: 1 !important; }
+    }
+  </style>
+
+  <rect width="800" height="2084" fill="#05070b" />
+  
+  <g transform="translate(12, 12)" id="widget-header">
+    <rect x="0.5" y="0.5" width="775" height="91" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <line x1="0" y1="91" x2="776" y2="91" stroke="#00d9ff" stroke-width="1.5" stroke-dasharray="90 220" class="sweep-line" opacity="0.85" />
+    <text x="22" y="39" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#f1f5f9" letter-spacing="0.5">MAAZ KHAN (MAK)</text>
+    <text x="22" y="65" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="500" fill="#00d9ff">@itsmaazdev</text>
+    <text x="114" y="65" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#94a3b8">·  Applied AI @ Polaris School of Tech</text>
+
+    <rect x="514" y="18" width="242" height="26" rx="13" fill="#0f1724" stroke="#1e293b" />
+    <circle cx="532" cy="31" r="4" fill="#10b981" class="pulse-dot" />
+    <text x="544" y="34.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#f1f5f9" letter-spacing="0.4">BUILDING AI SYSTEMS · BLR</text>
+    <text x="756" y="66" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="end" fill="#64748b">[ Class of 2026-2030 · Bengaluru, India ]</text>
+  </g>
+  
+  <g transform="translate(12, 120)" id="widget-ascii-portrait">
+    <defs>
+      <clipPath id="portrait-clip-dark">
+        <rect x="6" y="6" width="264" height="264" rx="4" />
+      </clipPath>
+    </defs>
+    <rect x="0.5" y="0.5" width="275" height="275" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <g clip-path="url(#portrait-clip-dark)">
+      <text x="14" y="24.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:0ms"><tspan fill="#cfab78">vvvvvcccccccccczzzz</tspan><tspan fill="#d7b780">zzzzXzXzzzzzXXXXXXXzXXXXzzXXzzzzzXXzzzzzzczzzzzczzzzcccv</tspan><tspan fill="#ceab78">vvvvvcccv</tspan></text>
+      <text x="14" y="29.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:8ms"><tspan fill="#a27451">1)1</tspan><tspan fill="#bc9066">j</tspan><tspan fill="#b18558">//t</tspan><tspan fill="#be9467">jx</tspan><tspan fill="#c7a879">unnnxxnuuuunnnuuuuuuvvvvvvvvvvvvvvuvuvvvvvuvvvvvuuvuvvvvvvvvvvvvvvvvvvvcccc</tspan></text>
+      <text x="14" y="35.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:16ms"><tspan fill="#996448">[[{</tspan><tspan fill="#c29167">j</tspan><tspan fill="#af7f51">|//</tspan><tspan fill="#be9360">j</tspan><tspan fill="#cca674">ucvvvuvvvvvvvcccc</tspan><tspan fill="#d0b283">czzzzzczzzzzzzzzzzzzzzzzzzzzzzzzXzzXXzzXXXXXXXXXXXXXXzXXXXY</tspan></text>
+      <text x="14" y="41.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:24ms"><tspan fill="#9b6648">}}</tspan><tspan fill="#a6734e">1</tspan><tspan fill="#c6966a">r</tspan><tspan fill="#b08152">|//</tspan><tspan fill="#c0935f">j</tspan><tspan fill="#d2aa77">vzccccccccccczcvv</tspan><tspan fill="#cfb389">zXXXXXXXXXXXXXXXXXXXXXXXXXYYXXYY</tspan><tspan fill="#ddbd8d">YYYYYYYYYYYYYYYYYYYYYYYYYUU</tspan></text>
+      <text x="14" y="47.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:32ms"><tspan fill="#9d694a">}}</tspan><tspan fill="#aa7750">)</tspan><tspan fill="#c39367">j</tspan><tspan fill="#b28354">///</tspan><tspan fill="#bc8e5c">f</tspan><tspan fill="#d6ad7b">czccccczzzzzzzX</tspan><tspan fill="#c0a17d">n</tspan><tspan fill="#7f6955">[?}</tspan><tspan fill="#a28d75">t</tspan><tspan fill="#c5ac84">v</tspan><tspan fill="#d9b989">XXXXXYXYXYXYYYYYYYYYYYYYYYYUUYYYYYUUYUUYUYUUUUUUUYUUUUU</tspan></text>
+      <text x="14" y="52.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:40ms"><tspan fill="#a06d47">{})</tspan><tspan fill="#c29061">j</tspan><tspan fill="#b78655">/|/f</tspan><tspan fill="#d9b07e">czcccczzzzzzzzX</tspan><tspan fill="#c6a989">v</tspan><tspan fill="#75614f">?__</tspan><tspan fill="#63574e">+_</tspan><tspan fill="#907966">1</tspan><tspan fill="#b99e7e">x</tspan><tspan fill="#d2b687">zXXYYYYYXXXXYYYYYYYYYYYYY</tspan><tspan fill="#dec08e">YUUYYYYUXXYUUUUUUUUUUUUUUUUU</tspan></text>
+      <text x="14" y="58.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:48ms"><tspan fill="#a3704a">1})</tspan><tspan fill="#c39263">j</tspan><tspan fill="#b88756">ttff</tspan><tspan fill="#d9b07e">zzcczccczzzzzzX</tspan><tspan fill="#c9ac8c">v</tspan><tspan fill="#8a7462">{</tspan><tspan fill="#6a5d53">_-?-~</tspan><tspan fill="#615249">~</tspan><tspan fill="#8a7862">1</tspan><tspan fill="#bea47f">n</tspan><tspan fill="#d0b389">zXXYYYYYYYYYXYYYYYYYYYYY</tspan><tspan fill="#e0bf8e">UYX</tspan><tspan fill="#c4a982">u</tspan><tspan fill="#a58e71">t</tspan><tspan fill="#927c64">)</tspan><tspan fill="#826e5a">}{</tspan><tspan fill="#a58d75">t</tspan><tspan fill="#d6b793">XUUUUUUUUUUUUUUUUU</tspan></text>
+      <text x="14" y="64.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:56ms"><tspan fill="#a06e45">{}</tspan><tspan fill="#ad7955">(</tspan><tspan fill="#c8976b">x</tspan><tspan fill="#b18253">||tf</tspan><tspan fill="#d7b17e">zzcccccczzzzzzzz</tspan><tspan fill="#aa937d">f</tspan><tspan fill="#847468">{)</tspan><tspan fill="#918177">(1</tspan><tspan fill="#7a6a60">[</tspan><tspan fill="#695853">_</tspan><tspan fill="#5d4c46">&lt;</tspan><tspan fill="#69594a">+</tspan><tspan fill="#85735e">{</tspan><tspan fill="#a89070">t</tspan><tspan fill="#bda47b">n</tspan><tspan fill="#d4b98a">XXzYYYXXYYXYYYYYYYYYYc</tspan><tspan fill="#a78a69">/</tspan><tspan fill="#73624d">?</tspan><tspan fill="#574c40">&gt;&lt;~~&gt;</tspan><tspan fill="#6a5950">_</tspan><tspan fill="#c0a688">u</tspan><tspan fill="#e0c297">UUUUUUUUUUUUUUUUU</tspan></text>
+      <text x="14" y="70.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:64ms"><tspan fill="#9b6743">}[</tspan><tspan fill="#ad7c55">(</tspan><tspan fill="#c79769">r</tspan><tspan fill="#b48355">/|t</tspan><tspan fill="#bb915e">f</tspan><tspan fill="#d6af7e">czcccccczczzzX</tspan><tspan fill="#d4b791">Xz</tspan><tspan fill="#c0a790">u</tspan><tspan fill="#857262">{}1</tspan><tspan fill="#8f7f75">))</tspan><tspan fill="#85746d">{</tspan><tspan fill="#6d5e56">-</tspan><tspan fill="#544a40">&gt;&lt;</tspan><tspan fill="#655651">+-</tspan><tspan fill="#9a8773">|f</tspan><tspan fill="#ac9375">f</tspan><tspan fill="#c4a784">u</tspan><tspan fill="#d1b48d">zczXXczXYYYYYXY</tspan><tspan fill="#c9a980">u</tspan><tspan fill="#9a8265">(</tspan><tspan fill="#5e4f40">&lt;</tspan><tspan fill="#4c4237">!</tspan><tspan fill="#5a4d43">&lt;</tspan><tspan fill="#6f5f51">-]</tspan><tspan fill="#79685a">]-</tspan><tspan fill="#655346">~</tspan><tspan fill="#52443c">i</tspan><tspan fill="#9d8973">/</tspan><tspan fill="#dec198">UUUUUUUUUUUUUUUUU</tspan></text>
+      <text x="14" y="75.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:72ms"><tspan fill="#976142">[[</tspan><tspan fill="#b3845c">/</tspan><tspan fill="#c79767">r</tspan><tspan fill="#b38253">//t</tspan><tspan fill="#bb905f">f</tspan><tspan fill="#d6af80">czccccccczzzzX</tspan><tspan fill="#d5b997">XXz</tspan><tspan fill="#b39d8b">x</tspan><tspan fill="#9d8b7f">/|||</tspan><tspan fill="#8a7971">1</tspan><tspan fill="#7a6a63">[</tspan><tspan fill="#60544c">~</tspan><tspan fill="#4c423a">!!i</tspan><tspan fill="#584e44">&lt;</tspan><tspan fill="#6a5c51">_-?</tspan><tspan fill="#806e63">}{{</tspan><tspan fill="#927c6a">)1{(</tspan><tspan fill="#a58b71">tj</tspan><tspan fill="#b69c7b">rrnxj</tspan><tspan fill="#a38a6d">/</tspan><tspan fill="#625340">~</tspan><tspan fill="#483e33">l</tspan><tspan fill="#564940">&gt;</tspan><tspan fill="#68584e">_</tspan><tspan fill="#7e6b60">[</tspan><tspan fill="#8d7a6c">1)1</tspan><tspan fill="#816f62">}</tspan><tspan fill="#705f51">-_</tspan><tspan fill="#8a7661">{</tspan><tspan fill="#dbbe96">YUUUUUUUUUUUUUUUU</tspan></text>
+      <text x="14" y="81.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:80ms"><tspan fill="#8f5a3e">?[</tspan><tspan fill="#b17f57">|</tspan><tspan fill="#c59365">r</tspan><tspan fill="#b58355">/tt</tspan><tspan fill="#bb905f">f</tspan><tspan fill="#d6af80">czccccccczzzzzzz</tspan><tspan fill="#c1a888">u</tspan><tspan fill="#a28b75">/</tspan><tspan fill="#735b57">-_-?-+</tspan><tspan fill="#554b47">&gt;</tspan><tspan fill="#483e3c">lIii</tspan><tspan fill="#60554c">~~+</tspan><tspan fill="#6b5e56">--_-_-----_</tspan><tspan fill="#625246">~&lt;</tspan><tspan fill="#50463a">i</tspan><tspan fill="#3f3831">;l</tspan><tspan fill="#5b5044">&lt;</tspan><tspan fill="#7a6a60">[</tspan><tspan fill="#908075">(/(1</tspan><tspan fill="#78665b">]</tspan><tspan fill="#6a584d">_-</tspan><tspan fill="#78665e">]</tspan><tspan fill="#9a836f">|</tspan><tspan fill="#d9c098">YUUYYUUUUUUUUUUUU</tspan></text>
+      <text x="14" y="87.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:88ms"><tspan fill="#8f5b3e">?[</tspan><tspan fill="#b27f58">|</tspan><tspan fill="#c08f62">j</tspan><tspan fill="#b68556">/tt</tspan><tspan fill="#bd9160">j</tspan><tspan fill="#d6b080">cccccccccczzczzz</tspan><tspan fill="#c5a884">u</tspan><tspan fill="#a48f75">t</tspan><tspan fill="#5e4d41">&lt;</tspan><tspan fill="#66554f">+~</tspan><tspan fill="#53423b">!&lt;&gt;</tspan><tspan fill="#443936">Il</tspan><tspan fill="#524544">i&lt;</tspan><tspan fill="#5d514b">~~~</tspan><tspan fill="#675c53">_-__-__+~</tspan><tspan fill="#5b5048">&lt;~</tspan><tspan fill="#4e423c">!II</tspan><tspan fill="#3d3531">;</tspan><tspan fill="#4a3e39">l</tspan><tspan fill="#5d504a">~</tspan><tspan fill="#78685f">]</tspan><tspan fill="#89796f">1</tspan><tspan fill="#95857a">|t</tspan><tspan fill="#a7968c">jt</tspan><tspan fill="#9a877d">/</tspan><tspan fill="#8b776e">11}</tspan><tspan fill="#b6a08c">x</tspan><tspan fill="#d8bf98">YUUYUYUUUUUUUYUUU</tspan></text>
+      <text x="14" y="93.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:96ms"><tspan fill="#8d5c3f">?[</tspan><tspan fill="#b6865e">tf/ttf</tspan><tspan fill="#d4b37f">zccccccccczzcczv</tspan><tspan fill="#a88c6f">t</tspan><tspan fill="#786254">?</tspan><tspan fill="#64544a">+</tspan><tspan fill="#55473f">i&gt;</tspan><tspan fill="#65564f">+</tspan><tspan fill="#554840">&gt;iill!&gt;&gt;</tspan><tspan fill="#655a51">_++&lt;~_+_~</tspan><tspan fill="#514440">i&gt;&gt;l</tspan><tspan fill="#463936">I;l</tspan><tspan fill="#54463f">i&lt;</tspan><tspan fill="#60524a">~_</tspan><tspan fill="#76665c">]]</tspan><tspan fill="#83756a">{</tspan><tspan fill="#928176">(||)(</tspan><tspan fill="#a48f7c">t</tspan><tspan fill="#d5bb9a">YJUYYYYUUYUYYYY</tspan><tspan fill="#e0c290">UU</tspan></text>
+      <text x="14" y="98.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:104ms"><tspan fill="#936243">[}</tspan><tspan fill="#ba8a62">f/</tspan><tspan fill="#b28354">///</tspan><tspan fill="#bb8f5f">f</tspan><tspan fill="#d5b17f">ccvcvcccccccczc</tspan><tspan fill="#b79c79">r</tspan><tspan fill="#826c5a">[</tspan><tspan fill="#51433d">!l!!!i!i!i!i</tspan><tspan fill="#5c504b">~&lt;&gt;</tspan><tspan fill="#504541">ii</tspan><tspan fill="#5c504c">~~+~&gt;</tspan><tspan fill="#4a3d3c">llll!!i</tspan><tspan fill="#5c4f4a">&lt;</tspan><tspan fill="#51433d">i&lt;&gt;!!</tspan><tspan fill="#5d4d45">&lt;</tspan><tspan fill="#6a584e">_--+</tspan><tspan fill="#73655c">?</tspan><tspan fill="#867262">{</tspan><tspan fill="#bca586">n</tspan><tspan fill="#d5bc96">YYYYYUYUYYYYYYUU</tspan></text>
+      <text x="14" y="104.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:112ms"><tspan fill="#946342">[[</tspan><tspan fill="#bd8d65">f</tspan><tspan fill="#b48555">/|t/f</tspan><tspan fill="#d8b181">zccvvvccccccc</tspan><tspan fill="#c6a982">u</tspan><tspan fill="#af977a">j</tspan><tspan fill="#7e6a58">[</tspan><tspan fill="#4f443a">!</tspan><tspan fill="#3f3930">I;lIl</tspan><tspan fill="#534745">i&lt;i&gt;il!iii!i&gt;&gt;&lt;&gt;&gt;!!li!</tspan><tspan fill="#4a3d38">l</tspan><tspan fill="#534742">i</tspan><tspan fill="#5d524e">~~+~</tspan><tspan fill="#4a3c35">lI!i</tspan><tspan fill="#6b594e">_</tspan><tspan fill="#7a6659">]</tspan><tspan fill="#69544c">+--</tspan><tspan fill="#8a735f">{</tspan><tspan fill="#b39a7e">r</tspan><tspan fill="#d8bb91">XYYYYYYYYYYYYUY</tspan></text>
+      <text x="14" y="110.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:120ms"><tspan fill="#926142">]]</tspan><tspan fill="#ba8a62">f/</tspan><tspan fill="#b28254">|//</tspan><tspan fill="#be9463">j</tspan><tspan fill="#d3b281">zcvvvvvccvccu</tspan><tspan fill="#ae9374">f</tspan><tspan fill="#7b6655">]</tspan><tspan fill="#584a41">&gt;</tspan><tspan fill="#483f37">lIIli</tspan><tspan fill="#564a49">&gt;&lt;&lt;&lt;ii&gt;</tspan><tspan fill="#4b3f3e">!</tspan><tspan fill="#605553">+</tspan><tspan fill="#554a48">&gt;</tspan><tspan fill="#605453">++&lt;&gt;</tspan><tspan fill="#504542">i&gt;&lt;i!&gt;&gt;i!llii&gt;i</tspan><tspan fill="#493c35">ll!li</tspan><tspan fill="#75675c">]-[-</tspan><tspan fill="#877263">{</tspan><tspan fill="#b39b81">r</tspan><tspan fill="#d4b991">XYYYYXYYYYYYYYY</tspan></text>
+      <text x="14" y="116.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:128ms"><tspan fill="#916042">][</tspan><tspan fill="#be8f66">j</tspan><tspan fill="#b48558">////</tspan><tspan fill="#be9463">j</tspan><tspan fill="#d0b17f">ccvvvvvvcccv</tspan><tspan fill="#b99e7a">x</tspan><tspan fill="#917b61">)</tspan><tspan fill="#5f5043">&lt;</tspan><tspan fill="#4c413b">!llli&gt;</tspan><tspan fill="#584d4b">&lt;&lt;</tspan><tspan fill="#625655">+</tspan><tspan fill="#544947">&gt;i&lt;</tspan><tspan fill="#645856">+</tspan><tspan fill="#534745">i</tspan><tspan fill="#918583">|</tspan><tspan fill="#837876">1(</tspan><tspan fill="#6e6361">?-</tspan><tspan fill="#584c4a">&lt;&gt;</tspan><tspan fill="#625752">+~</tspan><tspan fill="#564a4a">&gt;&lt;~~&lt;&gt;iiii&gt;i</tspan><tspan fill="#4b3f3d">!I</tspan><tspan fill="#3c302f">:,</tspan><tspan fill="#473e3a">l</tspan><tspan fill="#625952">+</tspan><tspan fill="#776a61">[</tspan><tspan fill="#88786d">1{}</tspan><tspan fill="#a68f74">t</tspan><tspan fill="#d0b48d">zYYYYYYYYYXYYYY</tspan></text>
+      <text x="14" y="121.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:136ms"><tspan fill="#8e5f41">][</tspan><tspan fill="#c1936a">j</tspan><tspan fill="#b38558">/|//</tspan><tspan fill="#be9462">j</tspan><tspan fill="#ceae7d">vvvvvvvvv</tspan><tspan fill="#b09773">j</tspan><tspan fill="#958060">(</tspan><tspan fill="#706450">?</tspan><tspan fill="#524942">&gt;</tspan><tspan fill="#3a322f">:;I</tspan><tspan fill="#453d39">lll!</tspan><tspan fill="#514644">i!!</tspan><tspan fill="#5d514f">~</tspan><tspan fill="#504443">il</tspan><tspan fill="#695d5b">-</tspan><tspan fill="#7b6e6a">[}</tspan><tspan fill="#b8aca6">v</tspan><tspan fill="#c7bbb5">XX</tspan><tspan fill="#9b8e89">t</tspan><tspan fill="#8d817d">(</tspan><tspan fill="#665957">_?_</tspan><tspan fill="#524744">i&gt;</tspan><tspan fill="#625551">+_+++~&lt;</tspan><tspan fill="#584b46">&gt;&gt;i!</tspan><tspan fill="#4a3e3c">lI;li</tspan><tspan fill="#5b5048">&lt;+</tspan><tspan fill="#74655a">?</tspan><tspan fill="#877668">{</tspan><tspan fill="#958173">(/</tspan><tspan fill="#c7ac89">v</tspan><tspan fill="#d9ba92">XXYYXYYYXYXYYY</tspan></text>
+      <text x="14" y="127.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:144ms"><tspan fill="#906142">][</tspan><tspan fill="#c09269">j</tspan><tspan fill="#af8255">|||/</tspan><tspan fill="#bf9463">j</tspan><tspan fill="#d0b17f">cvvvvvvvv</tspan><tspan fill="#665a48">+</tspan><tspan fill="#37322e">:;;;:,,,,,;</tspan><tspan fill="#403b38">IIII;</tspan><tspan fill="#4f4542">i</tspan><tspan fill="#817571">{</tspan><tspan fill="#c4b9b1">X</tspan><tspan fill="#ebdfd4">Zm0</tspan><tspan fill="#dfd2ca">Q</tspan><tspan fill="#aa9d98">r</tspan><tspan fill="#736865">]]</tspan><tspan fill="#635855">+</tspan><tspan fill="#4c413f">!</tspan><tspan fill="#55494a">&gt;</tspan><tspan fill="#635753">+~</tspan><tspan fill="#584d47">&lt;&lt;+</tspan><tspan fill="#645750">++~</tspan><tspan fill="#584b46">&gt;i</tspan><tspan fill="#4b403d">!lii</tspan><tspan fill="#5b5049">&lt;</tspan><tspan fill="#6c6056">-</tspan><tspan fill="#786b60">[}</tspan><tspan fill="#8c7c71">)|</tspan><tspan fill="#a18d7c">tt</tspan><tspan fill="#c0a389">n</tspan><tspan fill="#d7b88f">XXYYXXXXXYYYXY</tspan></text>
+      <text x="14" y="133.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:152ms"><tspan fill="#8d5e40">]}</tspan><tspan fill="#c1936b">r</tspan><tspan fill="#ad8052">|||/</tspan><tspan fill="#c19766">r</tspan><tspan fill="#cfaf7e">cvvvvuvvv</tspan><tspan fill="#675746">+</tspan><tspan fill="#372d2e">,</tspan><tspan fill="#494038">llI;</tspan><tspan fill="#3a3231">::,,,</tspan><tspan fill="#2b2726">&quot;^&quot;&quot;,</tspan><tspan fill="#363332">:</tspan><tspan fill="#49423e">!</tspan><tspan fill="#5f5650">+</tspan><tspan fill="#beb2aa">c</tspan><tspan fill="#ebdfd3">O0</tspan><tspan fill="#e0d4c7">Q</tspan><tspan fill="#ede0d6">Z</tspan><tspan fill="#c4b6b1">z</tspan><tspan fill="#736864">]</tspan><tspan fill="#58514e">&lt;</tspan><tspan fill="#494241">!Ill!!i&gt;</tspan><tspan fill="#574f4c">&lt;&gt;&gt;&gt;&gt;&lt;&lt;</tspan><tspan fill="#645a53">___-</tspan><tspan fill="#73675b">][</tspan><tspan fill="#827366">{</tspan><tspan fill="#a39484">f</tspan><tspan fill="#c1b2a0">czc</tspan><tspan fill="#d5b993">XXXXXXXXXXYYYX</tspan></text>
+      <text x="14" y="139.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:160ms"><tspan fill="#8c5d3f">?[</tspan><tspan fill="#c2946c">r</tspan><tspan fill="#ad8053">|||/</tspan><tspan fill="#c1966a">r</tspan><tspan fill="#cdae7e">vvuuuuuuu</tspan><tspan fill="#937d61">)</tspan><tspan fill="#362d2a">,</tspan><tspan fill="#4a403c">!lI</tspan><tspan fill="#403531">;:,,,</tspan><tspan fill="#2e2b29">&quot;&quot;^^`^^&quot;:</tspan><tspan fill="#535049">&lt;</tspan><tspan fill="#78716c">}}[</tspan><tspan fill="#6c6562">?</tspan><tspan fill="#4c4746">i</tspan><tspan fill="#33302f">:&quot;&quot;</tspan><tspan fill="#282626">^^&quot;&quot;&quot;,,</tspan><tspan fill="#33302e">,::</tspan><tspan fill="#3f3b3a">Ill</tspan><tspan fill="#4b4442">!</tspan><tspan fill="#817871">{</tspan><tspan fill="#beb3a9">c</tspan><tspan fill="#ded1c7">L</tspan><tspan fill="#f0e3d9">mmZ</tspan><tspan fill="#e0d4cb">Q</tspan><tspan fill="#cfc3b9">U</tspan><tspan fill="#dbcfc5">L</tspan><tspan fill="#f5e9de">wp</tspan><tspan fill="#eeddc5">O</tspan><tspan fill="#dec6a2">J</tspan><tspan fill="#d7bc8e">XXXXXXXXXXXY</tspan></text>
+      <text x="14" y="144.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:168ms"><tspan fill="#926244">[}</tspan><tspan fill="#c5976e">r</tspan><tspan fill="#ac7f52">||||</tspan><tspan fill="#c2976b">r</tspan><tspan fill="#ceae7f">cvuuuuuvvu</tspan><tspan fill="#736750">?</tspan><tspan fill="#372f2a">,</tspan><tspan fill="#433a32">III:</tspan><tspan fill="#332f2d">,,,&quot;&quot;&quot;&quot;^</tspan><tspan fill="#272525">^^^</tspan><tspan fill="#34322e">:II:&quot;,:,</tspan><tspan fill="#262525">^^^`^^&quot;&quot;,,,</tspan><tspan fill="#34302e">:::</tspan><tspan fill="#48403a">l</tspan><tspan fill="#a0968a">f</tspan><tspan fill="#ddd1c1">L</tspan><tspan fill="#f1e4d3">mw</tspan><tspan fill="#fff2e3">pb</tspan><tspan fill="#fffff3">khhakbp</tspan><tspan fill="#ebd7c2">0</tspan><tspan fill="#d9c29c">UX</tspan><tspan fill="#d6b78a">XXXXXXXXXX</tspan></text>
+      <text x="14" y="150.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:176ms"><tspan fill="#905f44">][</tspan><tspan fill="#c3956e">r</tspan><tspan fill="#ac7f52">||||</tspan><tspan fill="#c0956a">r</tspan><tspan fill="#cbab7c">vuuuuuuuuvv</tspan><tspan fill="#948472">(</tspan><tspan fill="#453d37">l</tspan><tspan fill="#39302f">:I;:,&quot;</tspan><tspan fill="#2c2927">&quot;&quot;&quot;&quot;&quot;&quot;&quot;</tspan><tspan fill="#393332">:</tspan><tspan fill="#7c716a">}</tspan><tspan fill="#9f9084">tf</tspan><tspan fill="#766a62">]</tspan><tspan fill="#363230">:&quot;,&quot;</tspan><tspan fill="#292727">^&quot;^^`^&quot;,,</tspan><tspan fill="#373030">::;:,</tspan><tspan fill="#6c6157">-</tspan><tspan fill="#c8b3a0">z</tspan><tspan fill="#e1ccb4">CL</tspan><tspan fill="#ead8c5">0</tspan><tspan fill="#f8e5d5">mwq</tspan><tspan fill="#fffced">bhaaak</tspan><tspan fill="#f5e3cf">m</tspan><tspan fill="#dfc9a8">J</tspan><tspan fill="#d8bd90">YXXXXXXXXXX</tspan></text>
+      <text x="14" y="156.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:184ms"><tspan fill="#8e5e44">]]</tspan><tspan fill="#c3946f">r</tspan><tspan fill="#a97b51">(|||</tspan><tspan fill="#c19669">r</tspan><tspan fill="#cbac7c">vuuuuuuuuvc</tspan><tspan fill="#ccb294">cc</tspan><tspan fill="#8f8071">(</tspan><tspan fill="#5a4f48">&lt;</tspan><tspan fill="#39312c">:,&quot;</tspan><tspan fill="#2c2826">&quot;&quot;&quot;^&quot;&quot;:</tspan><tspan fill="#5a534e">~</tspan><tspan fill="#a6998d">j</tspan><tspan fill="#d6c5ba">J</tspan><tspan fill="#e3cfc6">L0C</tspan><tspan fill="#8c827c">(</tspan><tspan fill="#363434">:,:,::,,,,::::,,,</tspan><tspan fill="#5c4f46">&lt;</tspan><tspan fill="#ae9883">j</tspan><tspan fill="#c0a98c">u</tspan><tspan fill="#d5c1a5">U</tspan><tspan fill="#e4ceb6">LQ</tspan><tspan fill="#efd8c6">0</tspan><tspan fill="#f5e6cf">m</tspan><tspan fill="#fff5e1">pb</tspan><tspan fill="#fffff6">hooak</tspan><tspan fill="#eddcc2">O</tspan><tspan fill="#ddbe9a">YXX</tspan><tspan fill="#d6b78a">XXXXXXXX</tspan></text>
+      <text x="14" y="162.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:192ms"><tspan fill="#8c5c43">?]</tspan><tspan fill="#c39470">r</tspan><tspan fill="#a67850">)(|/</tspan><tspan fill="#c29869">r</tspan><tspan fill="#cbab7c">vuuuuuuuuuvc</tspan><tspan fill="#cbb298">ccc</tspan><tspan fill="#b7a288">n</tspan><tspan fill="#98836f">(</tspan><tspan fill="#7e6d5e">[</tspan><tspan fill="#6b5e52">-</tspan><tspan fill="#5d5248">~&gt;&gt;</tspan><tspan fill="#665958">_</tspan><tspan fill="#8a7c76">)</tspan><tspan fill="#b9a899">uu</tspan><tspan fill="#c7b19f">c</tspan><tspan fill="#e5cec0">L0</tspan><tspan fill="#f6e3d5">mw</tspan><tspan fill="#e7d9cf">0</tspan><tspan fill="#a09790">j</tspan><tspan fill="#534e49">&gt;</tspan><tspan fill="#3c3837">;:;;;:::;::::</tspan><tspan fill="#332f2b">,&quot;,</tspan><tspan fill="#877768">{</tspan><tspan fill="#c2a992">v</tspan><tspan fill="#d3ba9f">XYU</tspan><tspan fill="#e3ccb4">CL</tspan><tspan fill="#f4e2cb">Z</tspan><tspan fill="#fef1df">p</tspan><tspan fill="#ffffef">kaoook</tspan><tspan fill="#ead3b9">Q</tspan><tspan fill="#d6bd94">YXzXXXXXXX</tspan></text>
+      <text x="14" y="167.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:200ms"><tspan fill="#8d6045">][</tspan><tspan fill="#c09473">r</tspan><tspan fill="#a47751">))|</tspan><tspan fill="#b28557">/</tspan><tspan fill="#c3986c">r</tspan><tspan fill="#cbab7d">vuuunuuuuuvv</tspan><tspan fill="#c9b499">zXXzv</tspan><tspan fill="#c3a98d">uuuc</tspan><tspan fill="#cdb69f">zY</tspan><tspan fill="#dac4b2">JJ</tspan><tspan fill="#c7ae97">c</tspan><tspan fill="#b18e78">f</tspan><tspan fill="#cca18e">u</tspan><tspan fill="#d7ac9b">zc</tspan><tspan fill="#e2beb0">U</tspan><tspan fill="#e6d0c3">Q</tspan><tspan fill="#faede1">q</tspan><tspan fill="#ece0d6">Z</tspan><tspan fill="#b5a9a1">u</tspan><tspan fill="#837973">1</tspan><tspan fill="#585250">~</tspan><tspan fill="#423c3a">l</tspan><tspan fill="#383230">::::::;</tspan><tspan fill="#514740">i</tspan><tspan fill="#5d534a">~</tspan><tspan fill="#726458">?</tspan><tspan fill="#867363">{)</tspan><tspan fill="#9d866d">|</tspan><tspan fill="#b6a084">x</tspan><tspan fill="#ccb497">zc</tspan><tspan fill="#c3aa8d">v</tspan><tspan fill="#d3ba9d">XY</tspan><tspan fill="#ead2b7">Q</tspan><tspan fill="#f1ddc5">O</tspan><tspan fill="#ffefdb">qb</tspan><tspan fill="#fffffd">ao*a</tspan><tspan fill="#fff6e3">d</tspan><tspan fill="#e0c7a7">J</tspan><tspan fill="#d7bb95">YXzzzzXXX</tspan></text>
+      <text x="14" y="173.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:208ms"><tspan fill="#885c41">?]</tspan><tspan fill="#b98e6e">f</tspan><tspan fill="#a47752">)((|</tspan><tspan fill="#c2986c">r</tspan><tspan fill="#caa97c">vunuuuuuuun</tspan><tspan fill="#bba58c">n</tspan><tspan fill="#c4b097">cX</tspan><tspan fill="#d0bca2">XXXz</tspan><tspan fill="#c4ae94">vuc</tspan><tspan fill="#d2bba2">YYU</tspan><tspan fill="#dac4b2">JCU</tspan><tspan fill="#c29883">xj</tspan><tspan fill="#d1a698">v</tspan><tspan fill="#eed4c5">0</tspan><tspan fill="#f9ecde">wpqmZ</tspan><tspan fill="#e4d6c6">Q</tspan><tspan fill="#d5c7b7">J</tspan><tspan fill="#c9bbab">Xc</tspan><tspan fill="#c1ad97">vvvccccvv</tspan><tspan fill="#bda285">nxrn</tspan><tspan fill="#d0b69a">zczY</tspan><tspan fill="#ddc5a9">JC</tspan><tspan fill="#f5e0cb">Z</tspan><tspan fill="#ffefdd">q</tspan><tspan fill="#fffff6">kaooa</tspan><tspan fill="#f7e3c9">m</tspan><tspan fill="#dcc3a3">U</tspan><tspan fill="#d6b991">XzzzzXzz</tspan></text>
+      <text x="14" y="179.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:216ms"><tspan fill="#82583c">-</tspan><tspan fill="#91684a">[</tspan><tspan fill="#b8906e">f</tspan><tspan fill="#a17551">))(|</tspan><tspan fill="#c09c6e">x</tspan><tspan fill="#c8a779">uunnuuuun</tspan><tspan fill="#ab9273">f</tspan><tspan fill="#9a816e">(</tspan><tspan fill="#a48f7c">t</tspan><tspan fill="#b8a28f">nv</tspan><tspan fill="#c9b4a1">zXYXXcv</tspan><tspan fill="#bea88b">u</tspan><tspan fill="#cab498">z</tspan><tspan fill="#d4bea5">YYYY</tspan><tspan fill="#c8ad98">c</tspan><tspan fill="#b99885">r</tspan><tspan fill="#d3b9a9">X</tspan><tspan fill="#e2cdbe">L</tspan><tspan fill="#ebdcce">OmZ</tspan><tspan fill="#f3e5da">mmmZZ</tspan><tspan fill="#ead6c2">0</tspan><tspan fill="#dbc6ae">J</tspan><tspan fill="#d2bda2">YXXzXXXzz</tspan><tspan fill="#c9af93">cvvcXXzc</tspan><tspan fill="#d5bea1">Y</tspan><tspan fill="#e8d1b9">Q</tspan><tspan fill="#f8e3ce">m</tspan><tspan fill="#fff7e6">dh</tspan><tspan fill="#fffffe">aook</tspan><tspan fill="#e9d4ba">Q</tspan><tspan fill="#dabe98">Y</tspan><tspan fill="#d4b589">zzzzzzz</tspan></text>
+      <text x="14" y="185.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:224ms"><tspan fill="#82593d">-</tspan><tspan fill="#906648">[</tspan><tspan fill="#b28a68">t</tspan><tspan fill="#a07450">11)(</tspan><tspan fill="#c19d70">xunnnnnnn</tspan><tspan fill="#b19375">j</tspan><tspan fill="#8c775f">1}</tspan><tspan fill="#927f6e">(</tspan><tspan fill="#b39f8c">x</tspan><tspan fill="#c8b3a1">zXXYYXzzc</tspan><tspan fill="#c5ac8e">vuc</tspan><tspan fill="#d4bba3">YYYz</tspan><tspan fill="#ceaf98">cX</tspan><tspan fill="#d7c1aa">UC</tspan><tspan fill="#e3d0bd">L000QCC</tspan><tspan fill="#dbc7ae">JUUJJJJJJUY</tspan><tspan fill="#d1b89c">Xz</tspan><tspan fill="#bfa589">uv</tspan><tspan fill="#cbb094">cvz</tspan><tspan fill="#dfc7aa">J</tspan><tspan fill="#e9d3b9">Q</tspan><tspan fill="#f5e0c9">Z</tspan><tspan fill="#fff2df">pb</tspan><tspan fill="#fffff8">haoh</tspan><tspan fill="#f7e6d3">m</tspan><tspan fill="#dbc4a4">U</tspan><tspan fill="#d3b68c">zzcczzz</tspan></text>
+      <text x="14" y="190.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:232ms"><tspan fill="#7d5438">_</tspan><tspan fill="#92694b">}</tspan><tspan fill="#b08866">t</tspan><tspan fill="#9d714d">{1)</tspan><tspan fill="#aa7e52">(</tspan><tspan fill="#c19d70">xnnxnnnx</tspan><tspan fill="#a78e6c">t</tspan><tspan fill="#7b6450">]</tspan><tspan fill="#645341">~</tspan><tspan fill="#715f54">-</tspan><tspan fill="#8b7a69">1</tspan><tspan fill="#af9b89">r</tspan><tspan fill="#c7b2a1">z</tspan><tspan fill="#d2bdad">YUJJJUUUYX</tspan><tspan fill="#cdb699">zzz</tspan><tspan fill="#dac4a8">JJC</tspan><tspan fill="#edd6bd">00QQL</tspan><tspan fill="#dcc7b0">JCCCC</tspan><tspan fill="#e7d2b8">Q0QQQLLL</tspan><tspan fill="#ddc8ae">JU</tspan><tspan fill="#d4bea2">YX</tspan><tspan fill="#c4ad90">vuz</tspan><tspan fill="#d0b599">zc</tspan><tspan fill="#c5aa8e">v</tspan><tspan fill="#d7bda1">Y</tspan><tspan fill="#e2c9ab">C</tspan><tspan fill="#ead3b7">Q</tspan><tspan fill="#f5e0ca">Z</tspan><tspan fill="#ffefdd">q</tspan><tspan fill="#fffcee">bhaab</tspan><tspan fill="#e8d2b6">Q</tspan><tspan fill="#d8bd93">Y</tspan><tspan fill="#d1b388">zccccc</tspan></text>
+      <text x="14" y="196.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:240ms"><tspan fill="#7c5338">_</tspan><tspan fill="#90674a">[</tspan><tspan fill="#ac8363">/</tspan><tspan fill="#9b6f4e">{11)</tspan><tspan fill="#c09c6e">xxxxnnx</tspan><tspan fill="#a38667">|</tspan><tspan fill="#76614b">?</tspan><tspan fill="#5d4e43">&lt;&lt;~</tspan><tspan fill="#706156">-</tspan><tspan fill="#877667">{</tspan><tspan fill="#a08e7d">t</tspan><tspan fill="#bdab97">v</tspan><tspan fill="#d2bfab">YJ</tspan><tspan fill="#e1cbb9">CLQQQQQLLLLLLLLQQ</tspan><tspan fill="#efdac3">OOOOOOOOOO000QQ</tspan><tspan fill="#e2ccb5">CJ</tspan><tspan fill="#d5c0a4">Y</tspan><tspan fill="#c8b296">cz</tspan><tspan fill="#d8c0a4">UUUYYU</tspan><tspan fill="#e3cbac">C</tspan><tspan fill="#edd8bd">0</tspan><tspan fill="#f7e6d2">m</tspan><tspan fill="#fff6e8">dh</tspan><tspan fill="#ffffff">aak</tspan><tspan fill="#e9d6bd">Q</tspan><tspan fill="#d4bb95">Xz</tspan><tspan fill="#d0b285">ccccc</tspan></text>
+      <text x="14" y="202.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:248ms"><tspan fill="#7b5238">+</tspan><tspan fill="#8e6449">[</tspan><tspan fill="#ac8363">/</tspan><tspan fill="#976b4c">}}1</tspan><tspan fill="#a67953">)</tspan><tspan fill="#c09b72">xxxxxr</tspan><tspan fill="#9e8266">|</tspan><tspan fill="#705c4a">-</tspan><tspan fill="#615043">~~+</tspan><tspan fill="#74645a">?</tspan><tspan fill="#807066">}</tspan><tspan fill="#938273">(</tspan><tspan fill="#af9e8d">x</tspan><tspan fill="#c3b29d">c</tspan><tspan fill="#d1bfaa">YJ</tspan><tspan fill="#ddc7b4">JCL</tspan><tspan fill="#e7d4c0">Q00O</tspan><tspan fill="#f1ddc9">OZZZmZmmZOmm</tspan><tspan fill="#fbe7d3">wwwwwwwwmZO</tspan><tspan fill="#efdac5">O0Q</tspan><tspan fill="#dcc7b0">J</tspan><tspan fill="#cfba9f">X</tspan><tspan fill="#c6b195">c</tspan><tspan fill="#d9c3a7">UJJJJJ</tspan><tspan fill="#e5ccb2">LQ</tspan><tspan fill="#ecdabd">0</tspan><tspan fill="#fae9d6">w</tspan><tspan fill="#fffcee">baaah</tspan><tspan fill="#f8e7d3">m</tspan><tspan fill="#d8bf9c">Y</tspan><tspan fill="#d0b48b">zccccc</tspan></text>
+      <text x="14" y="208.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:256ms"><tspan fill="#7d5b3f">-</tspan><tspan fill="#926d50">}</tspan><tspan fill="#aa8262">|</tspan><tspan fill="#9d7251">11)(</tspan><tspan fill="#bf9a73">rxrr</tspan><tspan fill="#aa8e6d">t</tspan><tspan fill="#877056">}</tspan><tspan fill="#695644">+&lt;+</tspan><tspan fill="#726258">?</tspan><tspan fill="#817068">}</tspan><tspan fill="#94847a">|</tspan><tspan fill="#ac9c8e">r</tspan><tspan fill="#bdac9c">v</tspan><tspan fill="#c9b8a7">XY</tspan><tspan fill="#d8c6b1">JCCCC</tspan><tspan fill="#e5d0b8">LQQQQ0</tspan><tspan fill="#eddac6">OOZZ</tspan><tspan fill="#f9e5d1">mO</tspan><tspan fill="#eedac2">OZ</tspan><tspan fill="#f9e4d1">mmmZwwwwwwmZO</tspan><tspan fill="#f0dbc6">OQ</tspan><tspan fill="#e2cdb2">C</tspan><tspan fill="#d5c0a3">YXJ</tspan><tspan fill="#e1ccaf">CJJLCQ</tspan><tspan fill="#edd7bd">0O</tspan><tspan fill="#f3e2cd">Z</tspan><tspan fill="#fdeedc">q</tspan><tspan fill="#fffff1">kaooa</tspan><tspan fill="#fff0db">q</tspan><tspan fill="#dac3a4">U</tspan><tspan fill="#d0b58c">zcccvc</tspan></text>
+      <text x="14" y="213.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:264ms"><tspan fill="#a6876a">/|</tspan><tspan fill="#9f7d5d">()))111</tspan><tspan fill="#8e7253">{[</tspan><tspan fill="#705b48">_~</tspan><tspan fill="#5d4f45">&lt;~+</tspan><tspan fill="#6f5f56">-</tspan><tspan fill="#817066">}</tspan><tspan fill="#9e8e82">t</tspan><tspan fill="#b0a092">x</tspan><tspan fill="#c5b3a4">zY</tspan><tspan fill="#d6c4af">UC</tspan><tspan fill="#e3cdb8">LLLLQQLLLLQQ</tspan><tspan fill="#efdbc5">OZZmOZ0mOZZOOOZZO00</tspan><tspan fill="#e7d2b8">QC</tspan><tspan fill="#d7c1a6">UYJ</tspan><tspan fill="#e7d1b5">LLCLQ0</tspan><tspan fill="#f0dbbf">OZ</tspan><tspan fill="#fae5d2">mq</tspan><tspan fill="#fff4e4">pk</tspan><tspan fill="#fffffb">aooab</tspan><tspan fill="#e5ceb8">L</tspan><tspan fill="#e0c5a2">JJJJJJ</tspan></text>
+      <text x="14" y="219.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:272ms"><tspan fill="#9f8062">()</tspan><tspan fill="#917255">{}[</tspan><tspan fill="#86684d">[[[[]</tspan><tspan fill="#6b5747">+</tspan><tspan fill="#5d4d41">&lt;&lt;&gt;</tspan><tspan fill="#66564c">+</tspan><tspan fill="#716157">?</tspan><tspan fill="#86766d">1</tspan><tspan fill="#a8988b">j</tspan><tspan fill="#c3b3a6">c</tspan><tspan fill="#d7c7ba">J</tspan><tspan fill="#e5d4c7">QQL</tspan><tspan fill="#decbb6">CUUJLCCCCJUCQQQ</tspan><tspan fill="#f1deca">O</tspan><tspan fill="#fbe8d4">wmm</tspan><tspan fill="#ead4c0">Q</tspan><tspan fill="#f6dfcd">Zm</tspan><tspan fill="#e8d2bb">QQ0</tspan><tspan fill="#f3dec7">ZZOZZO</tspan><tspan fill="#ebd4bb">QC</tspan><tspan fill="#d7c1a4">U</tspan><tspan fill="#ccb59c">z</tspan><tspan fill="#e5ceb5">LQQQLLQ</tspan><tspan fill="#f1dcc2">OZ</tspan><tspan fill="#fce7d1">wq</tspan><tspan fill="#fff3e2">pdk</tspan><tspan fill="#fffff9">haaak</tspan><tspan fill="#dccbb9">C</tspan><tspan fill="#ceb79a">zYYU</tspan><tspan fill="#e2c29a">UU</tspan></text>
+      <text x="14" y="225.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:280ms"><tspan fill="#97795b">){</tspan><tspan fill="#87694e">[?</tspan><tspan fill="#775d45">--?--+</tspan><tspan fill="#615246">~~_</tspan><tspan fill="#78685f">]</tspan><tspan fill="#907f75">(</tspan><tspan fill="#b2a097">x</tspan><tspan fill="#c8b7ad">X</tspan><tspan fill="#dbcbbf">C</tspan><tspan fill="#e7d7cb">0O</tspan><tspan fill="#f1e3d8">mmZO</tspan><tspan fill="#ead7c5">0L</tspan><tspan fill="#d2bda2">Y</tspan><tspan fill="#dbc6ac">JCCJJUUJC</tspan><tspan fill="#e6d1b8">Q</tspan><tspan fill="#f0ddc6">OZm</tspan><tspan fill="#fde8d6">ww</tspan><tspan fill="#f0ddc8">OZ0OOOZO0ZZO0</tspan><tspan fill="#e7d1b5">L</tspan><tspan fill="#d9c3a6">UY</tspan><tspan fill="#edd7bd">000QLL0O</tspan><tspan fill="#f8e4ce">mww</tspan><tspan fill="#fff5e5">dbkk</tspan><tspan fill="#fffff9">hhhd</tspan><tspan fill="#d1c2b4">U</tspan><tspan fill="#a99683">j</tspan><tspan fill="#bca488">n</tspan><tspan fill="#ceb28e">cXzz</tspan></text>
+      <text x="14" y="231.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:288ms"><tspan fill="#8a6c51">}]</tspan><tspan fill="#7d5e4a">?_</tspan><tspan fill="#6c5541">++__</tspan><tspan fill="#745d4e">-]]</tspan><tspan fill="#7e6b5c">[</tspan><tspan fill="#9a8778">|</tspan><tspan fill="#bba89a">u</tspan><tspan fill="#d0bfaf">Y</tspan><tspan fill="#ddccbc">CQ</tspan><tspan fill="#ecdcd1">OZm</tspan><tspan fill="#f6e9dd">wwqwm</tspan><tspan fill="#f0dfcd">Z</tspan><tspan fill="#e1cfb8">L</tspan><tspan fill="#d1bca2">Y</tspan><tspan fill="#dbc7ad">JJ</tspan><tspan fill="#d1bca2">Y</tspan><tspan fill="#dac6ac">JCC</tspan><tspan fill="#e4cfb6">LCLQ</tspan><tspan fill="#efdbc6">OOZZ</tspan><tspan fill="#fce9d4">wZ</tspan><tspan fill="#edd9bf">0</tspan><tspan fill="#e4cfb5">LL0</tspan><tspan fill="#f4dfc8">ZZOOZZO</tspan><tspan fill="#e9d3b8">Q</tspan><tspan fill="#dbc5a7">JC</tspan><tspan fill="#efdbc0">OO00QQOZ</tspan><tspan fill="#f8e4cf">mwq</tspan><tspan fill="#fff3e4">pbbk</tspan><tspan fill="#fffff8">hhk</tspan><tspan fill="#faefe4">q</tspan><tspan fill="#beb2a7">c</tspan><tspan fill="#8c7c71">)1</tspan><tspan fill="#b39b79">r</tspan><tspan fill="#c8a987">vvu</tspan></text>
+      <text x="14" y="236.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:296ms"><tspan fill="#82674d">]?</tspan><tspan fill="#755a40">_++~+_</tspan><tspan fill="#7c6653">]</tspan><tspan fill="#8b7562">{</tspan><tspan fill="#9a8470">|</tspan><tspan fill="#b6a08d">x</tspan><tspan fill="#cbb5a2">z</tspan><tspan fill="#d6c2af">U</tspan><tspan fill="#dfccba">CQ</tspan><tspan fill="#eddac8">OZ</tspan><tspan fill="#f8e6d8">mwqpppqqZ</tspan><tspan fill="#dbc7ae">J</tspan><tspan fill="#ccb89f">X</tspan><tspan fill="#d9c5ab">JC</tspan><tspan fill="#e4d0b5">LCJCQLL</tspan><tspan fill="#efd8c0">00O</tspan><tspan fill="#f8e1cc">ZZO</tspan><tspan fill="#ecd8bc">0LOOOZOQQOOQ</tspan><tspan fill="#dcc6a8">JC</tspan><tspan fill="#f0dac0">O0000OOZ</tspan><tspan fill="#fbe5d0">mww</tspan><tspan fill="#fff0df">ppbbb</tspan><tspan fill="#fffdee">kb</tspan><tspan fill="#fef0e0">q</tspan><tspan fill="#d9c8bb">J</tspan><tspan fill="#a79386">f</tspan><tspan fill="#867462">{</tspan><tspan fill="#927e69">)</tspan><tspan fill="#b19a7a">r</tspan><tspan fill="#c2a583">un</tspan></text>
+      <text x="14" y="242.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:304ms"><tspan fill="#edca9e">CCCCCLLLLLQQQQQQQQQ</tspan><tspan fill="#f5d4aa">0QQQ0000000OOOOOOOOOOOO0OOOOOOOOOZZZ</tspan><tspan fill="#fee0b3">ZZZOZZZZZZZZZZZZZZZZZZZOOZZZZ</tspan></text>
+      <text x="14" y="248.3" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:312ms"><tspan fill="#f2d09d">LLLQQQQQQQQQQQ000000000000O</tspan><tspan fill="#fed8a6">OOOOOOO00000000OO00OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOZZZZOOZZ</tspan></text>
+      <text x="14" y="254.0" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:320ms"><tspan fill="#f1ce9c">LLLLLQQQLQQQQQQQQ0000Q00000</tspan><tspan fill="#fbd7a6">00000000000000000000OOOOOOOOOOO0OOOOOOOOOO00O00OZOOOOOOOO</tspan></text>
+      <text x="14" y="259.8" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="4.85" xml:space="preserve" class="ascii-row" style="animation-delay:328ms"><tspan fill="#ebc895">CCCCCLLCCLLLLLLLQQQ</tspan><tspan fill="#f7d29c">QQQQQQQQQQQQQQQQQ0QQ00QQQQQQ00000000QQQQQ00Q000000QQQQ000O0000QQ0</tspan></text>
+    </g>
+    <rect x="6" y="6" width="84" height="16" rx="3" fill="#0f1724" opacity="0.88" stroke="#1e293b" stroke-width="0.6" />
+    <text x="13" y="17" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" fill="#00d9ff">AVATAR.ASCII</text>
+  </g>
+  
+  <g transform="translate(304, 120)" id="widget-neofetch">
+    <rect x="0.5" y="0.5" width="483" height="275" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <text x="18" y="34" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#1e293b">─</tspan> <tspan fill="#00d9ff" font-weight="700">itsmaazdev@github</tspan> <tspan fill="#1e293b">─────────────────────────────────</tspan></text>
+    <text x="18" y="58" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#f59e0b">. Role:</tspan> <tspan fill="#64748b">.............</tspan> <tspan fill="#f1f5f9">Full-Stack &amp; Applied AI Engineer</tspan></text>
+    <text x="18" y="78" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#f59e0b">. Institute:</tspan> <tspan fill="#64748b">............</tspan> <tspan fill="#f1f5f9">Polaris School of Technology</tspan></text>
+    <text x="18" y="98" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#f59e0b">. Location:</tspan> <tspan fill="#64748b">.........................</tspan> <tspan fill="#f1f5f9">Bengaluru, India</tspan></text>
+    <text x="18" y="118" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#f59e0b">. Languages:</tspan> <tspan fill="#64748b">....</tspan> <tspan fill="#f1f5f9">TypeScript, HTML, Python, JavaScript</tspan></text>
+    <text x="18" y="146" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#1e293b">─</tspan> <tspan fill="#10b981" font-weight="700">Social &amp; Contact</tspan> <tspan fill="#1e293b">─────────────────────────────────</tspan></text>
+    <text x="18" y="170" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#00d9ff">. LinkedIn:</tspan> <tspan fill="#64748b">...................</tspan> <tspan fill="#f1f5f9">in/maaz-khan-9124232bb</tspan></text>
+    <text x="18" y="190" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#00d9ff">. Handles:</tspan> <tspan fill="#64748b">......</tspan> <tspan fill="#f1f5f9">X @maazasifkhan5 · IG khan.maazasif5</tspan></text>
+    <text x="18" y="218" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#1e293b">─</tspan> <tspan fill="#00d9ff" font-weight="700">Live Telemetry</tspan> <tspan fill="#1e293b">───────────────────────────────────</tspan></text>
+    <text x="18" y="242" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#f59e0b">. Repos:</tspan> <tspan fill="#64748b">.....</tspan> <tspan fill="#10b981" font-weight="700">31</tspan> <tspan fill="#94a3b8">(7 orig)</tspan>  <tspan fill="#1e293b">|</tspan>  <tspan fill="#f59e0b">. Followers:</tspan> <tspan fill="#64748b">...</tspan> <tspan fill="#10b981" font-weight="700">4</tspan></text>
+    <text x="18" y="262" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#f59e0b">. Contribs:</tspan> <tspan fill="#64748b">..</tspan> <tspan fill="#10b981" font-weight="700">364</tspan> <tspan fill="#94a3b8">(1y)</tspan>      <tspan fill="#1e293b">|</tspan>  <tspan fill="#f59e0b">. Best Day:</tspan> <tspan fill="#64748b">....</tspan> <tspan fill="#10b981" font-weight="700">103</tspan></text>
+  </g>
+  
+  <g transform="translate(12, 412)" id="widget-langs-stack">
+    <rect x="0.5" y="0.5" width="455" height="179" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <text x="18" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.6">[ TOP LANGUAGES ]</text>
+    
+      <circle cx="24" cy="46" r="4" fill="#3178c6" />
+      <text x="36" y="50" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">TypeScript</text>
+      <rect x="148" y="40" width="246" height="10" rx="5" fill="#0f1724" />
+      <rect x="148" y="40" width="106" height="10" rx="5" fill="#3178c6" class="bar-grow" style="animation-delay:0ms" />
+      <text x="438" y="50" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">43%</text>
+      <circle cx="24" cy="71" r="4" fill="#e34c26" />
+      <text x="36" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">HTML</text>
+      <rect x="148" y="65" width="246" height="10" rx="5" fill="#0f1724" />
+      <rect x="148" y="65" width="98" height="10" rx="5" fill="#e34c26" class="bar-grow" style="animation-delay:60ms" />
+      <text x="438" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">40%</text>
+      <circle cx="24" cy="96" r="4" fill="#3776ab" />
+      <text x="36" y="100" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">Python</text>
+      <rect x="148" y="90" width="246" height="10" rx="5" fill="#0f1724" />
+      <rect x="148" y="90" width="25" height="10" rx="5" fill="#3776ab" class="bar-grow" style="animation-delay:120ms" />
+      <text x="438" y="100" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">10%</text>
+      <circle cx="24" cy="121" r="4" fill="#f1e05a" />
+      <text x="36" y="125" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">JavaScript</text>
+      <rect x="148" y="115" width="246" height="10" rx="5" fill="#0f1724" />
+      <rect x="148" y="115" width="10" height="10" rx="5" fill="#f1e05a" class="bar-grow" style="animation-delay:180ms" />
+      <text x="438" y="125" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">4%</text>
+      <circle cx="24" cy="146" r="4" fill="#563d7c" />
+      <text x="36" y="150" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">CSS</text>
+      <rect x="148" y="140" width="246" height="10" rx="5" fill="#0f1724" />
+      <rect x="148" y="140" width="10" height="10" rx="5" fill="#563d7c" class="bar-grow" style="animation-delay:240ms" />
+      <text x="438" y="150" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">3%</text>
+
+    <g transform="translate(472, 0)">
+      <rect x="0.5" y="0.5" width="303" height="179" rx="6" fill="#0a0f17" stroke="#1e293b" />
+      <text x="16" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.6">[ TECH ARSENAL ]</text>
+      
+      <g transform="translate(14, 44)">
+        <g class="fade-item" style="animation-delay:0ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#3178c6" opacity="0.2" stroke="#3178c6" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#3178c6">TS</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">TypeScript</text>
+        </g>
+      </g>
+      <g transform="translate(84, 44)">
+        <g class="fade-item" style="animation-delay:55ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#00d9ff" opacity="0.2" stroke="#00d9ff" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#00d9ff">NX</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">Next.js 16</text>
+        </g>
+      </g>
+      <g transform="translate(154, 44)">
+        <g class="fade-item" style="animation-delay:110ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#3776ab" opacity="0.2" stroke="#3776ab" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#3776ab">PY</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">Python 3</text>
+        </g>
+      </g>
+      <g transform="translate(224, 44)">
+        <g class="fade-item" style="animation-delay:165ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#61dafb" opacity="0.2" stroke="#61dafb" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#61dafb">RC</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">React 19</text>
+        </g>
+      </g>
+      <g transform="translate(14, 106)">
+        <g class="fade-item" style="animation-delay:220ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#059669" opacity="0.2" stroke="#059669" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#059669">FA</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">FastAPI</text>
+        </g>
+      </g>
+      <g transform="translate(84, 106)">
+        <g class="fade-item" style="animation-delay:275ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#00599c" opacity="0.2" stroke="#00599c" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#00599c">C++</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">C++20</text>
+        </g>
+      </g>
+      <g transform="translate(154, 106)">
+        <g class="fade-item" style="animation-delay:330ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#326ce5" opacity="0.2" stroke="#326ce5" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#326ce5">K8</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">K8s/Docker</text>
+        </g>
+      </g>
+      <g transform="translate(224, 106)">
+        <g class="fade-item" style="animation-delay:385ms">
+          <rect x="0" y="0" width="64" height="54" rx="5" fill="#0f1724" stroke="#1e293b" />
+          <rect x="16" y="8" width="32" height="22" rx="4" fill="#f59e0b" opacity="0.2" stroke="#f59e0b" stroke-width="1" />
+          <text x="32" y="23" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f59e0b">AI</text>
+          <text x="32" y="45" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.2" text-anchor="middle" fill="#94a3b8">Bedrock AI</text>
+        </g>
+      </g>
+    </g>
+  </g>
+  
+  <g transform="translate(12, 608)" id="widget-ascii-banner">
+    <rect x="0.5" y="0.5" width="775" height="111" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <text x="388" y="34" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="700" text-anchor="middle" xml:space="preserve" fill="#00d9ff">██▄  ▄██  ▄████▄   ▄████▄  ████████      ██   ██  ██    ██  ▄████▄  ██▄   ██</text>
+    <text x="388" y="47.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="700" text-anchor="middle" xml:space="preserve" fill="#00d9ff">████████ ██    ██ ██    ██     ▄██▀      ██  ██   ██    ██ ██    ██ ███▄  ██</text>
+    <text x="388" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="700" text-anchor="middle" xml:space="preserve" fill="#f1f5f9">██ ██ ██ ████████ ████████   ▄██▀        █████    ████████ ████████ ██▀█▄ ██</text>
+    <text x="388" y="74.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="700" text-anchor="middle" xml:space="preserve" fill="#10b981">██    ██ ██    ██ ██    ██ ▄██▀          ██  ██   ██    ██ ██    ██ ██  ▀███</text>
+    <text x="388" y="88" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="700" text-anchor="middle" xml:space="preserve" fill="#10b981">██    ██ ██    ██ ██    ██ ████████      ██   ██  ██    ██ ██    ██ ██    ██</text>
+    <text x="388" y="102" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" fill="#64748b" letter-spacing="2.2">APPLIED AI  ·  CLOUD SYSTEMS  ·  FULL-STACK ENGINEERING</text>
+  </g>
+  
+  <g transform="translate(12, 736)" id="widget-showcase-cards">
+    <defs>
+      <linearGradient id="card-grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#00d9ff" stop-opacity="0.14" />
+        <stop offset="50%" stop-color="#0a0f17" stop-opacity="0.02" />
+        <stop offset="100%" stop-color="#10b981" stop-opacity="0.14" />
+      </linearGradient>
+      <linearGradient id="holo-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+        <stop offset="45%" stop-color="#ffffff" stop-opacity="0.07" />
+        <stop offset="55%" stop-color="#00d9ff" stop-opacity="0.14" />
+        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+      </linearGradient>
+    </defs>
+
+    <!-- Left: Developer Rating Collector Card -->
+    <rect x="0.5" y="0.5" width="379" height="283" rx="8" fill="#0a0f17" stroke="#00d9ff" stroke-opacity="0.55" />
+    <rect x="6" y="6" width="368" height="272" rx="6" fill="url(#card-grad-dark)" stroke="#1e293b" />
+    <rect x="6" y="6" width="368" height="272" rx="6" fill="url(#holo-dark)" class="holo-sheen" />
+
+    <text x="26" y="48" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="34" font-weight="800" fill="#00d9ff">96</text>
+    <text x="26" y="65" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" fill="#10b981">AI · SYS</text>
+    <text x="26" y="81" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">BLR · IN</text>
+
+    <circle cx="212" cy="86" r="40" fill="#0f1724" stroke="#00d9ff" stroke-width="2" />
+    <text x="212" y="94" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800" text-anchor="middle" fill="#f1f5f9">MAK</text>
+
+    <text x="356" y="38" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" text-anchor="end" fill="#64748b">EDITION 2026</text>
+    <rect x="292" y="46" width="64" height="18" rx="4" fill="#10b981" opacity="0.16" />
+    <text x="324" y="58.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="700" text-anchor="middle" fill="#10b981">RANK S</text>
+
+    <text x="190" y="150" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" text-anchor="middle" fill="#f1f5f9">MAAZ KHAN (MAK)</text>
+    <text x="190" y="168" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" text-anchor="middle" fill="#94a3b8">@itsmaazdev  ·  Polaris School of Technology</text>
+    <line x1="24" y1="181" x2="356" y2="181" stroke="#1e293b" />
+    
+      <rect x="24" y="194" width="104" height="32" rx="4" fill="#0f1724" stroke="#1e293b" />
+      <text x="34" y="208" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">CONTRIBS</text>
+      <text x="34" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#00d9ff">364</text>
+      <rect x="138" y="194" width="104" height="32" rx="4" fill="#0f1724" stroke="#1e293b" />
+      <text x="148" y="208" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">BEST DAY</text>
+      <text x="148" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#00d9ff">103/d</text>
+      <rect x="252" y="194" width="104" height="32" rx="4" fill="#0f1724" stroke="#1e293b" />
+      <text x="262" y="208" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">STREAK</text>
+      <text x="262" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#00d9ff">16d</text>
+      <rect x="24" y="234" width="104" height="32" rx="4" fill="#0f1724" stroke="#1e293b" />
+      <text x="34" y="248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">REPOS</text>
+      <text x="34" y="261" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#00d9ff">31</text>
+      <rect x="138" y="234" width="104" height="32" rx="4" fill="#0f1724" stroke="#1e293b" />
+      <text x="148" y="248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">ORIGINAL</text>
+      <text x="148" y="261" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#00d9ff">7</text>
+      <rect x="252" y="234" width="104" height="32" rx="4" fill="#0f1724" stroke="#1e293b" />
+      <text x="262" y="248" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">TARGET</text>
+      <text x="262" y="261" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#00d9ff">SWE&apos;30</text>
+
+    <!-- Right: Flagship Systems Card -->
+    <g transform="translate(396, 0)">
+      <rect x="0.5" y="0.5" width="379" height="283" rx="8" fill="#0a0f17" stroke="#1e293b" />
+      <text x="18" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.4">[ SHIPPED SYSTEMS ]</text>
+      <text x="362" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" text-anchor="end" fill="#10b981">4 ACTIVE BUILDS</text>
+      
+      <g transform="translate(18, 50)">
+        <rect x="0" y="0" width="344" height="47" rx="5" fill="#0f1724" stroke="#1e293b" />
+        <text x="12" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f1f5f9">01 // scamshield</text>
+        <rect x="262" y="7" width="70" height="16" rx="3" fill="#00d9ff" opacity="0.16" />
+        <text x="297" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" text-anchor="middle" fill="#00d9ff">Applied AI</text>
+        <text x="12" y="36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94a3b8">AI scam risk analyzer for SMS, email &amp; QR</text>
+      </g>
+      <g transform="translate(18, 105)">
+        <rect x="0" y="0" width="344" height="47" rx="5" fill="#0f1724" stroke="#1e293b" />
+        <text x="12" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f1f5f9">02 // KubeAgent</text>
+        <rect x="262" y="7" width="70" height="16" rx="3" fill="#00d9ff" opacity="0.16" />
+        <text x="297" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" text-anchor="middle" fill="#00d9ff">Cloud AI</text>
+        <text x="12" y="36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94a3b8">Containerized FastAPI AI agent for K8s</text>
+      </g>
+      <g transform="translate(18, 160)">
+        <rect x="0" y="0" width="344" height="47" rx="5" fill="#0f1724" stroke="#1e293b" />
+        <text x="12" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f1f5f9">03 // gst-recon-agent</text>
+        <rect x="262" y="7" width="70" height="16" rx="3" fill="#00d9ff" opacity="0.16" />
+        <text x="297" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" text-anchor="middle" fill="#00d9ff">Agents</text>
+        <text x="12" y="36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94a3b8">Multi-agent GST Rule 88D ITC recovery</text>
+      </g>
+      <g transform="translate(18, 215)">
+        <rect x="0" y="0" width="344" height="47" rx="5" fill="#0f1724" stroke="#1e293b" />
+        <text x="12" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#f1f5f9">04 // b2b-vendor-ojt</text>
+        <rect x="262" y="7" width="70" height="16" rx="3" fill="#00d9ff" opacity="0.16" />
+        <text x="297" y="18" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" text-anchor="middle" fill="#00d9ff">OJT Ship</text>
+        <text x="12" y="36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94a3b8">Vendor compliance &amp; state-machine portal</text>
+      </g>
+    </g>
+  </g>
+  
+  <g transform="translate(12, 1036)" id="widget-terminal-profile">
+    <rect x="0.5" y="0.5" width="775" height="307" rx="8" fill="#0a0f17" stroke="#1e293b" />
+    <rect x="1" y="1" width="774" height="32" rx="7" fill="#0f1724" />
+    <line x1="0" y1="33" x2="776" y2="33" stroke="#1e293b" />
+
+    <circle cx="22" cy="17" r="5" fill="#ff5f56" />
+    <circle cx="38" cy="17" r="5" fill="#ffbd2e" />
+    <circle cx="54" cy="17" r="5" fill="#27c93f" />
+    <text x="388" y="21" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="middle" fill="#94a3b8">itsmaazdev@polaris: ~/profile --live</text>
+
+    <!-- Left Shell Session -->
+    <text x="24" y="60" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"><tspan fill="#10b981" font-weight="700">$ </tspan><tspan fill="#f1f5f9">whoami</tspan></text>
+    <text x="24" y="78" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700" fill="#00d9ff">Maaz Khan (MAK) — Applied AI &amp; Systems</text>
+    <text x="24" y="95" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" fill="#94a3b8">Building AI-native tools, cloud systems &amp; web apps.</text>
+
+    <text x="24" y="122" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"><tspan fill="#10b981" font-weight="700">$ </tspan><tspan fill="#f1f5f9">tree pinned/ -L 1</tspan></text>
+    <text x="24" y="142" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#64748b">├── </tspan><tspan fill="#f1f5f9" font-weight="600">scamshield/</tspan><tspan fill="#94a3b8">  [Next.js 16 · TS · AES-256]</tspan></text>
+    <text x="24" y="162" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#64748b">├── </tspan><tspan fill="#f1f5f9" font-weight="600">KubeAgent/</tspan><tspan fill="#94a3b8">  [Python · FastAPI · K8s]</tspan></text>
+    <text x="24" y="182" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#64748b">├── </tspan><tspan fill="#f1f5f9" font-weight="600">gst-recon-agent/</tspan><tspan fill="#94a3b8">  [AWS Bedrock · TS · FastAPI]</tspan></text>
+    <text x="24" y="202" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#64748b">└── </tspan><tspan fill="#f1f5f9" font-weight="600">b2b-vendor-ojt/</tspan><tspan fill="#94a3b8">  [JavaScript · Enterprise UX]</tspan></text>
+
+    <text x="24" y="236" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"><tspan fill="#10b981" font-weight="700">$ </tspan><tspan fill="#f1f5f9">echo $TARGET</tspan></text>
+    <text x="24" y="254" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#f59e0b">SWE 2030 · Open for 2026 Internships</text>
+
+    <text x="24" y="286" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5"><tspan fill="#10b981" font-weight="700">@itsmaazdev:~$</tspan> <tspan fill="#00d9ff" class="blink-cursor">█</tspan></text>
+
+    <!-- Vertical Divider -->
+    <line x1="418" y1="48" x2="418" y2="290" stroke="#1e293b" stroke-dasharray="4 4" />
+
+    <!-- Right Live Telemetry Pane -->
+    <text x="438" y="60" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.4">[ LIVE GITHUB SNAPSHOT ]</text>
+
+    <rect x="438" y="72" width="154" height="50" rx="5" fill="#0f1724" stroke="#1e293b" />
+    <text x="450" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">TOTAL CONTRIBS</text>
+    <text x="450" y="111" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#00d9ff">364</text>
+
+    <rect x="602" y="72" width="150" height="50" rx="5" fill="#0f1724" stroke="#1e293b" />
+    <text x="614" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">REPOSITORIES</text>
+    <text x="614" y="111" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#10b981">31 <tspan font-size="11" fill="#94a3b8">(7 orig)</tspan></text>
+
+    <rect x="438" y="130" width="154" height="50" rx="5" fill="#0f1724" stroke="#1e293b" />
+    <text x="450" y="148" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">PEAK SPRINT</text>
+    <text x="450" y="169" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#f59e0b">103/day</text>
+
+    <rect x="602" y="130" width="150" height="50" rx="5" fill="#0f1724" stroke="#1e293b" />
+    <text x="614" y="148" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">FOLLOWERS</text>
+    <text x="614" y="169" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#f1f5f9">4</text>
+
+    <text x="438" y="206" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.4">[ LANGUAGE MIX ]</text>
+    <text x="438" y="226" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" xml:space="preserve"><tspan fill="#f1f5f9">TypeScript </tspan> <tspan fill="#3178c6">██████░░░░░░░░</tspan> <tspan fill="#94a3b8"> 43%</tspan></text>
+    <text x="438" y="245" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" xml:space="preserve"><tspan fill="#f1f5f9">HTML       </tspan> <tspan fill="#e34c26">██████░░░░░░░░</tspan> <tspan fill="#94a3b8"> 40%</tspan></text>
+    <text x="438" y="264" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" xml:space="preserve"><tspan fill="#f1f5f9">Python     </tspan> <tspan fill="#3776ab">█░░░░░░░░░░░░░</tspan> <tspan fill="#94a3b8"> 10%</tspan></text>
+    <text x="438" y="283" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" xml:space="preserve"><tspan fill="#f1f5f9">JavaScript </tspan> <tspan fill="#f1e05a">█░░░░░░░░░░░░░</tspan> <tspan fill="#94a3b8">  4%</tspan></text>
+  </g>
+  
+  <g transform="translate(12, 1360)" id="widget-analytics">
+    <!-- Left: Scorecard -->
+    <rect x="0.5" y="0.5" width="379" height="247" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <text x="20" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.5">[ DEVELOPER SCORECARD ]</text>
+    
+      <text x="20" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">Activity</text>
+      <rect x="122" y="46" width="170" height="9" rx="4.5" fill="#0f1724" />
+      <rect x="122" y="46" width="143" height="9" rx="4.5" fill="#00d9ff" class="bar-grow" style="animation-delay:0ms" />
+      <text x="360" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">84/100</text>
+      <text x="20" y="83" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">Velocity</text>
+      <rect x="122" y="73" width="170" height="9" rx="4.5" fill="#0f1724" />
+      <rect x="122" y="73" width="153" height="9" rx="4.5" fill="#10b981" class="bar-grow" style="animation-delay:100ms" />
+      <text x="360" y="83" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">90/100</text>
+      <text x="20" y="110" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">Polyglot</text>
+      <rect x="122" y="100" width="170" height="9" rx="4.5" fill="#0f1724" />
+      <rect x="122" y="100" width="163" height="9" rx="4.5" fill="#818cf8" class="bar-grow" style="animation-delay:200ms" />
+      <text x="360" y="110" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">96/100</text>
+      <text x="20" y="137" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">Consistency</text>
+      <rect x="122" y="127" width="170" height="9" rx="4.5" fill="#0f1724" />
+      <rect x="122" y="127" width="138" height="9" rx="4.5" fill="#f59e0b" class="bar-grow" style="animation-delay:300ms" />
+      <text x="360" y="137" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">81/100</text>
+      <text x="20" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#f1f5f9">Shipping</text>
+      <rect x="122" y="154" width="170" height="9" rx="4.5" fill="#0f1724" />
+      <rect x="122" y="154" width="165" height="9" rx="4.5" fill="#00d9ff" class="bar-grow" style="animation-delay:400ms" />
+      <text x="360" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#94a3b8">97/100</text>
+    <line x1="20" y1="192" x2="360" y2="192" stroke="#1e293b" />
+    <rect x="20" y="204" width="66" height="28" rx="4" fill="#00d9ff" opacity="0.16" stroke="#00d9ff" stroke-width="1" />
+    <text x="53" y="222" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="800" text-anchor="middle" fill="#00d9ff">S RANK</text>
+    <text x="360" y="222" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700" text-anchor="end" fill="#f1f5f9">TOTAL SCORE: <tspan fill="#10b981">90/100</tspan></text>
+
+    <!-- Right: Streak & Coding Insights -->
+    <g transform="translate(396, 0)">
+      <rect x="0.5" y="0.5" width="379" height="247" rx="6" fill="#0a0f17" stroke="#1e293b" />
+      <text x="20" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.5">[ STREAK &amp; INSIGHTS ]</text>
+
+      <!-- 3 Streak Columns -->
+      <rect x="18" y="42" width="108" height="72" rx="5" fill="#0f1724" stroke="#1e293b" />
+      <text x="72" y="72" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800" text-anchor="middle" fill="#f1f5f9">364</text>
+      <text x="72" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="middle" fill="#94a3b8">TOTAL CONTRIBS</text>
+      <text x="72" y="104" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" text-anchor="middle" fill="#64748b">Last 12 Months</text>
+
+      <rect x="136" y="42" width="108" height="72" rx="5" fill="#0f1724" stroke="#00d9ff" stroke-opacity="0.7" />
+      <text x="190" y="72" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800" text-anchor="middle" fill="#00d9ff">6d</text>
+      <text x="190" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="middle" fill="#f1f5f9">CURRENT STREAK</text>
+      <text x="190" y="104" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" text-anchor="middle" fill="#64748b">Dec 3 - Dec 8</text>
+
+      <rect x="254" y="42" width="108" height="72" rx="5" fill="#0f1724" stroke="#1e293b" />
+      <text x="308" y="72" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800" text-anchor="middle" fill="#10b981">16d</text>
+      <text x="308" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="middle" fill="#94a3b8">LONGEST STREAK</text>
+      <text x="308" y="104" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" text-anchor="middle" fill="#64748b">Nov 6 - Nov 21</text>
+
+      <!-- Insights Lines -->
+      <text x="20" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#00d9ff">▸ </tspan><tspan fill="#94a3b8">Peak Sprint:</tspan> <tspan fill="#f1f5f9" font-weight="600">103 contribs</tspan> <tspan fill="#64748b">(Dec 3, 2026)</tspan></text>
+      <text x="20" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#10b981">▸ </tspan><tspan fill="#94a3b8">Top Month:</tspan> <tspan fill="#f1f5f9" font-weight="600">Dec 2026</tspan> <tspan fill="#64748b">(172 commits)</tspan></text>
+      <text x="20" y="188" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#f59e0b">▸ </tspan><tspan fill="#94a3b8">Peak Weekday:</tspan> <tspan fill="#f1f5f9" font-weight="600">Thursday</tspan></text>
+      <text x="20" y="212" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#00d9ff">▸ </tspan><tspan fill="#94a3b8">Active Coding Days:</tspan> <tspan fill="#f1f5f9" font-weight="600">44 days</tspan></text>
+      <text x="20" y="232" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Updated: 2026-12-07 · Source: github-graphql</text>
+    </g>
+  </g>
+  
+  <g transform="translate(12, 1624)" id="widget-heatmap-snake">
+    <rect x="0.5" y="0.5" width="775" height="221" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <text x="20" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#00d9ff">itsmaazdev@github: ~/contributions --snake</text>
+    <text x="756" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" text-anchor="end" fill="#94a3b8">364 contributions in the last year</text>
+
+    <text x="44.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Dec</text>
+    <text x="98.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Jan</text>
+    <text x="152.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Feb</text>
+    <text x="206.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Mar</text>
+    <text x="273.5" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Apr</text>
+    <text x="327.5" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">May</text>
+    <text x="395.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Jun</text>
+    <text x="449.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Jul</text>
+    <text x="503.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Aug</text>
+    <text x="570.5" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Sep</text>
+    <text x="624.5" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Oct</text>
+    <text x="678.5" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Nov</text>
+    <text x="746.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Dec</text>
+    <text x="16" y="88.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#64748b">Mon</text>
+    <text x="16" y="115.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#64748b">Wed</text>
+    <text x="16" y="142.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" fill="#64748b">Fri</text>
+
+    <rect x="44.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="44.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="44.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="44.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="44.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="44.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="44.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="57.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="57.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="57.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="57.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="57.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="57.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="57.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="71.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="71.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="71.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="71.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="71.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="71.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="71.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="84.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="84.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="84.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="84.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="84.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="84.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="84.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="98.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="98.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="98.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="98.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="98.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="98.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="98.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="111.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="111.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="111.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="111.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="111.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="111.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="111.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="125.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="125.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="125.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="125.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="125.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="125.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="125.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="138.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="138.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="138.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="138.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="138.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="138.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="138.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="152.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="152.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="152.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="152.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="152.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="152.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="152.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="165.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="165.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="165.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="165.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="165.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="165.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="165.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="179.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="179.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="179.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="179.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="179.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="179.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="179.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="192.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="192.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="192.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="192.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="192.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="192.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="192.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="206.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="206.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="206.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="206.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="206.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="206.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="206.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="219.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="219.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="219.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="219.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="219.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="219.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="219.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="233.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="233.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="233.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="233.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="233.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="233.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="233.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="246.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="246.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="246.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="246.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="246.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="246.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="246.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="260.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="260.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="260.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="260.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="260.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="260.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="260.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="273.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="273.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="273.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="273.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="273.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="273.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="273.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="287.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="287.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="287.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="287.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="287.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="287.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="287.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="300.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="300.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="300.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="300.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="300.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="300.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="300.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="314.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="314.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="314.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="314.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="314.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="314.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="314.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="327.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="327.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="327.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="327.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="327.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="327.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="327.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="341.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="341.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="341.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="341.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="341.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="341.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="341.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="354.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="354.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="354.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="354.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="354.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="354.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="354.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="368.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="368.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="368.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="368.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="368.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="368.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="368.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="381.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="381.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="381.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="381.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="381.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="381.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="381.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="395.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="395.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="395.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="395.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="395.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="395.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="395.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="408.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="408.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="408.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="408.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="408.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="408.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="408.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="422.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="422.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="422.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="422.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="422.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="422.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="422.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="435.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="435.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="435.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="435.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="435.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="435.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="435.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="449.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="449.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="449.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="449.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="449.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="449.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="449.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="462.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="462.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="462.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="462.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="462.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="462.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="462.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="476.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="476.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="476.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="476.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="476.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="476.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="476.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="489.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="489.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="489.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="489.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="489.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="489.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="489.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="503.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="503.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="503.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="503.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="503.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="503.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="503.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="516.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="516.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="516.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="516.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="516.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="516.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="516.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="530.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="530.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="530.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="530.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="530.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c0" x="530.0" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="530.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="543.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="543.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="543.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="543.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="543.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="543.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="543.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="557.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="557.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="557.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="557.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="557.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="557.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="557.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="570.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="570.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="570.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="570.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="570.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="570.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="570.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="584.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="584.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="584.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="584.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="584.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c1" x="584.0" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="584.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c2" x="597.5" y="66.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="597.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="597.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="597.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="597.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="597.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="597.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="611.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="611.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="611.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="611.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="611.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="611.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="611.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c3" x="624.5" y="66.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="624.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="624.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c4" x="624.5" y="106.5" width="11" height="11" rx="2.5" fill="#0284c7" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c5" x="624.5" y="120.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="624.5" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="624.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="638.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="638.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="638.0" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="638.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="638.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c6" x="638.0" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="638.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="651.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="651.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c7" x="651.5" y="93.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="651.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="651.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c8" x="651.5" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="651.5" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="665.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="665.0" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c9" x="665.0" y="93.0" width="11" height="11" rx="2.5" fill="#22d3ee" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c10" x="665.0" y="106.5" width="11" height="11" rx="2.5" fill="#22d3ee" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c11" x="665.0" y="120.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c12" x="665.0" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="665.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="678.5" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="678.5" y="79.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="678.5" y="93.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="678.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="678.5" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c13" x="678.5" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c14" x="678.5" y="147.0" width="11" height="11" rx="2.5" fill="#00b4d8" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c15" x="692.0" y="66.0" width="11" height="11" rx="2.5" fill="#0284c7" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c16" x="692.0" y="79.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c17" x="692.0" y="93.0" width="11" height="11" rx="2.5" fill="#00b4d8" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c18" x="692.0" y="106.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c19" x="692.0" y="120.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c20" x="692.0" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c21" x="692.0" y="147.0" width="11" height="11" rx="2.5" fill="#22d3ee" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c22" x="705.5" y="66.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c23" x="705.5" y="79.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c24" x="705.5" y="93.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c25" x="705.5" y="106.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c26" x="705.5" y="120.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c27" x="705.5" y="133.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c28" x="705.5" y="147.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="719.0" y="66.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c29" x="719.0" y="79.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c30" x="719.0" y="93.0" width="11" height="11" rx="2.5" fill="#0284c7" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c31" x="719.0" y="106.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c32" x="719.0" y="120.0" width="11" height="11" rx="2.5" fill="#0284c7" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c33" x="719.0" y="133.5" width="11" height="11" rx="2.5" fill="#0284c7" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c28" x="719.0" y="147.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c34" x="732.5" y="66.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c35" x="732.5" y="79.5" width="11" height="11" rx="2.5" fill="#0284c7" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c36" x="732.5" y="93.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="732.5" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c37" x="732.5" y="120.0" width="11" height="11" rx="2.5" fill="#22d3ee" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c38" x="732.5" y="133.5" width="11" height="11" rx="2.5" fill="#22d3ee" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c39" x="732.5" y="147.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c40" x="746.0" y="66.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c41" x="746.0" y="79.5" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-c42" x="746.0" y="93.0" width="11" height="11" rx="2.5" fill="#0c4a6e" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="746.0" y="106.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="746.0" y="120.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="746.0" y="133.5" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect x="746.0" y="147.0" width="11" height="11" rx="2.5" fill="#111827" stroke="#0a0f17" stroke-width="0.6"/>
+<rect class="hm_dark-s0" width="11.0" height="11.0" rx="3.5" fill="#10b981" opacity="1"/>
+<rect class="hm_dark-s1" width="9.2" height="9.2" rx="3.5" fill="#10b981" opacity="0.78"/>
+<rect class="hm_dark-s2" width="7.7" height="7.7" rx="3.5" fill="#10b981" opacity="0.56"/>
+<rect class="hm_dark-s3" width="6.2" height="6.2" rx="3.5" fill="#10b981" opacity="0.36"/>
+
+    <text x="20" y="191" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" fill="#94a3b8">Longest streak: <tspan fill="#10b981" font-weight="700">16d</tspan>  ·  Best day: <tspan fill="#00d9ff" font-weight="700">103</tspan> (Dec 3, 2026)</text>
+    <text x="650" y="191" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="end" fill="#64748b">Less</text>
+    <rect x="658" y="182" width="10" height="10" rx="2" fill="#111827" /><rect x="672" y="182" width="10" height="10" rx="2" fill="#0c4a6e" /><rect x="686" y="182" width="10" height="10" rx="2" fill="#0284c7" /><rect x="700" y="182" width="10" height="10" rx="2" fill="#00b4d8" /><rect x="714" y="182" width="10" height="10" rx="2" fill="#22d3ee" />
+    <text x="756" y="191" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="end" fill="#64748b">More</text>
+  </g>
+  
+  <g transform="translate(12, 1862)" id="widget-marquee">
+    <defs>
+      <clipPath id="marquee-clip-dark">
+        <rect x="10" y="2" width="756" height="46" rx="4" />
+      </clipPath>
+    </defs>
+    <rect x="0.5" y="0.5" width="775" height="50" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <g clip-path="url(#marquee-clip-dark)">
+      <g class="marquee-track-dark">
+        <rect x="0.0" y="11" width="96.0" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="48.0" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Next.js 16</text>
+        <rect x="106.0" y="11" width="110.4" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="161.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">TypeScript 5</text>
+        <rect x="226.4" y="11" width="81.6" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="267.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Python 3</text>
+        <rect x="318.0" y="11" width="74.4" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="355.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">FastAPI</text>
+        <rect x="402.4" y="11" width="81.6" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="443.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">React 19</text>
+        <rect x="494.0" y="11" width="103.2" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="545.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">AWS Bedrock</text>
+        <rect x="607.2" y="11" width="96.0" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="655.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Kubernetes</text>
+        <rect x="713.2" y="11" width="67.2" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="746.8" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Docker</text>
+        <rect x="790.4" y="11" width="88.8" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="834.8" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">C++20 DSA</text>
+        <rect x="889.2" y="11" width="110.4" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="944.4" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Tailwind CSS</text>
+        <rect x="1009.6" y="11" width="67.2" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1043.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">SQLite</text>
+        <rect x="1086.8" y="11" width="153.6" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1163.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Web Crypto AES-256</text>
+        <rect x="1250.4" y="11" width="96.0" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1298.4" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Next.js 16</text>
+        <rect x="1356.4" y="11" width="110.4" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1411.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">TypeScript 5</text>
+        <rect x="1476.8" y="11" width="81.6" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1517.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Python 3</text>
+        <rect x="1568.4" y="11" width="74.4" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1605.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">FastAPI</text>
+        <rect x="1652.8" y="11" width="81.6" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1693.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">React 19</text>
+        <rect x="1744.4" y="11" width="103.2" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1796.0" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">AWS Bedrock</text>
+        <rect x="1857.6" y="11" width="96.0" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1905.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Kubernetes</text>
+        <rect x="1963.6" y="11" width="67.2" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="1997.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Docker</text>
+        <rect x="2040.8" y="11" width="88.8" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="2085.2" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">C++20 DSA</text>
+        <rect x="2139.6" y="11" width="110.4" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="2194.8" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Tailwind CSS</text>
+        <rect x="2260.0" y="11" width="67.2" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="2293.6" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">SQLite</text>
+        <rect x="2337.2" y="11" width="153.6" height="28" rx="14" fill="#0f1724" stroke="#1e293b" /><text x="2414.0" y="29" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" text-anchor="middle" fill="#f1f5f9">Web Crypto AES-256</text>
+      </g>
+    </g>
+    <style>
+      @keyframes marqueeAnim_dark {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-1250.4px); }
+      }
+      .marquee-track-dark {
+        animation: marqueeAnim_dark 26s linear infinite;
+      }
+    </style>
+  </g>
+
+  <g transform="translate(12, 1930)" id="widget-trophies">
+    <rect x="0.5" y="0.5" width="775" height="140" rx="6" fill="#0a0f17" stroke="#1e293b" />
+    <text x="20" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.5">[ ACHIEVEMENTS &amp; MILESTONES ]</text>
+    <text x="756" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" fill="#00d9ff">@itsmaazdev</text>
+    
+      <g transform="translate(14, 44)">
+        <rect x="0" y="0" width="118" height="82" rx="6" fill="#0f1724" stroke="#1e293b" />
+        <polygon points="59,10 66,22 79,24 69,33 72,46 59,39 46,46 49,33 39,24 52,22" fill="#00d9ff" opacity="0.2" stroke="#00d9ff" stroke-width="1.2" />
+        <text x="59" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#00d9ff">S</text>
+        <text x="59" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f1f5f9">Polyglot</text>
+        <text x="59" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" text-anchor="middle" fill="#64748b">8 Languages</text>
+      </g>
+      <g transform="translate(140, 44)">
+        <rect x="0" y="0" width="118" height="82" rx="6" fill="#0f1724" stroke="#1e293b" />
+        <polygon points="59,10 66,22 79,24 69,33 72,46 59,39 46,46 49,33 39,24 52,22" fill="#10b981" opacity="0.2" stroke="#10b981" stroke-width="1.2" />
+        <text x="59" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#10b981">S</text>
+        <text x="59" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f1f5f9">Velocity</text>
+        <text x="59" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" text-anchor="middle" fill="#64748b">103/day Peak</text>
+      </g>
+      <g transform="translate(266, 44)">
+        <rect x="0" y="0" width="118" height="82" rx="6" fill="#0f1724" stroke="#1e293b" />
+        <polygon points="59,10 66,22 79,24 69,33 72,46 59,39 46,46 49,33 39,24 52,22" fill="#f59e0b" opacity="0.2" stroke="#f59e0b" stroke-width="1.2" />
+        <text x="59" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#f59e0b">A+</text>
+        <text x="59" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f1f5f9">Shipped</text>
+        <text x="59" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" text-anchor="middle" fill="#64748b">7 Original</text>
+      </g>
+      <g transform="translate(392, 44)">
+        <rect x="0" y="0" width="118" height="82" rx="6" fill="#0f1724" stroke="#1e293b" />
+        <polygon points="59,10 66,22 79,24 69,33 72,46 59,39 46,46 49,33 39,24 52,22" fill="#818cf8" opacity="0.2" stroke="#818cf8" stroke-width="1.2" />
+        <text x="59" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#818cf8">S</text>
+        <text x="59" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f1f5f9">OSS Hubs</text>
+        <text x="59" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" text-anchor="middle" fill="#64748b">31 Public Repos</text>
+      </g>
+      <g transform="translate(518, 44)">
+        <rect x="0" y="0" width="118" height="82" rx="6" fill="#0f1724" stroke="#1e293b" />
+        <polygon points="59,10 66,22 79,24 69,33 72,46 59,39 46,46 49,33 39,24 52,22" fill="#10b981" opacity="0.2" stroke="#10b981" stroke-width="1.2" />
+        <text x="59" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#10b981">A+</text>
+        <text x="59" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f1f5f9">Streak</text>
+        <text x="59" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" text-anchor="middle" fill="#64748b">16d Best Run</text>
+      </g>
+      <g transform="translate(644, 44)">
+        <rect x="0" y="0" width="118" height="82" rx="6" fill="#0f1724" stroke="#1e293b" />
+        <polygon points="59,10 66,22 79,24 69,33 72,46 59,39 46,46 49,33 39,24 52,22" fill="#00d9ff" opacity="0.2" stroke="#00d9ff" stroke-width="1.2" />
+        <text x="59" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="800" text-anchor="middle" fill="#00d9ff">S</text>
+        <text x="59" y="61" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="700" text-anchor="middle" fill="#f1f5f9">Applied AI</text>
+        <text x="59" y="75" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.8" text-anchor="middle" fill="#64748b">Polaris PST &apos;30</text>
+      </g>
+  </g>
+</svg>

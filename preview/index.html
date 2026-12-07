@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@itsmaazdev — GitHub Profile Preview Studio</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <strong>itsmaazdev</strong>
+          <span class="brand-tag">GitHub Profile Studio</span>
+        </div>
+
+        <div class="toolbar-controls">
+          <div class="seg-group" role="group" aria-label="View mode">
+            <button type="button" class="seg-btn active" data-view="profile">
+              Full Profile
+            </button>
+            <button type="button" class="seg-btn" data-view="snake">
+              Snake Only
+            </button>
+            <button type="button" class="seg-btn" data-view="telemetry">
+              Live Telemetry
+            </button>
+          </div>
+
+          <button type="button" id="themeToggle" class="action-btn">
+            <span id="themeLabel">Theme: Dark</span>
+            <kbd>T</kbd>
+          </button>
+
+          <button type="button" id="copyEmbedBtn" class="action-btn primary">
+            Copy README HTML
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="gh-shell">
+      <aside class="gh-sidebar">
+        <div class="avatar-wrap">
+          <img src="../assets/avatar.jpg" alt="Maaz Khan avatar" class="avatar" />
+          <span class="status-chip" id="sidebarStatus">Building AI Systems</span>
+        </div>
+
+        <h1 class="profile-name" id="profileName">Maaz Khan (MAK)</h1>
+        <p class="profile-handle" id="profileHandle">@itsmaazdev</p>
+        <p class="profile-bio" id="profileBio">
+          CS undergrad at Polaris School of Technology, Bengaluru. Building AI-native
+          tools, cloud systems, and scalable web apps.
+        </p>
+
+        <div class="stats-row" id="sidebarStats">
+          <span><strong id="statFollowers">4</strong> followers</span>
+          <span>·</span>
+          <span><strong id="statFollowing">17</strong> following</span>
+          <span>·</span>
+          <span><strong id="statRepos">30</strong> repos</span>
+        </div>
+
+        <ul class="meta-list" id="metaList">
+          <li>Polaris School of Technology</li>
+          <li>Bengaluru, Karnataka, India</li>
+          <li>SWE 2030 · Open for 2026 Internships</li>
+        </ul>
+
+        <div class="quick-metrics" id="quickMetrics"></div>
+      </aside>
+
+      <section class="gh-main">
+        <div class="readme-box">
+          <div class="readme-header">
+            <span class="readme-path"><code>itsmaazdev</code> / README.md</span>
+            <span class="readme-meta" id="renderMeta">SVG Preview · Live Animations Active</span>
+          </div>
+
+          <div id="viewProfile" class="readme-canvas">
+            <img
+              id="profileSvgImg"
+              src="../dist/profile-dark.svg"
+              alt="Maaz Khan GitHub Profile SVG"
+              class="svg-stage"
+            />
+
+            <div class="readme-links-panel">
+              <div class="links-heading">Featured Systems</div>
+              <div id="projectsLinksGrid" class="links-grid"></div>
+              <div class="links-heading" style="margin-top: 16px">Connect</div>
+              <div id="socialLinksRow" class="socials-row"></div>
+            </div>
+          </div>
+
+          <div id="viewSnake" class="readme-canvas hidden">
+            <img
+              id="snakeSvgImg"
+              src="../dist/snake-dark.svg"
+              alt="Contribution Snake SVG"
+              class="svg-stage"
+            />
+          </div>
+
+          <div id="viewTelemetry" class="telemetry-pane hidden">
+            <pre id="telemetryJson" class="json-viewer"></pre>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="./profile-data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

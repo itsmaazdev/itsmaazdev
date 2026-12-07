@@ -1,0 +1,22 @@
+{
+  "name": "itsmaazdev-github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Animated terminal-style dark/light GitHub profile generator, HTML/JS preview studio, and GitHub Actions workflow for @itsmaazdev.",
+  "type": "module",
+  "scripts": {
+    "generate": "tsx src/generate.ts",
+    "build": "tsc --noEmit && npm run generate",
+    "typecheck": "tsc --noEmit",
+    "preview": "node preview/serve.js"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.2"
+  }
+}
