@@ -18,17 +18,17 @@ export const profileConfig: ProfileConfig = {
 
   theme: {
     dark: {
-      canvasBg: "#05070b",
-      cardBg: "#0a0f17",
-      panelBg: "#0f1724",
-      border: "#1e293b",
-      textPrimary: "#f1f5f9",
+      canvasBg: "#060606",
+      cardBg: "#060606",
+      panelBg: "#0d1117",
+      border: "#252525",
+      textPrimary: "#e5e5e5",
       textSecondary: "#94a3b8",
       textMuted: "#64748b",
       accentPrimary: "#00d9ff",
       accentSecondary: "#10b981",
-      accentWarm: "#f59e0b",
-      heatLevels: ["#111827", "#0c4a6e", "#0284c7", "#00b4d8", "#22d3ee"],
+      accentWarm: "#ffa657",
+      heatLevels: ["#161b22", "#0c4a6e", "#0284c7", "#00b4d8", "#22d3ee"],
     },
     light: {
       canvasBg: "#f8fafc",

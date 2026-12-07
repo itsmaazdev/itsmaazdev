@@ -2,6 +2,7 @@ import {
   esc,
   renderAsciiBanner,
   renderAsciiPortrait,
+  renderDomainShowcaseCards,
   renderDualShowcaseCards,
   renderHeader,
   renderHeatmapWithSnake,
@@ -14,7 +15,7 @@ import {
 } from "./widgets.js";
 
 export const CANVAS_WIDTH = 800;
-export const CANVAS_HEIGHT = 2084;
+export const CANVAS_HEIGHT = 2204;
 
 export function renderProfileSvg(ctx: RenderContext): string {
   const pal = ctx.config.theme[ctx.theme];
@@ -29,10 +30,11 @@ export function renderProfileSvg(ctx: RenderContext): string {
   const terminalCardSvg = renderTerminalProfileCard(ctx, padX, 1036);
   const scorecardStreakSvg = renderScorecardAndStreak(ctx, padX, 1360);
   const heatmap = renderHeatmapWithSnake(ctx, padX, 1624);
+  const domainShowcaseSvg = renderDomainShowcaseCards(ctx, padX, 1862);
   const marqueeAndTrophiesSvg = renderMarqueeAndTrophies(
     ctx,
-    1862,
-    1930,
+    1982,
+    2050,
     padX
   );
 
@@ -125,6 +127,7 @@ export function renderProfileSvg(ctx: RenderContext): string {
   ${terminalCardSvg}
   ${scorecardStreakSvg}
   ${heatmap.markup}
+  ${domainShowcaseSvg}
   ${marqueeAndTrophiesSvg}
 </svg>
 `;

@@ -1,5 +1,5 @@
 window.__PROFILE_PREVIEW_DATA__ = {
-  "generatedAt": "2026-12-07T20:06:25.409Z",
+  "generatedAt": "2026-12-07T20:14:42.772Z",
   "config": {
     "username": "itsmaazdev",
     "displayName": "MAAZ KHAN (MAK)",
@@ -17,18 +17,18 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "fallbackSnapshotPath": "assets/snapshot-fallback.json",
     "theme": {
       "dark": {
-        "canvasBg": "#05070b",
-        "cardBg": "#0a0f17",
-        "panelBg": "#0f1724",
-        "border": "#1e293b",
-        "textPrimary": "#f1f5f9",
+        "canvasBg": "#060606",
+        "cardBg": "#060606",
+        "panelBg": "#0d1117",
+        "border": "#252525",
+        "textPrimary": "#e5e5e5",
         "textSecondary": "#94a3b8",
         "textMuted": "#64748b",
         "accentPrimary": "#00d9ff",
         "accentSecondary": "#10b981",
-        "accentWarm": "#f59e0b",
+        "accentWarm": "#ffa657",
         "heatLevels": [
-          "#111827",
+          "#161b22",
           "#0c4a6e",
           "#0284c7",
           "#00b4d8",
@@ -222,12 +222,12 @@ window.__PROFILE_PREVIEW_DATA__ = {
     ]
   },
   "snapshot": {
-    "fetchedAt": "2026-12-07T20:06:25.288Z",
+    "fetchedAt": "2026-12-07T20:14:42.642Z",
     "source": "github-graphql",
     "user": {
       "login": "itsmaazdev",
       "name": "Maaz Khan (MAK)",
-      "bio": "CS undergrad at Polaris School of Technology, Bengaluru. Building AI-native tools, cloud systems, and scalable web apps. Passionate about open-source contribute",
+      "bio": "Backend & Distributed Systems Engineer in the making • CS @ Polaris School of Technology • APIs, Cloud & Open Source.",
       "company": "Polaris school of technology",
       "location": "bangalore, karnataka, india.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
@@ -242,7 +242,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "reposCount": 30
   },
   "analytics": {
-    "totalContributions": 352,
+    "totalContributions": 354,
     "currentStreak": 6,
     "currentStreakRange": "Dec 3 - Dec 8",
     "longestStreak": 13,
@@ -250,7 +250,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "bestDayCount": 103,
     "bestDayDate": "Dec 3, 2026",
     "topMonthLabel": "Dec 2026",
-    "topMonthCount": 181,
+    "topMonthCount": 183,
     "topWeekday": "Thursday",
     "activeDaysCount": 42,
     "uptimeLabel": "3m 18d",
@@ -282,7 +282,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
       }
     ],
     "scorecard": {
-      "activity": 71,
+      "activity": 82,
       "velocity": 90,
       "polyglot": 96,
       "consistency": 75,

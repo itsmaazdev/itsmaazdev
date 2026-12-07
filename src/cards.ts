@@ -82,7 +82,7 @@ export function renderProjectCardSvg(
       .sweep { animation: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="8" fill="${pal.cardBg}" stroke="${pal.border}" />
+  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
   <line x1="12" y1="${h - 1}" x2="${w - 12}" y2="${h - 1}" stroke="${pal.accentPrimary}" stroke-width="1.5" stroke-dasharray="60 180" class="sweep" opacity="0.8" />
 
   <rect x="16" y="16" width="${badgeW}" height="18" rx="4" fill="${pal.accentPrimary}" opacity="0.16" />
@@ -146,8 +146,8 @@ export function renderSocialCardSvg(
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img">
   <title>${esc(social.label)} — ${esc(social.handle)}</title>
-  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="7" fill="${pal.cardBg}" stroke="${pal.border}" />
-  <rect x="8" y="8" width="32" height="32" rx="6" fill="${pal.panelBg}" stroke="${pal.border}" />
+  <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
+  <rect x="8" y="8" width="32" height="32" rx="2" fill="${pal.panelBg}" stroke="${pal.border}" />
   <g transform="translate(16, 16)" fill="${iconColor}">
     ${icon.svg}
   </g>

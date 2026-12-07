@@ -1,10 +1,10 @@
 {
-  "fetchedAt": "2026-12-07T20:06:25.288Z",
+  "fetchedAt": "2026-12-07T20:14:42.642Z",
   "source": "github-graphql",
   "user": {
     "login": "itsmaazdev",
     "name": "Maaz Khan (MAK)",
-    "bio": "CS undergrad at Polaris School of Technology, Bengaluru. Building AI-native tools, cloud systems, and scalable web apps. Passionate about open-source contribute",
+    "bio": "Backend & Distributed Systems Engineer in the making • CS @ Polaris School of Technology • APIs, Cloud & Open Source.",
     "company": "Polaris school of technology",
     "location": "bangalore, karnataka, india.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
@@ -299,7 +299,7 @@
     }
   ],
   "contributions": {
-    "total": 352,
+    "total": 354,
     "days": [
       {
         "date": "2025-12-07",
@@ -2133,8 +2133,8 @@
       },
       {
         "date": "2026-12-08",
-        "count": 10,
-        "level": 2
+        "count": 12,
+        "level": 3
       }
     ]
   }

@@ -46,7 +46,7 @@
 @keyframes snk_dark-c36{0%,90%{fill:#22d3ee}91%,98%{fill:#111827}100%{fill:#22d3ee}}.snk_dark-c36{animation:snk_dark-c36 16000ms linear infinite;}
 @keyframes snk_dark-c37{0%,89%{fill:#0c4a6e}90%,98%{fill:#111827}100%{fill:#0c4a6e}}.snk_dark-c37{animation:snk_dark-c37 16000ms linear infinite;}
 @keyframes snk_dark-c38{0%,96%{fill:#0c4a6e}97%,98%{fill:#111827}100%{fill:#0c4a6e}}.snk_dark-c38{animation:snk_dark-c38 16000ms linear infinite;}
-@keyframes snk_dark-c39{0%,96%{fill:#0284c7}97%,98%{fill:#111827}100%{fill:#0284c7}}.snk_dark-c39{animation:snk_dark-c39 16000ms linear infinite;}
+@keyframes snk_dark-c39{0%,96%{fill:#00b4d8}97%,98%{fill:#111827}100%{fill:#00b4d8}}.snk_dark-c39{animation:snk_dark-c39 16000ms linear infinite;}
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <rect x="0.5" y="0.5" width="835" height="165" rx="8" fill="#05070b" stroke="#1e293b"/>
@@ -418,7 +418,7 @@
 <rect class="snk_dark-c37" x="787.0" y="130.0" width="12" height="12" rx="2.5" fill="#0c4a6e" stroke="#0b1120" stroke-width="0.6"/>
 <rect class="snk_dark-c38" x="802.0" y="40.0" width="12" height="12" rx="2.5" fill="#0c4a6e" stroke="#0b1120" stroke-width="0.6"/>
 <rect class="snk_dark-c38" x="802.0" y="55.0" width="12" height="12" rx="2.5" fill="#0c4a6e" stroke="#0b1120" stroke-width="0.6"/>
-<rect class="snk_dark-c39" x="802.0" y="70.0" width="12" height="12" rx="2.5" fill="#0284c7" stroke="#0b1120" stroke-width="0.6"/>
+<rect class="snk_dark-c39" x="802.0" y="70.0" width="12" height="12" rx="2.5" fill="#00b4d8" stroke="#0b1120" stroke-width="0.6"/>
 <rect x="802.0" y="85.0" width="12" height="12" rx="2.5" fill="#111827" stroke="#0b1120" stroke-width="0.6"/>
 <rect x="802.0" y="100.0" width="12" height="12" rx="2.5" fill="#111827" stroke="#0b1120" stroke-width="0.6"/>
 <rect x="802.0" y="115.0" width="12" height="12" rx="2.5" fill="#111827" stroke="#0b1120" stroke-width="0.6"/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="800" height="2084" viewBox="0 0 800 2084" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+<svg width="800" height="2204" viewBox="0 0 800 2204" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
   <title>MAAZ KHAN (MAK) (@itsmaazdev) — GitHub Terminal Profile</title>
   <style>
     * { box-sizing: border-box; }
@@ -109,7 +109,7 @@
 @keyframes hm_light-c36{0%,90%{fill:#0369a1}91%,98%{fill:#e2e8f0}100%{fill:#0369a1}}.hm_light-c36{animation:hm_light-c36 16500ms linear infinite;}
 @keyframes hm_light-c37{0%,89%{fill:#bae6fd}90%,98%{fill:#e2e8f0}100%{fill:#bae6fd}}.hm_light-c37{animation:hm_light-c37 16500ms linear infinite;}
 @keyframes hm_light-c38{0%,96%{fill:#bae6fd}97%,98%{fill:#e2e8f0}100%{fill:#bae6fd}}.hm_light-c38{animation:hm_light-c38 16500ms linear infinite;}
-@keyframes hm_light-c39{0%,96%{fill:#38bdf8}97%,98%{fill:#e2e8f0}100%{fill:#38bdf8}}.hm_light-c39{animation:hm_light-c39 16500ms linear infinite;}
+@keyframes hm_light-c39{0%,96%{fill:#0284c7}97%,98%{fill:#e2e8f0}100%{fill:#0284c7}}.hm_light-c39{animation:hm_light-c39 16500ms linear infinite;}
 
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after {
@@ -120,16 +120,16 @@
     }
   </style>
 
-  <rect width="800" height="2084" fill="#f8fafc" />
+  <rect width="800" height="2204" fill="#f8fafc" />
   
   <g transform="translate(12, 12)" id="widget-header">
-    <rect x="0.5" y="0.5" width="775" height="91" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+    <rect x="0.5" y="0.5" width="775" height="91" rx="0" fill="#ffffff" stroke="#cbd5e1" />
     <line x1="0" y1="91" x2="776" y2="91" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="90 220" class="sweep-line" opacity="0.85" />
     <text x="22" y="39" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="25" font-weight="700" fill="#0f172a" letter-spacing="0.5">MAAZ KHAN (MAK)</text>
     <text x="22" y="65" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="500" fill="#0284c7">@itsmaazdev</text>
     <text x="114" y="65" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#475569">·  Applied AI @ Polaris School of Tech</text>
 
-    <rect x="514" y="18" width="242" height="26" rx="13" fill="#f1f5f9" stroke="#cbd5e1" />
+    <rect x="514" y="18" width="242" height="26" rx="2" fill="#f1f5f9" stroke="#cbd5e1" />
     <circle cx="532" cy="31" r="4" fill="#059669" class="pulse-dot" />
     <text x="544" y="34.5" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.2" font-weight="600" fill="#0f172a" letter-spacing="0.4">BUILDING AI SYSTEMS · BLR</text>
     <text x="756" y="66" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="end" fill="#64748b">[ Class of 2026-2030 · Bengaluru, India ]</text>
@@ -202,11 +202,11 @@
     <text x="18" y="190" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#0284c7">. Pro/Social:</tspan> <tspan fill="#64748b">...</tspan> <tspan fill="#0f172a">in/maaz-khan · X @maazasifkhan5 · IG</tspan></text>
     <text x="18" y="218" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#cbd5e1">─</tspan> <tspan fill="#0284c7" font-weight="700">Live Telemetry</tspan> <tspan fill="#cbd5e1">───────────────────────────────────</tspan></text>
     <text x="18" y="242" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#d97706">. Repos:</tspan> <tspan fill="#64748b">.....</tspan> <tspan fill="#059669" font-weight="700">30</tspan> <tspan fill="#475569">(6 orig)</tspan>  <tspan fill="#cbd5e1">|</tspan>  <tspan fill="#d97706">. Followers:</tspan> <tspan fill="#64748b">...</tspan> <tspan fill="#059669" font-weight="700">4</tspan></text>
-    <text x="18" y="262" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#d97706">. Contribs:</tspan> <tspan fill="#64748b">..</tspan> <tspan fill="#059669" font-weight="700">352</tspan> <tspan fill="#475569">(1y)</tspan>      <tspan fill="#cbd5e1">|</tspan>  <tspan fill="#d97706">. Best Day:</tspan> <tspan fill="#64748b">....</tspan> <tspan fill="#059669" font-weight="700">103</tspan></text>
+    <text x="18" y="262" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#d97706">. Contribs:</tspan> <tspan fill="#64748b">..</tspan> <tspan fill="#059669" font-weight="700">354</tspan> <tspan fill="#475569">(1y)</tspan>      <tspan fill="#cbd5e1">|</tspan>  <tspan fill="#d97706">. Best Day:</tspan> <tspan fill="#64748b">....</tspan> <tspan fill="#059669" font-weight="700">103</tspan></text>
   </g>
   
   <g transform="translate(12, 412)" id="widget-langs-stack">
-    <rect x="0.5" y="0.5" width="455" height="179" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+    <rect x="0.5" y="0.5" width="455" height="179" rx="0" fill="#ffffff" stroke="#cbd5e1" />
     <text x="18" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.6">[ TOP LANGUAGES ]</text>
     
       <circle cx="24" cy="46" r="4" fill="#e34c26" />
@@ -236,7 +236,7 @@
       <text x="438" y="150" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#475569">1%</text>
 
     <g transform="translate(472, 0)">
-      <rect x="0.5" y="0.5" width="303" height="179" rx="6" fill="#ffffff" stroke="#cbd5e1" />
+      <rect x="0.5" y="0.5" width="303" height="179" rx="0" fill="#ffffff" stroke="#cbd5e1" />
       <text x="16" y="25" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.6">[ TECH ARSENAL ]</text>
       
       <g transform="translate(14, 44)">
@@ -353,7 +353,7 @@
     
       <rect x="24" y="194" width="104" height="32" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
       <text x="34" y="208" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">CONTRIBS</text>
-      <text x="34" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0284c7">352</text>
+      <text x="34" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0284c7">354</text>
       <rect x="138" y="194" width="104" height="32" rx="4" fill="#f1f5f9" stroke="#cbd5e1" />
       <text x="148" y="208" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#64748b">BEST DAY</text>
       <text x="148" y="221" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700" fill="#0284c7">103/d</text>
@@ -408,8 +408,8 @@
   </g>
   
   <g transform="translate(12, 1036)" id="widget-terminal-profile">
-    <rect x="0.5" y="0.5" width="775" height="307" rx="8" fill="#ffffff" stroke="#cbd5e1" />
-    <rect x="1" y="1" width="774" height="32" rx="7" fill="#f1f5f9" />
+    <rect x="0.5" y="0.5" width="775" height="307" rx="0" fill="#ffffff" stroke="#cbd5e1" />
+    <rect x="1" y="1" width="774" height="32" rx="0" fill="#f1f5f9" />
     <line x1="0" y1="33" x2="776" y2="33" stroke="#cbd5e1" />
 
     <circle cx="22" cy="17" r="5" fill="#ff5f56" />
@@ -441,7 +441,7 @@
 
     <rect x="438" y="72" width="154" height="50" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
     <text x="450" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">TOTAL CONTRIBS</text>
-    <text x="450" y="111" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#0284c7">352</text>
+    <text x="450" y="111" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#0284c7">354</text>
 
     <rect x="602" y="72" width="150" height="50" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
     <text x="614" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">REPOSITORIES</text>
@@ -469,8 +469,8 @@
     
       <text x="20" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a">Activity</text>
       <rect x="122" y="46" width="170" height="9" rx="4.5" fill="#f1f5f9" />
-      <rect x="122" y="46" width="121" height="9" rx="4.5" fill="#0284c7" class="bar-grow" style="animation-delay:0ms" />
-      <text x="360" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#475569">71/100</text>
+      <rect x="122" y="46" width="139" height="9" rx="4.5" fill="#0284c7" class="bar-grow" style="animation-delay:0ms" />
+      <text x="360" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end" fill="#475569">82/100</text>
       <text x="20" y="83" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" fill="#0f172a">Velocity</text>
       <rect x="122" y="73" width="170" height="9" rx="4.5" fill="#f1f5f9" />
       <rect x="122" y="73" width="153" height="9" rx="4.5" fill="#059669" class="bar-grow" style="animation-delay:100ms" />
@@ -499,7 +499,7 @@
 
       <!-- 3 Streak Columns -->
       <rect x="18" y="42" width="108" height="72" rx="5" fill="#f1f5f9" stroke="#cbd5e1" />
-      <text x="72" y="72" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800" text-anchor="middle" fill="#0f172a">352</text>
+      <text x="72" y="72" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="22" font-weight="800" text-anchor="middle" fill="#0f172a">354</text>
       <text x="72" y="90" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" text-anchor="middle" fill="#475569">TOTAL CONTRIBS</text>
       <text x="72" y="104" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8" text-anchor="middle" fill="#64748b">Last 12 Months</text>
 
@@ -515,7 +515,7 @@
 
       <!-- Insights Lines -->
       <text x="20" y="140" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#0284c7">▸ </tspan><tspan fill="#475569">Peak Sprint:</tspan> <tspan fill="#0f172a" font-weight="600">103 contribs</tspan> <tspan fill="#64748b">(Dec 3, 2026)</tspan></text>
-      <text x="20" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#059669">▸ </tspan><tspan fill="#475569">Top Month:</tspan> <tspan fill="#0f172a" font-weight="600">Dec 2026</tspan> <tspan fill="#64748b">(181 commits)</tspan></text>
+      <text x="20" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#059669">▸ </tspan><tspan fill="#475569">Top Month:</tspan> <tspan fill="#0f172a" font-weight="600">Dec 2026</tspan> <tspan fill="#64748b">(183 commits)</tspan></text>
       <text x="20" y="188" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#d97706">▸ </tspan><tspan fill="#475569">Peak Weekday:</tspan> <tspan fill="#0f172a" font-weight="600">Thursday</tspan></text>
       <text x="20" y="212" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#0284c7">▸ </tspan><tspan fill="#475569">Active Coding Days:</tspan> <tspan fill="#0f172a" font-weight="600">42 days</tspan></text>
       <text x="20" y="232" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Updated: 2026-12-07 · Source: github-graphql</text>
@@ -525,7 +525,7 @@
   <g transform="translate(12, 1624)" id="widget-heatmap-snake">
     <rect x="0.5" y="0.5" width="775" height="221" rx="6" fill="#ffffff" stroke="#cbd5e1" />
     <text x="20" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" fill="#0284c7">itsmaazdev@github: ~/contributions --snake</text>
-    <text x="756" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" text-anchor="end" fill="#475569">352 contributions in the last year</text>
+    <text x="756" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" text-anchor="end" fill="#475569">354 contributions in the last year</text>
 
     <text x="44.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Dec</text>
     <text x="98.0" y="56" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Jan</text>
@@ -910,7 +910,7 @@
 <rect class="hm_light-c37" x="732.5" y="147.0" width="11" height="11" rx="2.5" fill="#bae6fd" stroke="#ffffff" stroke-width="0.6"/>
 <rect class="hm_light-c38" x="746.0" y="66.0" width="11" height="11" rx="2.5" fill="#bae6fd" stroke="#ffffff" stroke-width="0.6"/>
 <rect class="hm_light-c38" x="746.0" y="79.5" width="11" height="11" rx="2.5" fill="#bae6fd" stroke="#ffffff" stroke-width="0.6"/>
-<rect class="hm_light-c39" x="746.0" y="93.0" width="11" height="11" rx="2.5" fill="#38bdf8" stroke="#ffffff" stroke-width="0.6"/>
+<rect class="hm_light-c39" x="746.0" y="93.0" width="11" height="11" rx="2.5" fill="#0284c7" stroke="#ffffff" stroke-width="0.6"/>
 <rect x="746.0" y="106.5" width="11" height="11" rx="2.5" fill="#e2e8f0" stroke="#ffffff" stroke-width="0.6"/>
 <rect x="746.0" y="120.0" width="11" height="11" rx="2.5" fill="#e2e8f0" stroke="#ffffff" stroke-width="0.6"/>
 <rect x="746.0" y="133.5" width="11" height="11" rx="2.5" fill="#e2e8f0" stroke="#ffffff" stroke-width="0.6"/>
@@ -926,7 +926,23 @@
     <text x="756" y="191" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="end" fill="#64748b">More</text>
   </g>
   
-  <g transform="translate(12, 1862)" id="widget-marquee">
+  <g transform="translate(12, 1862)" id="widget-domain-showcase">
+    <rect x="0.5" y="0.5" width="379" height="103" rx="0" fill="#ffffff" stroke="#cbd5e1" />
+    <rect x="1" y="1" width="3" height="102" fill="#0284c7" />
+    <text x="20" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="1.5">[ PORTFOLIO // LIVE ]</text>
+    <text x="20" y="58" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" fill="#0f172a">maazkhan.pp.ua</text>
+    <text x="20" y="82" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#0284c7">Next.js 16 · Applied AI · Interactive Bento ↗</text>
+
+    <g transform="translate(396, 0)">
+      <rect x="0.5" y="0.5" width="379" height="103" rx="0" fill="#ffffff" stroke="#cbd5e1" />
+      <rect x="1" y="1" width="3" height="102" fill="#059669" />
+      <text x="20" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" fill="#64748b" letter-spacing="1.5">[ DSA ENGINE // LIVE ]</text>
+      <text x="20" y="58" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="700" fill="#0f172a">tabtrail.maazkhan.pp.ua</text>
+      <text x="20" y="82" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#059669">Browser History &amp; Tab Branching Engine ↗</text>
+    </g>
+  </g>
+  
+  <g transform="translate(12, 1982)" id="widget-marquee">
     <defs>
       <clipPath id="marquee-clip-light">
         <rect x="10" y="2" width="756" height="46" rx="4" />
@@ -972,7 +988,7 @@
     </style>
   </g>
 
-  <g transform="translate(12, 1930)" id="widget-trophies">
+  <g transform="translate(12, 2050)" id="widget-trophies">
     <rect x="0.5" y="0.5" width="775" height="140" rx="6" fill="#ffffff" stroke="#cbd5e1" />
     <text x="20" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.5">[ ACHIEVEMENTS &amp; MILESTONES ]</text>
     <text x="756" y="27" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" text-anchor="end" fill="#0284c7">@itsmaazdev</text>

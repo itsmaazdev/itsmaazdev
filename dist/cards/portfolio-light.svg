@@ -13,7 +13,7 @@
       .sweep { animation: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="391" height="131" rx="8" fill="#ffffff" stroke="#cbd5e1" />
+  <rect x="0.5" y="0.5" width="391" height="131" rx="0" fill="#ffffff" stroke="#cbd5e1" />
   <line x1="12" y1="131" x2="380" y2="131" stroke="#0284c7" stroke-width="1.5" stroke-dasharray="60 180" class="sweep" opacity="0.8" />
 
   <rect x="16" y="16" width="81" height="18" rx="4" fill="#0284c7" opacity="0.16" />

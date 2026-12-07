@@ -56,13 +56,13 @@ export function renderHeader(ctx: RenderContext, x: number, y: number): string {
 
   return `
   <g transform="translate(${x}, ${y})" id="widget-header">
-    <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="6" fill="${pal.cardBg}" stroke="${pal.border}" />
+    <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
     <line x1="0" y1="${h - 1}" x2="${w}" y2="${h - 1}" stroke="${pal.accentPrimary}" stroke-width="1.5" stroke-dasharray="90 220" class="sweep-line" opacity="0.85" />
     <text x="22" y="39" font-family="${MONO}" font-size="25" font-weight="700" fill="${pal.textPrimary}" letter-spacing="0.5">${esc(ctx.config.displayName)}</text>
     <text x="22" y="65" font-family="${MONO}" font-size="12.5" font-weight="500" fill="${pal.accentPrimary}">@${esc(ctx.config.username)}</text>
     <text x="114" y="65" font-family="${MONO}" font-size="12" fill="${pal.textSecondary}">·  Applied AI @ Polaris School of Tech</text>
 
-    <rect x="${w - 262}" y="18" width="242" height="26" rx="13" fill="${pal.panelBg}" stroke="${pal.border}" />
+    <rect x="${w - 262}" y="18" width="242" height="26" rx="2" fill="${pal.panelBg}" stroke="${pal.border}" />
     <circle cx="${w - 244}" cy="31" r="4" fill="${pal.accentSecondary}" class="pulse-dot" />
     <text x="${w - 232}" y="34.5" font-family="${MONO}" font-size="10.2" font-weight="600" fill="${pal.textPrimary}" letter-spacing="0.4">${esc(ctx.config.statusPill)}</text>
     <text x="${w - 20}" y="66" font-family="${MONO}" font-size="11" text-anchor="end" fill="${pal.textMuted}">[ ${esc(ctx.config.batch)} · ${esc(ctx.config.location)} ]</text>
@@ -274,12 +274,12 @@ export function renderLanguagesAndStack(
 
   return `
   <g transform="translate(${x}, ${y})" id="widget-langs-stack">
-    <rect x="0.5" y="0.5" width="${leftW - 1}" height="${h - 1}" rx="6" fill="${pal.cardBg}" stroke="${pal.border}" />
+    <rect x="0.5" y="0.5" width="${leftW - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
     <text x="18" y="25" font-family="${MONO}" font-size="10.5" font-weight="600" fill="${pal.textMuted}" letter-spacing="1.6">[ TOP LANGUAGES ]</text>
     ${langBars}
 
     <g transform="translate(${rightX}, 0)">
-      <rect x="0.5" y="0.5" width="${rightW - 1}" height="${h - 1}" rx="6" fill="${pal.cardBg}" stroke="${pal.border}" />
+      <rect x="0.5" y="0.5" width="${rightW - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
       <text x="16" y="25" font-family="${MONO}" font-size="10.5" font-weight="600" fill="${pal.textMuted}" letter-spacing="1.6">[ TECH ARSENAL ]</text>
       ${stackTiles}
     </g>
@@ -428,8 +428,8 @@ export function renderTerminalProfileCard(
 
   return `
   <g transform="translate(${x}, ${y})" id="widget-terminal-profile">
-    <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="8" fill="${pal.cardBg}" stroke="${pal.border}" />
-    <rect x="1" y="1" width="${w - 2}" height="32" rx="7" fill="${pal.panelBg}" />
+    <rect x="0.5" y="0.5" width="${w - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
+    <rect x="1" y="1" width="${w - 2}" height="32" rx="0" fill="${pal.panelBg}" />
     <line x1="0" y1="33" x2="${w}" y2="33" stroke="${pal.border}" />
 
     <circle cx="22" cy="17" r="5" fill="#ff5f56" />
@@ -653,6 +653,34 @@ export function renderHeatmapWithSnake(
   </g>`;
 
   return { style, markup: fullMarkup };
+}
+
+export function renderDomainShowcaseCards(
+  ctx: RenderContext,
+  x: number,
+  y: number
+): string {
+  const pal = ctx.config.theme[ctx.theme];
+  const w = 776;
+  const h = 104;
+  const cardW = 380;
+
+  return `
+  <g transform="translate(${x}, ${y})" id="widget-domain-showcase">
+    <rect x="0.5" y="0.5" width="${cardW - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
+    <rect x="1" y="1" width="3" height="${h - 2}" fill="${pal.accentPrimary}" />
+    <text x="20" y="28" font-family="${MONO}" font-size="9.5" font-weight="600" fill="${pal.textMuted}" letter-spacing="1.5">[ PORTFOLIO // LIVE ]</text>
+    <text x="20" y="58" font-family="${MONO}" font-size="21" font-weight="700" fill="${pal.textPrimary}">maazkhan.pp.ua</text>
+    <text x="20" y="82" font-family="${MONO}" font-size="10.5" fill="${pal.accentPrimary}">Next.js 16 · Applied AI · Interactive Bento ↗</text>
+
+    <g transform="translate(${w - cardW}, 0)">
+      <rect x="0.5" y="0.5" width="${cardW - 1}" height="${h - 1}" rx="0" fill="${pal.cardBg}" stroke="${pal.border}" />
+      <rect x="1" y="1" width="3" height="${h - 2}" fill="${pal.accentSecondary}" />
+      <text x="20" y="28" font-family="${MONO}" font-size="9.5" font-weight="600" fill="${pal.textMuted}" letter-spacing="1.5">[ DSA ENGINE // LIVE ]</text>
+      <text x="20" y="58" font-family="${MONO}" font-size="21" font-weight="700" fill="${pal.textPrimary}">tabtrail.maazkhan.pp.ua</text>
+      <text x="20" y="82" font-family="${MONO}" font-size="10.5" fill="${pal.accentSecondary}">Browser History &amp; Tab Branching Engine ↗</text>
+    </g>
+  </g>`;
 }
 
 export function renderMarqueeAndTrophies(
