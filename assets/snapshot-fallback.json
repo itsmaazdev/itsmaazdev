@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T19:42:06.013Z",
+  "fetchedAt": "2026-12-07T19:43:48.912Z",
   "source": "github-graphql",
   "user": {
     "login": "itsmaazdev",
@@ -17,10 +17,10 @@
     "createdAt": "2026-08-21T12:58:57Z"
   },
   "languages": {
-    "HTML": 796472,
-    "TypeScript": 848489,
-    "CSS": 72483,
-    "JavaScript": 74623,
+    "TypeScript": 933895,
+    "JavaScript": 89080,
+    "CSS": 79496,
+    "HTML": 800636,
     "Python": 204335,
     "Shell": 4358,
     "Dockerfile": 1866,
@@ -30,7 +30,7 @@
     {
       "name": "itsmaazdev",
       "description": "Animated terminal-style dark/light GitHub profile for @itsmaazdev",
-      "language": null,
+      "language": "TypeScript",
       "stars": 0,
       "forks": 0,
       "isFork": false,
@@ -308,7 +308,7 @@
     }
   ],
   "contributions": {
-    "total": 364,
+    "total": 293,
     "days": [
       {
         "date": "2025-12-07",
@@ -1732,13 +1732,13 @@
       },
       {
         "date": "2026-09-17",
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
       },
       {
         "date": "2026-09-18",
-        "count": 1,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-09-19",
@@ -1817,8 +1817,8 @@
       },
       {
         "date": "2026-10-04",
-        "count": 5,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-05",
@@ -1832,8 +1832,8 @@
       },
       {
         "date": "2026-10-07",
-        "count": 6,
-        "level": 2
+        "count": 3,
+        "level": 1
       },
       {
         "date": "2026-10-08",
@@ -1877,8 +1877,8 @@
       },
       {
         "date": "2026-10-16",
-        "count": 3,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-17",
@@ -1907,12 +1907,12 @@
       },
       {
         "date": "2026-10-22",
-        "count": 0,
-        "level": 0
+        "count": 2,
+        "level": 1
       },
       {
         "date": "2026-10-23",
-        "count": 3,
+        "count": 1,
         "level": 1
       },
       {
@@ -1932,18 +1932,18 @@
       },
       {
         "date": "2026-10-27",
-        "count": 18,
-        "level": 4
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-28",
-        "count": 17,
-        "level": 4
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-29",
-        "count": 1,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-10-30",
@@ -1987,8 +1987,8 @@
       },
       {
         "date": "2026-11-07",
-        "count": 12,
-        "level": 3
+        "count": 6,
+        "level": 2
       },
       {
         "date": "2026-11-08",
@@ -1997,18 +1997,18 @@
       },
       {
         "date": "2026-11-09",
-        "count": 1,
-        "level": 1
-      },
-      {
-        "date": "2026-11-10",
-        "count": 11,
+        "count": 12,
         "level": 3
       },
       {
+        "date": "2026-11-10",
+        "count": 0,
+        "level": 0
+      },
+      {
         "date": "2026-11-11",
-        "count": 2,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-11-12",
@@ -2067,13 +2067,13 @@
       },
       {
         "date": "2026-11-23",
-        "count": 5,
+        "count": 2,
         "level": 1
       },
       {
         "date": "2026-11-24",
-        "count": 9,
-        "level": 2
+        "count": 4,
+        "level": 1
       },
       {
         "date": "2026-11-25",
@@ -2107,8 +2107,8 @@
       },
       {
         "date": "2026-12-01",
-        "count": 2,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-12-02",
@@ -2127,22 +2127,17 @@
       },
       {
         "date": "2026-12-05",
-        "count": 4,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-12-06",
-        "count": 2,
-        "level": 1
+        "count": 0,
+        "level": 0
       },
       {
         "date": "2026-12-07",
-        "count": 2,
-        "level": 1
-      },
-      {
-        "date": "2026-12-08",
-        "count": 1,
+        "count": 3,
         "level": 1
       }
     ]

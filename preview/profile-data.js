@@ -1,5 +1,5 @@
 window.__PROFILE_PREVIEW_DATA__ = {
-  "generatedAt": "2026-12-07T19:42:06.136Z",
+  "generatedAt": "2026-12-07T19:43:49.218Z",
   "config": {
     "username": "itsmaazdev",
     "displayName": "MAAZ KHAN (MAK)",
@@ -209,7 +209,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     ]
   },
   "snapshot": {
-    "fetchedAt": "2026-12-07T19:42:06.013Z",
+    "fetchedAt": "2026-12-07T19:43:48.912Z",
     "source": "github-graphql",
     "user": {
       "login": "itsmaazdev",
@@ -229,27 +229,27 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "reposCount": 31
   },
   "analytics": {
-    "totalContributions": 364,
-    "currentStreak": 6,
-    "currentStreakRange": "Dec 3 - Dec 8",
-    "longestStreak": 16,
-    "longestStreakRange": "Nov 6 - Nov 21",
+    "totalContributions": 293,
+    "currentStreak": 1,
+    "currentStreakRange": "Dec 7, 2026",
+    "longestStreak": 10,
+    "longestStreakRange": "Nov 12 - Nov 21",
     "bestDayCount": 103,
     "bestDayDate": "Dec 3, 2026",
     "topMonthLabel": "Dec 2026",
-    "topMonthCount": 172,
+    "topMonthCount": 164,
     "topWeekday": "Thursday",
-    "activeDaysCount": 44,
+    "activeDaysCount": 34,
     "uptimeLabel": "3m 18d",
     "languageBreakdown": [
       {
         "name": "TypeScript",
-        "percent": 43,
+        "percent": 44,
         "color": "#3178c6"
       },
       {
         "name": "HTML",
-        "percent": 40,
+        "percent": 38,
         "color": "#e34c26"
       },
       {
@@ -264,19 +264,19 @@ window.__PROFILE_PREVIEW_DATA__ = {
       },
       {
         "name": "CSS",
-        "percent": 3,
+        "percent": 4,
         "color": "#563d7c"
       }
     ],
     "scorecard": {
-      "activity": 84,
+      "activity": 74,
       "velocity": 90,
       "polyglot": 96,
-      "consistency": 81,
+      "consistency": 67,
       "shipping": 97,
-      "total": 90,
-      "rank": "S"
+      "total": 85,
+      "rank": "A+"
     },
-    "ovrRating": 96
+    "ovrRating": 93
   }
 };
