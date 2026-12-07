@@ -23,3 +23,7 @@
   <a href="https://discord.com/users/maazkhan-26796"><img src="https://img.shields.io/badge/Discord-maazkhan--26796-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="mailto:maazkhan96271@gmail.com"><img src="https://img.shields.io/badge/Email-maazkhan96271%40gmail.com-10b981?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
+
+<br>
+Co-authored-by: Maaz Khan 
+<itsmaazdev@users.noreply.github.com>
