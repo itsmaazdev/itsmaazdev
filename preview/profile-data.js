@@ -252,7 +252,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "topMonthLabel": "Dec 2026",
     "topMonthCount": 179,
     "topWeekday": "Thursday",
-    "activeDaysCount": 42,
+    "activeDaysCount": 30,
     "uptimeLabel": "3m 18d",
     "languageBreakdown": [
       {
@@ -285,11 +285,11 @@ window.__PROFILE_PREVIEW_DATA__ = {
       "activity": 82,
       "velocity": 90,
       "polyglot": 96,
-      "consistency": 75,
+      "consistency": 66,
       "shipping": 97,
-      "total": 88,
+      "total": 84,
       "rank": "A+"
     },
-    "ovrRating": 96
+    "ovrRating": 92
   }
 };
