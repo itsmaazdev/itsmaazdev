@@ -84,18 +84,60 @@
     <th align="center">Social &amp; Community</th>
   </tr>
   <tr>
-    <td align="center">
-      <a href="https://github.com/itsmaazdev"><img src="https://img.shields.io/badge/GitHub-@itsmaazdev-0a0f17?style=for-the-badge&logo=github&logoColor=00d9ff" alt="GitHub @itsmaazdev" /></a><br />
-      <a href="https://www.maazkhan.pp.ua/"><img src="https://img.shields.io/badge/Portfolio-maazkhan.pp.ua-00d9ff?style=for-the-badge&labelColor=0a0f17" alt="Maaz Khan Portfolio" /></a>
+    <td valign="top">
+      <a href="https://github.com/itsmaazdev">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./dist/socials/github-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./dist/socials/github-light.svg" />
+          <img width="220" alt="GitHub @itsmaazdev" src="./dist/socials/github-dark.svg" />
+        </picture>
+      </a><br />
+      <a href="https://www.maazkhan.pp.ua/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./dist/socials/portfolio-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./dist/socials/portfolio-light.svg" />
+          <img width="220" alt="Portfolio maazkhan.pp.ua" src="./dist/socials/portfolio-dark.svg" />
+        </picture>
+      </a>
     </td>
-    <td align="center">
-      <a href="https://www.linkedin.com/in/maaz-khan-9124232bb/"><img src="https://img.shields.io/badge/LinkedIn-maaz--khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a><br />
-      <a href="mailto:maazkhan96271@gmail.com"><img src="https://img.shields.io/badge/Email-maazkhan96271-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+    <td valign="top">
+      <a href="https://www.linkedin.com/in/maaz-khan-9124232bb/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./dist/socials/linkedin-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./dist/socials/linkedin-light.svg" />
+          <img width="220" alt="LinkedIn maaz-khan-9124232bb" src="./dist/socials/linkedin-dark.svg" />
+        </picture>
+      </a><br />
+      <a href="mailto:maazkhan96271@gmail.com">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./dist/socials/email-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./dist/socials/email-light.svg" />
+          <img width="220" alt="Email maazkhan96271@gmail.com" src="./dist/socials/email-dark.svg" />
+        </picture>
+      </a>
     </td>
-    <td align="center">
-      <a href="https://x.com/maazasifkhan5"><img src="https://img.shields.io/badge/X-@maazasifkhan5-000000?style=for-the-badge&logo=x&logoColor=white" alt="X @maazasifkhan5" /></a><br />
-      <a href="https://www.instagram.com/khan.maazasif5/"><img src="https://img.shields.io/badge/Instagram-@khan.maazasif5-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @khan.maazasif5" /></a><br />
-      <a href="https://discord.com/users/maazkhan-26796"><img src="https://img.shields.io/badge/Discord-maazkhan--26796-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord maazkhan-26796" /></a>
+    <td valign="top">
+      <a href="https://x.com/maazasifkhan5">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./dist/socials/x-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./dist/socials/x-light.svg" />
+          <img width="220" alt="X @maazasifkhan5" src="./dist/socials/x-dark.svg" />
+        </picture>
+      </a><br />
+      <a href="https://www.instagram.com/khan.maazasif5/">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./dist/socials/instagram-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./dist/socials/instagram-light.svg" />
+          <img width="220" alt="Instagram @khan.maazasif5" src="./dist/socials/instagram-dark.svg" />
+        </picture>
+      </a><br />
+      <a href="https://discord.com/users/maazkhan-26796">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./dist/socials/discord-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="./dist/socials/discord-light.svg" />
+          <img width="220" alt="Discord maazkhan-26796" src="./dist/socials/discord-dark.svg" />
+        </picture>
+      </a>
     </td>
   </tr>
 </table>

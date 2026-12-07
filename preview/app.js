@@ -48,6 +48,34 @@
       .join("");
   }
 
+  function renderSocialCards(theme) {
+    const socialsRow = document.getElementById("socialLinksRow");
+    const cfg = window.__PROFILE_PREVIEW_DATA__?.config;
+    if (!socialsRow || !cfg || !Array.isArray(cfg.socials)) return;
+    const groups = new Map();
+    for (const s of cfg.socials) {
+      const g = s.group || "Other";
+      if (!groups.has(g)) groups.set(g, []);
+      groups.get(g).push(s);
+    }
+    socialsRow.innerHTML = Array.from(groups.entries())
+      .map(
+        ([groupName, items]) => `
+        <div class="social-group">
+          <div class="social-group-title">${groupName}</div>
+          <div class="social-group-items">
+            ${items
+              .map(
+                (s) =>
+                  `<a class="social-svg-link" href="${s.url}" target="_blank" rel="noreferrer"><img src="../dist/socials/${s.id}-${theme}.svg" alt="${s.label} — ${s.handle}" /></a>`
+              )
+              .join("")}
+          </div>
+        </div>`
+      )
+      .join("");
+  }
+
   function applyTheme(nextTheme) {
     activeTheme = nextTheme;
     htmlEl.setAttribute("data-theme", nextTheme);
@@ -61,6 +89,7 @@
       snakeImg.src = `../dist/snake-${nextTheme}.svg?t=${Date.now()}`;
     }
     renderProjectCards(nextTheme);
+    renderSocialCards(nextTheme);
   }
 
   function switchView(target) {
@@ -143,32 +172,7 @@
     }
 
     renderProjectCards(activeTheme);
-
-    const socialsRow = document.getElementById("socialLinksRow");
-    if (socialsRow && Array.isArray(config.socials)) {
-      const groups = new Map();
-      for (const s of config.socials) {
-        const g = s.group || "Other";
-        if (!groups.has(g)) groups.set(g, []);
-        groups.get(g).push(s);
-      }
-      socialsRow.innerHTML = Array.from(groups.entries())
-        .map(
-          ([groupName, items]) => `
-          <div class="social-group">
-            <div class="social-group-title">${groupName}</div>
-            <div class="social-group-items">
-              ${items
-                .map(
-                  (s) =>
-                    `<a class="social-chip" href="${s.url}" target="_blank" rel="noreferrer">${s.label} · ${s.handle}</a>`
-                )
-                .join("")}
-            </div>
-          </div>`
-        )
-        .join("");
-    }
+    renderSocialCards(activeTheme);
 
     const telemetryJson = document.getElementById("telemetryJson");
     if (telemetryJson) {

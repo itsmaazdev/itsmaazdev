@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="236" height="48" viewBox="0 0 236 48" role="img">
+  <title>Discord — maazkhan-26796</title>
+  <rect x="0.5" y="0.5" width="235" height="47" rx="7" fill="#ffffff" stroke="#cbd5e1" />
+  <rect x="8" y="8" width="32" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1" />
+  <g transform="translate(16, 16)" fill="#5865f2">
+    <path d="M13.55 3.34A13.1 13.1 0 0010.28 2.3a.05.05 0 00-.05.02c-.14.25-.3.58-.41.84a12.1 12.1 0 00-3.64 0 8.6 8.6 0 00-.42-.84.05.05 0 00-.05-.02 13.1 13.1 0 00-3.27 1.04.04.04 0 00-.02.02C.33 6.53-.24 9.62.04 12.67c0 .01.01.03.02.04a13.2 13.2 0 004 2.02.05.05 0 00.06-.02c.31-.42.58-.86.82-1.33a.05.05 0 00-.03-.07 8.7 8.7 0 01-1.24-.59.05.05 0 010-.08c.08-.06.17-.13.25-.19a.05.05 0 01.05-.01c2.6 1.19 5.42 1.19 7.99 0a.05.05 0 01.05.01c.08.06.17.13.25.19a.05.05 0 010 .08c-.4.23-.81.43-1.24.59a.05.05 0 00-.03.07c.24.47.51.91.82 1.33a.05.05 0 00.06.02 13.2 13.2 0 004-2.02.05.05 0 00.02-.04c.34-3.52-.57-6.58-2.4-9.31a.04.04 0 00-.02-.02zM5.34 10.81c-.79 0-1.44-.73-1.44-1.62 0-.89.64-1.62 1.44-1.62.81 0 1.45.73 1.44 1.62 0 .89-.64 1.62-1.44 1.62zm5.32 0c-.79 0-1.44-.73-1.44-1.62 0-.89.64-1.62 1.44-1.62.81 0 1.45.73 1.44 1.62 0 .89-.63 1.62-1.44 1.62z"/>
+  </g>
+  <text x="50" y="21" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a">Discord</text>
+  <text x="50" y="36" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="9.5" fill="#475569">maazkhan-26796</text>
+  <text x="224" y="28" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" font-weight="700" text-anchor="end" fill="#0284c7">↗</text>
+</svg>

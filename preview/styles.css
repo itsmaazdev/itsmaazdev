@@ -351,8 +351,26 @@ body {
 
 .social-group-items {
   display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.social-svg-link {
+  display: block;
+  border-radius: 7px;
+  overflow: hidden;
+  transition: transform 0.15s ease;
+}
+
+.social-svg-link:hover {
+  transform: translateY(-1px);
+}
+
+.social-svg-link img {
+  width: 100%;
+  max-width: 236px;
+  height: auto;
+  display: block;
 }
 
 .project-pill {

@@ -6,7 +6,7 @@ import { computeAnalytics } from "./analytics.js";
 import { generateAsciiPortrait } from "./ascii.js";
 import { loadGitHubSnapshot } from "./github.js";
 import { renderProfileSvg } from "./renderer.js";
-import { renderProjectCardSvg } from "./cards.js";
+import { renderProjectCardSvg, renderSocialCardSvg } from "./cards.js";
 import { renderStandaloneSnakeSvg } from "./snake.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -15,9 +15,11 @@ const rootDir = path.resolve(__dirname, "..");
 async function main(): Promise<void> {
   const distDir = path.join(rootDir, "dist");
   const cardsDir = path.join(distDir, "cards");
+  const socialsDir = path.join(distDir, "socials");
   const previewDir = path.join(rootDir, "preview");
   fs.mkdirSync(distDir, { recursive: true });
   fs.mkdirSync(cardsDir, { recursive: true });
+  fs.mkdirSync(socialsDir, { recursive: true });
   fs.mkdirSync(previewDir, { recursive: true });
 
   console.log(`[generate] Building profile assets for @${profileConfig.username}...`);
@@ -89,6 +91,19 @@ async function main(): Promise<void> {
     fs.writeFileSync(
       path.join(cardsDir, `${meta.slug}-light.svg`),
       renderProjectCardSvg(project, profileConfig, "light", meta.hero),
+      "utf8"
+    );
+  }
+
+  for (const social of profileConfig.socials) {
+    fs.writeFileSync(
+      path.join(socialsDir, `${social.id}-dark.svg`),
+      renderSocialCardSvg(social, profileConfig, "dark"),
+      "utf8"
+    );
+    fs.writeFileSync(
+      path.join(socialsDir, `${social.id}-light.svg`),
+      renderSocialCardSvg(social, profileConfig, "light"),
       "utf8"
     );
   }
