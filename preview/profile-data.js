@@ -282,7 +282,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
       }
     ],
     "scorecard": {
-      "activity": 82,
+      "activity": 71,
       "velocity": 90,
       "polyglot": 96,
       "consistency": 75,
