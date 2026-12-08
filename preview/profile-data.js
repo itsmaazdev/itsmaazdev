@@ -1,5 +1,5 @@
 window.__PROFILE_PREVIEW_DATA__ = {
-  "generatedAt": "2026-12-07T20:15:24.895Z",
+  "generatedAt": "2026-12-08T10:56:11.265Z",
   "config": {
     "username": "itsmaazdev",
     "displayName": "MAAZ KHAN (MAK)",
@@ -222,7 +222,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     ]
   },
   "snapshot": {
-    "fetchedAt": "2026-12-07T20:15:24.587Z",
+    "fetchedAt": "2026-12-08T10:56:10.991Z",
     "source": "github-graphql",
     "user": {
       "login": "itsmaazdev",
@@ -233,8 +233,8 @@ window.__PROFILE_PREVIEW_DATA__ = {
       "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
       "publicRepos": 30,
       "originalRepos": 6,
-      "followers": 4,
-      "following": 12,
+      "followers": 5,
+      "following": 15,
       "totalStars": 1,
       "totalForks": 0,
       "createdAt": "2026-08-21T12:58:57Z"
@@ -242,22 +242,22 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "reposCount": 30
   },
   "analytics": {
-    "totalContributions": 272,
-    "currentStreak": 1,
-    "currentStreakRange": "Dec 7, 2026",
+    "totalContributions": 293,
+    "currentStreak": 2,
+    "currentStreakRange": "Dec 7 - Dec 8",
     "longestStreak": 10,
     "longestStreakRange": "Nov 12 - Nov 21",
     "bestDayCount": 103,
     "bestDayDate": "Dec 3, 2026",
     "topMonthLabel": "Dec 2026",
-    "topMonthCount": 164,
+    "topMonthCount": 185,
     "topWeekday": "Thursday",
-    "activeDaysCount": 30,
-    "uptimeLabel": "3m 18d",
+    "activeDaysCount": 31,
+    "uptimeLabel": "3m 19d",
     "languageBreakdown": [
       {
         "name": "HTML",
-        "percent": 45,
+        "percent": 44,
         "color": "#e34c26"
       },
       {
@@ -267,7 +267,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
       },
       {
         "name": "Python",
-        "percent": 12,
+        "percent": 11,
         "color": "#3776ab"
       },
       {
@@ -277,19 +277,19 @@ window.__PROFILE_PREVIEW_DATA__ = {
       },
       {
         "name": "CSS",
-        "percent": 1,
+        "percent": 3,
         "color": "#563d7c"
       }
     ],
     "scorecard": {
-      "activity": 71,
+      "activity": 74,
       "velocity": 90,
       "polyglot": 96,
       "consistency": 66,
       "shipping": 97,
-      "total": 84,
+      "total": 85,
       "rank": "A+"
     },
-    "ovrRating": 92
+    "ovrRating": 93
   }
 };
