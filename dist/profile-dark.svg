@@ -192,7 +192,7 @@
     <text x="18" y="170" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#00d9ff">. Work:</tspan> <tspan fill="#64748b">......</tspan> <tspan fill="#e5e5e5">GitHub @itsmaazdev · Portfolio (IamMak)</tspan></text>
     <text x="18" y="190" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#00d9ff">. Pro/Social:</tspan> <tspan fill="#64748b">...</tspan> <tspan fill="#e5e5e5">in/maaz-khan · X @maazasifkhan5 · IG</tspan></text>
     <text x="18" y="218" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#252525">─</tspan> <tspan fill="#00d9ff" font-weight="700">Live Telemetry</tspan> <tspan fill="#252525">───────────────────────────────────</tspan></text>
-    <text x="18" y="242" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#ffa657">. Repos:</tspan> <tspan fill="#64748b">.....</tspan> <tspan fill="#10b981" font-weight="700">30</tspan> <tspan fill="#94a3b8">(6 orig)</tspan>  <tspan fill="#252525">|</tspan>  <tspan fill="#ffa657">. Followers:</tspan> <tspan fill="#64748b">...</tspan> <tspan fill="#10b981" font-weight="700">5</tspan></text>
+    <text x="18" y="242" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#ffa657">. Repos:</tspan> <tspan fill="#64748b">.....</tspan> <tspan fill="#10b981" font-weight="700">30</tspan> <tspan fill="#94a3b8">(6 orig)</tspan>  <tspan fill="#252525">|</tspan>  <tspan fill="#ffa657">. Followers:</tspan> <tspan fill="#64748b">...</tspan> <tspan fill="#10b981" font-weight="700">7</tspan></text>
     <text x="18" y="262" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.2" xml:space="preserve"><tspan fill="#ffa657">. Contribs:</tspan> <tspan fill="#64748b">..</tspan> <tspan fill="#10b981" font-weight="700">293</tspan> <tspan fill="#94a3b8">(1y)</tspan>      <tspan fill="#252525">|</tspan>  <tspan fill="#ffa657">. Best Day:</tspan> <tspan fill="#64748b">....</tspan> <tspan fill="#10b981" font-weight="700">103</tspan></text>
   </g>
   
@@ -444,7 +444,7 @@
 
     <rect x="602" y="130" width="150" height="50" rx="5" fill="#0d1117" stroke="#252525" />
     <text x="614" y="148" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">FOLLOWERS</text>
-    <text x="614" y="169" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#e5e5e5">5</text>
+    <text x="614" y="169" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" font-weight="700" fill="#e5e5e5">7</text>
 
     <text x="438" y="206" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="1.4">[ LANGUAGE MIX ]</text>
     <text x="438" y="226" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" xml:space="preserve"><tspan fill="#e5e5e5">HTML       </tspan> <tspan fill="#e34c26">██████░░░░░░░░</tspan> <tspan fill="#94a3b8"> 44%</tspan></text>
@@ -509,7 +509,7 @@
       <text x="20" y="164" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#10b981">▸ </tspan><tspan fill="#94a3b8">Top Month:</tspan> <tspan fill="#e5e5e5" font-weight="600">Dec 2026</tspan> <tspan fill="#64748b">(185 commits)</tspan></text>
       <text x="20" y="188" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#ffa657">▸ </tspan><tspan fill="#94a3b8">Peak Weekday:</tspan> <tspan fill="#e5e5e5" font-weight="600">Thursday</tspan></text>
       <text x="20" y="212" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11"><tspan fill="#00d9ff">▸ </tspan><tspan fill="#94a3b8">Active Coding Days:</tspan> <tspan fill="#e5e5e5" font-weight="600">31 days</tspan></text>
-      <text x="20" y="232" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Updated: 2026-12-08 · Source: github-graphql</text>
+      <text x="20" y="232" font-family="'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#64748b">Updated: 2026-12-09 · Source: github-graphql</text>
     </g>
   </g>
   
