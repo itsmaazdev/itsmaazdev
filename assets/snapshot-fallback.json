@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T11:21:39.210Z",
+  "fetchedAt": "2026-12-10T14:28:56.220Z",
   "source": "github-graphql",
   "user": {
     "login": "itsmaazdev",
@@ -8,11 +8,11 @@
     "company": "Polaris school of technology",
     "location": "bangalore, karnataka, india.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
-    "publicRepos": 30,
+    "publicRepos": 32,
     "originalRepos": 6,
     "followers": 7,
     "following": 15,
-    "totalStars": 1,
+    "totalStars": 2,
     "totalForks": 0,
     "createdAt": "2026-08-21T12:58:57Z"
   },
@@ -27,6 +27,24 @@
     "Go Template": 1617
   },
   "repos": [
+    {
+      "name": "concerto",
+      "description": "Business schema language and runtime",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/concerto"
+    },
+    {
+      "name": "template-playground",
+      "description": "Web Playground for TemplateMark templates",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/template-playground"
+    },
     {
       "name": "itsmaazdev",
       "description": "Animated terminal-style dark/light GitHub profile for @itsmaazdev",
@@ -299,7 +317,7 @@
     }
   ],
   "contributions": {
-    "total": 293,
+    "total": 298,
     "days": [
       {
         "date": "2025-12-07",
@@ -2138,8 +2156,13 @@
       },
       {
         "date": "2026-12-09",
-        "count": 0,
-        "level": 0
+        "count": 1,
+        "level": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 4,
+        "level": 1
       }
     ]
   }
