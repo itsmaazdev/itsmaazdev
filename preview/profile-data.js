@@ -1,5 +1,5 @@
 window.__PROFILE_PREVIEW_DATA__ = {
-  "generatedAt": "2026-12-11T15:06:21.081Z",
+  "generatedAt": "2026-12-12T14:48:22.452Z",
   "config": {
     "username": "itsmaazdev",
     "displayName": "MAAZ KHAN (MAK)",
@@ -222,7 +222,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     ]
   },
   "snapshot": {
-    "fetchedAt": "2026-12-11T15:06:20.824Z",
+    "fetchedAt": "2026-12-12T14:48:22.163Z",
     "source": "github-graphql",
     "user": {
       "login": "itsmaazdev",
@@ -243,8 +243,8 @@ window.__PROFILE_PREVIEW_DATA__ = {
   },
   "analytics": {
     "totalContributions": 298,
-    "currentStreak": 4,
-    "currentStreakRange": "Dec 7 - Dec 10",
+    "currentStreak": 0,
+    "currentStreakRange": "Ready to ignite",
     "longestStreak": 10,
     "longestStreakRange": "Nov 12 - Nov 21",
     "bestDayCount": 103,
@@ -253,7 +253,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     "topMonthCount": 190,
     "topWeekday": "Thursday",
     "activeDaysCount": 33,
-    "uptimeLabel": "3m 22d",
+    "uptimeLabel": "3m 23d",
     "languageBreakdown": [
       {
         "name": "HTML",
