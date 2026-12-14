@@ -1,5 +1,5 @@
 window.__PROFILE_PREVIEW_DATA__ = {
-  "generatedAt": "2026-12-13T13:28:57.946Z",
+  "generatedAt": "2026-12-14T14:04:44.315Z",
   "config": {
     "username": "itsmaazdev",
     "displayName": "MAAZ KHAN (MAK)",
@@ -222,7 +222,7 @@ window.__PROFILE_PREVIEW_DATA__ = {
     ]
   },
   "snapshot": {
-    "fetchedAt": "2026-12-13T13:28:57.630Z",
+    "fetchedAt": "2026-12-14T14:04:44.031Z",
     "source": "github-graphql",
     "user": {
       "login": "itsmaazdev",
@@ -231,29 +231,29 @@ window.__PROFILE_PREVIEW_DATA__ = {
       "company": "Polaris school of technology",
       "location": "bangalore, karnataka, india.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
-      "publicRepos": 32,
+      "publicRepos": 33,
       "originalRepos": 6,
-      "followers": 7,
+      "followers": 6,
       "following": 15,
       "totalStars": 2,
       "totalForks": 0,
       "createdAt": "2026-08-21T12:58:57Z"
     },
-    "reposCount": 32
+    "reposCount": 33
   },
   "analytics": {
-    "totalContributions": 298,
-    "currentStreak": 0,
-    "currentStreakRange": "Ready to ignite",
+    "totalContributions": 302,
+    "currentStreak": 2,
+    "currentStreakRange": "Dec 13 - Dec 14",
     "longestStreak": 10,
     "longestStreakRange": "Nov 12 - Nov 21",
     "bestDayCount": 103,
     "bestDayDate": "Dec 3, 2026",
     "topMonthLabel": "Dec 2026",
-    "topMonthCount": 190,
+    "topMonthCount": 194,
     "topWeekday": "Thursday",
-    "activeDaysCount": 33,
-    "uptimeLabel": "3m 24d",
+    "activeDaysCount": 35,
+    "uptimeLabel": "3m 25d",
     "languageBreakdown": [
       {
         "name": "HTML",
