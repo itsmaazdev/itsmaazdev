@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T05:52:10.759Z",
+  "fetchedAt": "2026-12-18T05:22:49.415Z",
   "source": "github-graphql",
   "user": {
     "login": "itsmaazdev",
@@ -8,11 +8,11 @@
     "company": "Polaris school of technology",
     "location": "bangalore, karnataka, india.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
-    "publicRepos": 33,
+    "publicRepos": 36,
     "originalRepos": 6,
     "followers": 6,
     "following": 15,
-    "totalStars": 2,
+    "totalStars": 3,
     "totalForks": 0,
     "createdAt": "2026-08-21T12:58:57Z"
   },
@@ -27,6 +27,33 @@
     "Go Template": 1617
   },
   "repos": [
+    {
+      "name": "wg-bear",
+      "description": "The BEAR (Belonging, Empowerment, Allyship, and Representation) WG, formerly DEI, was formed in December 2023 to enhance representation and cybersecurity workforce effectiveness. ",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/wg-bear"
+    },
+    {
+      "name": "zarf",
+      "description": "The Airgap Native Package Manager for Kubernetes",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/zarf"
+    },
+    {
+      "name": "darnit",
+      "description": "Darnit is a pluggable security and compliance auditing framework for software projects, featuring automated remediation, cryptographic attestations and MCP integration for AI-powered workflows.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/darnit"
+    },
     {
       "name": "hermeto",
       "description": "A CLI tool that prefetches project dependencies for hermetic container builds.",
@@ -326,7 +353,7 @@
     }
   ],
   "contributions": {
-    "total": 302,
+    "total": 305,
     "days": [
       {
         "date": "2025-12-14",
@@ -2170,6 +2197,11 @@
       },
       {
         "date": "2026-12-17",
+        "count": 3,
+        "level": 1
+      },
+      {
+        "date": "2026-12-18",
         "count": 0,
         "level": 0
       }
