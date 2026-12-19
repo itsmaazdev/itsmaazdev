@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T05:22:49.415Z",
+  "fetchedAt": "2026-12-19T05:11:59.597Z",
   "source": "github-graphql",
   "user": {
     "login": "itsmaazdev",
@@ -8,7 +8,7 @@
     "company": "Polaris school of technology",
     "location": "bangalore, karnataka, india.",
     "avatarUrl": "https://avatars.githubusercontent.com/u/319470478?s=400&u=efbd4d83aade557883e55501b681c1b5e5ad440f&v=4",
-    "publicRepos": 36,
+    "publicRepos": 40,
     "originalRepos": 6,
     "followers": 6,
     "following": 15,
@@ -18,7 +18,7 @@
   },
   "languages": {
     "TypeScript": 700769,
-    "JavaScript": 35520,
+    "JavaScript": 35517,
     "CSS": 31804,
     "HTML": 774746,
     "Python": 199138,
@@ -27,6 +27,42 @@
     "Go Template": 1617
   },
   "repos": [
+    {
+      "name": "headlamp",
+      "description": "A Kubernetes web UI that is fully-featured, user-friendly and extensible",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/headlamp"
+    },
+    {
+      "name": "kthena",
+      "description": "Lightweight, Modular, Kubernetes-native AI serving platform for scalable model serving.",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/kthena"
+    },
+    {
+      "name": "agentcube",
+      "description": "",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/agentcube"
+    },
+    {
+      "name": "pipecd",
+      "description": "The One CD for All {applications, platforms, operations}",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "isFork": true,
+      "url": "https://github.com/itsmaazdev/pipecd"
+    },
     {
       "name": "wg-bear",
       "description": "The BEAR (Belonging, Empowerment, Allyship, and Representation) WG, formerly DEI, was formed in December 2023 to enhance representation and cybersecurity workforce effectiveness. ",
@@ -353,7 +389,7 @@
     }
   ],
   "contributions": {
-    "total": 305,
+    "total": 309,
     "days": [
       {
         "date": "2025-12-14",
@@ -2202,6 +2238,11 @@
       },
       {
         "date": "2026-12-18",
+        "count": 4,
+        "level": 1
+      },
+      {
+        "date": "2026-12-19",
         "count": 0,
         "level": 0
       }
